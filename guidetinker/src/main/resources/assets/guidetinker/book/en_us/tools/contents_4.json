@@ -23,7 +23,7 @@
       "paragraph": true
     },
     {
-      "text": "» Заряды для бумстика.",
+      "text": "» Заряды для бумстика",
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:tools.tinkersarsenal_boomstick_shot",

@@ -13,7 +13,7 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
  * "Справочник Тинкерса": a Mantle book like Tinkers' own, about Tinkers' Construct and the addons of the pack. A
  * separate mod inside the tinkersbackports jar; it touches nothing of that mod.
  */
-@Mod(modid = GuideTinker.MODID, name = "Guide Tinker", version = "1.0.0",
+@Mod(modid = GuideTinker.MODID, name = "Guide Tinker", version = "1.0.1",
         dependencies = "required-after:mantle;required-after:tconstruct;after:conarm;after:tcomplement;"
                 + "after:tinkers_reforged;after:tinkersarsenal;after:tinkersaddons;after:moartinkers;after:tinkersbackports")
 @Mod.EventBusSubscriber(modid = GuideTinker.MODID)

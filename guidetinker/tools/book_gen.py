@@ -3,6 +3,7 @@
 
 Usage: python3 tools/book_gen.py run/tinkers-dump.json src/main/resources/assets/guidetinker/book
 """
+import textwrap
 import json
 import os
 import re
@@ -54,6 +55,9 @@ def crafting(key, title, desc=None, which=0):
         'result': dict(item(key), amount=count),
     }
     if desc:
+        # under a 3x3 grid only three lines fit above the page number
+        if w == 3 and len(textwrap.wrap(desc, 44)) > 3:
+            raise SystemExit('crafting text too long for a 3x3 page: ' + title)
         page['description'] = [t(desc)]
     return page
 
@@ -146,8 +150,8 @@ S.append(('toolstation', 'crafting', crafting('tconstruct:tooltables@3', 'Инс
           'Собирает инструмент из частей, чинит его и ставит улучшения (модификаторы). Большие инструменты - '
           'только в кузнице.')))
 S.append(('toolforge', 'crafting', crafting('tconstruct:toolforge@0', 'Кузница инструментов',
-          'Всё, что умеет инструментальный стол, плюс большие инструменты: молот, экскаватор, секира, коса, '
-          'тесак, длинный лук. Вместо железных блоков подойдут блоки любого металла Тинкерса.')))
+          'Всё, что стол, и большие инструменты: молот, экскаватор, секира, коса, тесак, '
+          'длинный лук. Вместо железа - любые блоки металла.')))
 S.append(('craftingstation', 'crafting', crafting('tconstruct:tooltables@0', 'Станция крафта',
           'Верстак, который не теряет предметы и видит соседние сундуки.')))
 S.append(('chests', 'crafting', crafting('tconstruct:tooltables@4', 'Сундук шаблонов',
@@ -170,8 +174,8 @@ toc(S, 'Верстаки', [('Пустой шаблон', 'tables.pattern'), ('�
 # --------------------------------------------------------------------------- 3. Плавильня
 S = section('smeltery', 'Плавильня', {'item': {'id': 'tconstruct:smeltery_controller'}})
 S.append(('grout', 'crafting', crafting('tconstruct:soil@0', 'Раствор',
-          'Раствор (глина + песок + гравий) переплавьте в обычной печи - получится обожжённый кирпич. '
-          'Из кирпичей - все блоки плавильни. 4 кирпича = блок обожжённых кирпичей.')))
+          'Пережгите раствор в печи - выйдет обожжённый кирпич. Из кирпичей - все блоки плавильни, '
+          '4 кирпича = блок обожжённых кирпичей.')))
 S.append(('controller', 'crafting', crafting('tconstruct:smeltery_controller@0', 'Контроллер плавильни',
           'Сердце плавильни: в него кладут предметы для плавки. Один на плавильню, в стене.')))
 S.append(('tank', 'crafting', crafting('tconstruct:seared_tank@0', 'Обожжённый резервуар',
@@ -240,7 +244,7 @@ toc(S, 'Плавильня', [('Раствор и кирпичи', 'smeltery.gro
                       ('Схема: максимальная', 'smeltery.structure_max'), ('Плавильня на максимум', 'smeltery.max')])
 
 # --------------------------------------------------------------------------- 4. Печь и цистерна
-S = section('furnace', 'Печь и цистерна', {'item': {'id': 'tconstruct:seared_furnace_controller'}})
+S = section('furnace', 'Печь', {'item': {'id': 'tconstruct:seared_furnace_controller'}})
 S.append(('furnace', 'crafting', crafting('tconstruct:seared_furnace_controller@0', 'Обожжённая печь',
           'Большая печь: обжигает и жарит много предметов сразу (руду, еду...) на лаве.')))
 S.append(('furnace_text', 'text', text_page(
@@ -262,10 +266,10 @@ toc(S, 'Печь и цистерна', [('Обожжённая печь', 'furna
                             ('Как построить цистерну', 'furnace.tank_text'), ('Схема цистерны', 'furnace.tank_structure')])
 
 # --------------------------------------------------------------------------- 5. Tinkers' Complement
-S = section('complement', "Tinkers' Complement", {'item': {'id': 'tcomplement:high_oven_controller'}})
+S = section('complement', 'Complement', {'item': {'id': 'tcomplement:high_oven_controller'}})
 S.append(('melter', 'crafting', crafting('tcomplement:melter@0', 'Плавильник',
-          'Маленькая плавильня в один блок: плавит по одному предмету, без сплавов. Снизу - обожжённый нагреватель '
-          'с твёрдым топливом или резервуар с лавой. Удобен в самом начале.')))
+          'Плавильня в один блок, без сплавов. Ставится на обожжённый нагреватель (твёрдое топливо) или '
+          'резервуар с лавой.')))
 S.append(('heater', 'crafting', crafting('tcomplement:melter@8', 'Обожжённый нагреватель',
           'Ставится под плавильник: жжёт уголь, дрова и прочее твёрдое топливо.')))
 S.append(('alloy_tank', 'crafting', crafting('tcomplement:alloy_tank@0', 'Бак сплавов',
@@ -319,7 +323,7 @@ toc(S, "Tinkers' Complement", [('Плавильник', 'complement.melter'), ('
                                 ('Другие смеси', 'complement.mixes'), ('Ещё из Complement', 'complement.extras')])
 
 # --------------------------------------------------------------------------- 6. Руды и ресурсы
-S = section('ores', 'Руды и ресурсы', {'item': {'id': 'tconstruct:ore'}})
+S = section('ores', 'Руды', {'item': {'id': 'tconstruct:ore'}})
 S.append(('cobalt', 'text', text_page(
     'Кобальт и ардит',
     p('Обе руды - только в Незере, в адском камне, примерно по 20 руд на чанк.'),
@@ -452,6 +456,12 @@ MATERIALS_INTRO = text_page(
       'и брони, черты и чем их получить. Страницы строит сам Тинкерс по тому, что сейчас есть в игре.'),
     p('Уровень добычи: Камень < Железо < Алмаз < Обсидиан < Кобальт. Голова кирки определяет, что она копает.'),
     p('Черты рукояти и связки тоже работают, поэтому сочетайте материалы.'))
+BOW_INTRO = text_page(
+    'Части луков',
+    p('Здесь материалы для луков и стрел: плечи лука (скорость натяжения, дальность, урон), тетива, '
+      'древко стрелы и оперение. Как и раньше, страницы строит сам Тинкерс.'),
+    p('Плечо лука делается из тех же материалов, что и головы инструментов; тетива - из нити, лиан, '
+      'слизистых лиан и кожи; оперение - из перьев и листьев.'))
 
 # --------------------------------------------------------------------------- 10. Инструменты
 TOOLS = {
@@ -503,10 +513,12 @@ entries = []
 for tool in DUMP['tools']:
     tid = tool['id']
     desc, props = TOOLS.get(tid, (tool['name'], []))
+    # one part per line: a long comma list wraps under the part grid
+    props = [x[0].upper() + x[1:] for pr in props for x in pr.split(', ')]
     page = {'tool': tid.split(':')[1], 'text': [t(desc)], 'properties': props}
     name = tid.replace(':', '_')
     S.append((name, 'tool', page))
-    entries.append((desc.split(':')[0].split(' (')[0], 'tools.' + name))
+    entries.append((desc.split(':')[0].split(' (')[0].rstrip('.'), 'tools.' + name))
 toc(S, 'Инструменты', entries)
 
 # --------------------------------------------------------------------------- 11. Модификаторы
@@ -530,7 +542,7 @@ MODS = [
     ('soulbound', 'Привязка души', 'Звезда Незера: остаётся после смерти.', ['tconstruct:pickaxe']),
     ('webbed', 'Паутина', 'Паутина: замедляет врагов.', ['tconstruct:broadsword']),
     ('fins', 'Плавники', 'Сырая рыба: быстрее под водой.', ['tconstruct:pickaxe']),
-    ('glowing', 'Светящийся', 'Светокаменная пыль: ставит свет по ПКМ.', ['tconstruct:pickaxe']),
+    ('glowing', 'Светящийся', 'Светокаменная пыль + око Края: ставит свет по ПКМ.', ['tconstruct:pickaxe']),
     ('blasting', 'Взрывной', 'Динамит.', ['tconstruct:pickaxe']),
     ('shulking', 'Шалкеровый', 'Плод хоруса: левитация врагов.', ['tconstruct:broadsword']),
     ('pierce', 'Пробивание брони', 'Колья пунджи.', ['tconstruct:broadsword']),
@@ -605,7 +617,7 @@ toc(S, 'Броня', [('Бронная станция', 'armor.station'), ('Бр
                   ('Снаряжение путешественника', 'armor.travel')])
 
 # --------------------------------------------------------------------------- 13. Tinkers' Backports
-S = section('backports', "Tinkers' Backports", {'item': {'id': 'tinkersbackports:slimesteel_ingot'}})
+S = section('backports', 'Бэкпорты', {'item': {'id': 'tinkersbackports:slimesteel_ingot'}})
 S.append(('about', 'text', text_page(
     "Tinkers' Backports",
     p('Мод вашей сборки: перенос всего хорошего из Tinkers 1.7.10 и Tinkers 3.'),
@@ -819,7 +831,8 @@ def write_all(extra_structures):
             write_json(os.path.join(OUT, 'sections', name + '.json'),
                        [{'name': 'intro', 'type': 'text', 'data': '%s/intro.json' % name}])
             for lg in LANGS:
-                write_json(os.path.join(OUT, lg, name, 'intro.json'), MATERIALS_INTRO)
+                write_json(os.path.join(OUT, lg, name, 'intro.json'),
+                           BOW_INTRO if name == 'bowmaterials' else MATERIALS_INTRO)
         index.append(entry)
         lang.append('%s=%s' % (name, title))
     write_json(os.path.join(OUT, 'index.json'), index)

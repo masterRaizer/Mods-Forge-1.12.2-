@@ -64,7 +64,13 @@ final class ClientSelfTest {
         }
         ticks++;
         if (ticks == 5) {
-            gui.openPage(shots[step]);
+            if (shots[step] == -2) {
+                gui.openCover();
+            } else if (shots[step] == -1) {
+                gui._setPage(0); // the first spread: the section list
+            } else {
+                gui.openPage(shots[step]);
+            }
         }
         if (ticks == 25) {
             ScreenShotHelper.saveScreenshot(dir, "page_" + shots[step] + ".png", mc.displayWidth, mc.displayHeight,
@@ -91,6 +97,38 @@ final class ClientSelfTest {
                     boolean err = p.content instanceof ContentError;
                     errors += err ? 1 : 0;
                     w.println("  " + (n++) + " " + p.name + " " + p.type + " " + p.content.getClass().getSimpleName() + (err ? " ERROR" : ""));
+                }
+            }
+            String stacks = System.getProperty("guidetinker.stacks");
+            if (stacks != null) {
+                for (String line : java.nio.file.Files.readAllLines(new File(stacks).toPath())) {
+                    String[] f = line.trim().split(" ");
+                    net.minecraft.item.Item item = net.minecraftforge.fml.common.registry.ForgeRegistries.ITEMS
+                            .getValue(new net.minecraft.util.ResourceLocation(f[0]));
+                    String name = item == null ? null : new ItemStack(item, 1, Integer.parseInt(f[1])).getDisplayName();
+                    boolean bad = item == null || name.endsWith(".name") || name.isEmpty();
+                    errors += bad ? 1 : 0;
+                    w.println("STACK " + line + " -> " + (item == null ? "MISSING" : name) + (bad ? " ERROR" : ""));
+                }
+            }
+            w.println("LANG " + Minecraft.getMinecraft().getLanguageManager().getCurrentLanguage().getLanguageCode()
+                    + " client=" + net.minecraft.client.resources.I18n.hasKey("item.guidetinker.guide.name")
+                    + " legacy=" + net.minecraft.util.text.translation.I18n.canTranslate("item.guidetinker.guide.name")
+                    + " key=" + GuideTinker.book.getTranslationKey());
+            try {
+                w.println("LANGFILE " + new String(org.apache.commons.io.IOUtils.toByteArray(Minecraft.getMinecraft()
+                        .getResourceManager().getResource(new net.minecraft.util.ResourceLocation(GuideTinker.MODID,
+                        "lang/en_us.lang")).getInputStream()), StandardCharsets.UTF_8).trim());
+            } catch (Exception e) {
+                w.println("LANGFILE missing " + e);
+            }
+            w.println("DOMAINS " + Minecraft.getMinecraft().getResourceManager().getResourceDomains());
+            for (String r : new String[]{"textures/items/guide.png", "book/index.json", "models/item/guide.json", "lang/ru_ru.lang"}) {
+                try {
+                    Minecraft.getMinecraft().getResourceManager().getResource(new net.minecraft.util.ResourceLocation(GuideTinker.MODID, r));
+                    w.println("RES " + r + " ok");
+                } catch (Exception e) {
+                    w.println("RES " + r + " " + e);
                 }
             }
             w.println("ERRORS " + errors);

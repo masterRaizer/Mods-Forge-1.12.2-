@@ -17,6 +17,9 @@ minecraft {
         if (project.hasProperty('shots')) {
             extraRunJvmArguments.add('-Dguidetinker.shots=' + project.property('shots'))
         }
+        if (project.hasProperty('stacks')) {
+            extraRunJvmArguments.add('-Dguidetinker.stacks=' + project.property('stacks'))
+        }
     }
     if (project.hasProperty('dump')) {
         extraRunJvmArguments.add('-Dguidetinker.dump=' + file('run/tinkers-dump.json').absolutePath)
@@ -43,5 +46,8 @@ dependencies {
         runtimeOnly rfg.deobf(files('libs/tinkersarsenal-0.7.0.jar'))
         runtimeOnly rfg.deobf(files('libs/TinkersAddons-1.12.1-1.0.7-stackable.jar'))
         runtimeOnly rfg.deobf(files('libs/tinkersbackports-0.1.0.jar'))
+        if (project.hasProperty('withMaterialis')) {
+            runtimeOnly rfg.deobf(files('libs/materialis-1.12.2-1.2.5.jar'))
+        }
     }
 }

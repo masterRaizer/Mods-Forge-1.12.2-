@@ -37,7 +37,7 @@
       "paragraph": true
     },
     {
-      "text": "» Болты для арбалета.",
+      "text": "» Болты для арбалета",
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:tools.tconstruct_bolt",
