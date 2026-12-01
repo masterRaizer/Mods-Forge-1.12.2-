@@ -1,0 +1,15 @@
+{
+  "modifier": "silktouch",
+  "text": [
+    {
+      "text": "Шёлковая драгоценность."
+    }
+  ],
+  "effects": [
+    "Шёлковое касание"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:shovel"
+  ]
+}

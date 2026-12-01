@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "furnace/contents.json"
+  },
+  {
+    "name": "furnace",
+    "type": "crafting",
+    "data": "furnace/furnace.json"
+  },
+  {
+    "name": "furnace_text",
+    "type": "text",
+    "data": "furnace/furnace_text.json"
+  },
+  {
+    "name": "furnace_structure",
+    "type": "structure",
+    "data": "furnace/furnace_structure.json"
+  },
+  {
+    "name": "tank",
+    "type": "crafting",
+    "data": "furnace/tank.json"
+  },
+  {
+    "name": "tank_text",
+    "type": "text",
+    "data": "furnace/tank_text.json"
+  },
+  {
+    "name": "tank_structure",
+    "type": "structure",
+    "data": "furnace/tank_structure.json"
+  }
+]

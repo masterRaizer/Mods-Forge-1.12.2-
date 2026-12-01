@@ -1,0 +1,54 @@
+{
+  "title": "Модификаторы (3)",
+  "text": [
+    {
+      "text": "» Обезглавливание",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.beheading",
+      "paragraph": true
+    },
+    {
+      "text": "» Отбрасывание",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.knockback",
+      "paragraph": true
+    },
+    {
+      "text": "» Некротический",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.necrotic",
+      "paragraph": true
+    },
+    {
+      "text": "» Привязка души",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.soulbound",
+      "paragraph": true
+    },
+    {
+      "text": "» Паутина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.webbed",
+      "paragraph": true
+    },
+    {
+      "text": "» Плавники",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.fins",
+      "paragraph": true
+    },
+    {
+      "text": "» Светящийся",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.glowing",
+      "paragraph": true
+    }
+  ]
+}

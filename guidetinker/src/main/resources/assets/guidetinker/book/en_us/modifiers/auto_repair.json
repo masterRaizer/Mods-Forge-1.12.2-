@@ -1,0 +1,14 @@
+{
+  "modifier": "auto-repair",
+  "text": [
+    {
+      "text": "Том улучшения (Tinkers' Addons)."
+    }
+  ],
+  "effects": [
+    "Самопочинка"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

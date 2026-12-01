@@ -1,0 +1,242 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "modifiers/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "modifiers/contents_2.json"
+  },
+  {
+    "name": "contents_3",
+    "type": "text",
+    "data": "modifiers/contents_3.json"
+  },
+  {
+    "name": "contents_4",
+    "type": "text",
+    "data": "modifiers/contents_4.json"
+  },
+  {
+    "name": "contents_5",
+    "type": "text",
+    "data": "modifiers/contents_5.json"
+  },
+  {
+    "name": "contents_6",
+    "type": "text",
+    "data": "modifiers/contents_6.json"
+  },
+  {
+    "name": "howto",
+    "type": "text",
+    "data": "modifiers/howto.json"
+  },
+  {
+    "name": "howto_2",
+    "type": "text",
+    "data": "modifiers/howto_2.json"
+  },
+  {
+    "name": "haste",
+    "type": "modifier",
+    "data": "modifiers/haste.json"
+  },
+  {
+    "name": "luck",
+    "type": "modifier",
+    "data": "modifiers/luck.json"
+  },
+  {
+    "name": "sharpness",
+    "type": "modifier",
+    "data": "modifiers/sharpness.json"
+  },
+  {
+    "name": "diamond",
+    "type": "modifier",
+    "data": "modifiers/diamond.json"
+  },
+  {
+    "name": "emerald",
+    "type": "modifier",
+    "data": "modifiers/emerald.json"
+  },
+  {
+    "name": "reinforced",
+    "type": "modifier",
+    "data": "modifiers/reinforced.json"
+  },
+  {
+    "name": "silktouch",
+    "type": "modifier",
+    "data": "modifiers/silktouch.json"
+  },
+  {
+    "name": "mending_moss",
+    "type": "modifier",
+    "data": "modifiers/mending_moss.json"
+  },
+  {
+    "name": "harvestwidth",
+    "type": "modifier",
+    "data": "modifiers/harvestwidth.json"
+  },
+  {
+    "name": "harvestheight",
+    "type": "modifier",
+    "data": "modifiers/harvestheight.json"
+  },
+  {
+    "name": "fiery",
+    "type": "modifier",
+    "data": "modifiers/fiery.json"
+  },
+  {
+    "name": "smite",
+    "type": "modifier",
+    "data": "modifiers/smite.json"
+  },
+  {
+    "name": "bane_of_arthopods",
+    "type": "modifier",
+    "data": "modifiers/bane_of_arthopods.json"
+  },
+  {
+    "name": "beheading",
+    "type": "modifier",
+    "data": "modifiers/beheading.json"
+  },
+  {
+    "name": "knockback",
+    "type": "modifier",
+    "data": "modifiers/knockback.json"
+  },
+  {
+    "name": "necrotic",
+    "type": "modifier",
+    "data": "modifiers/necrotic.json"
+  },
+  {
+    "name": "soulbound",
+    "type": "modifier",
+    "data": "modifiers/soulbound.json"
+  },
+  {
+    "name": "webbed",
+    "type": "modifier",
+    "data": "modifiers/webbed.json"
+  },
+  {
+    "name": "fins",
+    "type": "modifier",
+    "data": "modifiers/fins.json"
+  },
+  {
+    "name": "glowing",
+    "type": "modifier",
+    "data": "modifiers/glowing.json"
+  },
+  {
+    "name": "blasting",
+    "type": "modifier",
+    "data": "modifiers/blasting.json"
+  },
+  {
+    "name": "shulking",
+    "type": "modifier",
+    "data": "modifiers/shulking.json"
+  },
+  {
+    "name": "pierce",
+    "type": "modifier",
+    "data": "modifiers/pierce.json"
+  },
+  {
+    "name": "experienced",
+    "type": "modifier",
+    "data": "modifiers/experienced.json"
+  },
+  {
+    "name": "overslime",
+    "type": "modifier",
+    "data": "modifiers/overslime.json"
+  },
+  {
+    "name": "lightspeed",
+    "type": "modifier",
+    "data": "modifiers/lightspeed.json"
+  },
+  {
+    "name": "hydraulic",
+    "type": "modifier",
+    "data": "modifiers/hydraulic.json"
+  },
+  {
+    "name": "cooling",
+    "type": "modifier",
+    "data": "modifiers/cooling.json"
+  },
+  {
+    "name": "antiaquatic",
+    "type": "modifier",
+    "data": "modifiers/antiaquatic.json"
+  },
+  {
+    "name": "killager",
+    "type": "modifier",
+    "data": "modifiers/killager.json"
+  },
+  {
+    "name": "blast_mining",
+    "type": "modifier",
+    "data": "modifiers/blast_mining.json"
+  },
+  {
+    "name": "indestructible",
+    "type": "modifier",
+    "data": "modifiers/indestructible.json"
+  },
+  {
+    "name": "exchanging",
+    "type": "modifier",
+    "data": "modifiers/exchanging.json"
+  },
+  {
+    "name": "reach",
+    "type": "modifier",
+    "data": "modifiers/reach.json"
+  },
+  {
+    "name": "tilling",
+    "type": "modifier",
+    "data": "modifiers/tilling.json"
+  },
+  {
+    "name": "pathing",
+    "type": "modifier",
+    "data": "modifiers/pathing.json"
+  },
+  {
+    "name": "firestarter",
+    "type": "modifier",
+    "data": "modifiers/firestarter.json"
+  },
+  {
+    "name": "crystalshot",
+    "type": "modifier",
+    "data": "modifiers/crystalshot.json"
+  },
+  {
+    "name": "auto_repair",
+    "type": "modifier",
+    "data": "modifiers/auto_repair.json"
+  },
+  {
+    "name": "bonus_modifier_1",
+    "type": "modifier",
+    "data": "modifiers/bonus_modifier_1.json"
+  }
+]

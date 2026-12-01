@@ -1,0 +1,54 @@
+{
+  "title": "Инструменты (3)",
+  "text": [
+    {
+      "text": "» Тесак",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_cleaver",
+      "paragraph": true
+    },
+    {
+      "text": "» Короткий лук",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_shortbow",
+      "paragraph": true
+    },
+    {
+      "text": "» Длинный лук",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_longbow",
+      "paragraph": true
+    },
+    {
+      "text": "» Арбалет",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_crossbow",
+      "paragraph": true
+    },
+    {
+      "text": "» Стрелы Тинкерса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_arrow",
+      "paragraph": true
+    },
+    {
+      "text": "» Болты для арбалета.",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_bolt",
+      "paragraph": true
+    },
+    {
+      "text": "» Сюрикены",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_shuriken",
+      "paragraph": true
+    }
+  ]
+}

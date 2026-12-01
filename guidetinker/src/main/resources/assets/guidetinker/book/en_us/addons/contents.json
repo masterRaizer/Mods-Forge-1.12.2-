@@ -1,0 +1,40 @@
+{
+  "title": "Дополнения",
+  "text": [
+    {
+      "text": "» Прокачка инструментов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.leveling",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers' Addons",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.addons",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers' Arsenal",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.arsenal",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers Reforged и MoarTinkers",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.reforged",
+      "paragraph": true
+    },
+    {
+      "text": "» Подсказка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.jei",
+      "paragraph": true
+    }
+  ]
+}

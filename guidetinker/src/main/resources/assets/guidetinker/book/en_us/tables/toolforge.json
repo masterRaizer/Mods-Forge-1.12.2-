@@ -1,0 +1,49 @@
+{
+  "title": "Кузница инструментов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:seared"
+      },
+      {
+        "id": "tconstruct:seared"
+      },
+      {
+        "id": "tconstruct:seared"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_block"
+      },
+      {
+        "id": "tconstruct:tooltables",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:iron_block"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_block"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_block"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:toolforge",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Всё, что умеет инструментальный стол, плюс большие инструменты: молот, экскаватор, секира, коса, тесак, длинный лук. Вместо железных блоков подойдут блоки любого металла Тинкерса."
+    }
+  ]
+}

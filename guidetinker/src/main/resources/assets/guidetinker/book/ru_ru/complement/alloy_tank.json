@@ -1,0 +1,48 @@
+{
+  "title": "Бак сплавов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:faucet"
+      },
+      {
+        "id": "tconstruct:seared_tank"
+      },
+      {
+        "id": "tconstruct:faucet"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tcomplement:alloy_tank",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Тянет жидкости из соседних резервуаров и плавильников и делает из них сплавы. Ставится на нагреватель."
+    }
+  ]
+}

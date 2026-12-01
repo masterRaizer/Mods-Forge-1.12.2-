@@ -1,0 +1,14 @@
+{
+  "modifier": "hydraulic",
+  "text": [
+    {
+      "text": "Призмарин (блок = 4): быстро под водой."
+    }
+  ],
+  "effects": [
+    "Гидравлический"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

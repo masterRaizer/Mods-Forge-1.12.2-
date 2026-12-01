@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "tconstruct:materials", "data": 0 }
+  ],
+  "result": { "item": "guidetinker:guide" }
+}

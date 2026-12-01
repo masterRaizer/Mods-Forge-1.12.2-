@@ -1,0 +1,56 @@
+{
+  "title": "Контроллер домны",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      },
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      },
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      },
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      },
+      {
+        "id": "tcomplement:materials",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "tcomplement:high_oven_controller",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Домна: плавит руду и делает сталь. Работает только на чистом топливе."
+    }
+  ]
+}

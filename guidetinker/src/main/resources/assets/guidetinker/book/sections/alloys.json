@@ -1,0 +1,167 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "alloys/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "alloys/contents_2.json"
+  },
+  {
+    "name": "contents_3",
+    "type": "text",
+    "data": "alloys/contents_3.json"
+  },
+  {
+    "name": "pigiron",
+    "type": "text",
+    "data": "alloys/pigiron.json"
+  },
+  {
+    "name": "pigiron_2",
+    "type": "text",
+    "data": "alloys/pigiron_2.json"
+  },
+  {
+    "name": "knightslime",
+    "type": "text",
+    "data": "alloys/knightslime.json"
+  },
+  {
+    "name": "knightslime_2",
+    "type": "text",
+    "data": "alloys/knightslime_2.json"
+  },
+  {
+    "name": "manyullyn",
+    "type": "text",
+    "data": "alloys/manyullyn.json"
+  },
+  {
+    "name": "obsidian",
+    "type": "text",
+    "data": "alloys/obsidian.json"
+  },
+  {
+    "name": "obsidian_2",
+    "type": "text",
+    "data": "alloys/obsidian_2.json"
+  },
+  {
+    "name": "clay",
+    "type": "text",
+    "data": "alloys/clay.json"
+  },
+  {
+    "name": "clay_2",
+    "type": "text",
+    "data": "alloys/clay_2.json"
+  },
+  {
+    "name": "slimesteel",
+    "type": "text",
+    "data": "alloys/slimesteel.json"
+  },
+  {
+    "name": "slimesteel_2",
+    "type": "text",
+    "data": "alloys/slimesteel_2.json"
+  },
+  {
+    "name": "rose_gold",
+    "type": "text",
+    "data": "alloys/rose_gold.json"
+  },
+  {
+    "name": "pewter",
+    "type": "text",
+    "data": "alloys/pewter.json"
+  },
+  {
+    "name": "amethyst_bronze",
+    "type": "text",
+    "data": "alloys/amethyst_bronze.json"
+  },
+  {
+    "name": "hepatizon",
+    "type": "text",
+    "data": "alloys/hepatizon.json"
+  },
+  {
+    "name": "hepatizon_2",
+    "type": "text",
+    "data": "alloys/hepatizon_2.json"
+  },
+  {
+    "name": "queens_slime",
+    "type": "text",
+    "data": "alloys/queens_slime.json"
+  },
+  {
+    "name": "queens_slime_2",
+    "type": "text",
+    "data": "alloys/queens_slime_2.json"
+  },
+  {
+    "name": "cinderslime",
+    "type": "text",
+    "data": "alloys/cinderslime.json"
+  },
+  {
+    "name": "cinderslime_2",
+    "type": "text",
+    "data": "alloys/cinderslime_2.json"
+  },
+  {
+    "name": "nicrosil",
+    "type": "text",
+    "data": "alloys/nicrosil.json"
+  },
+  {
+    "name": "nicrosil_2",
+    "type": "text",
+    "data": "alloys/nicrosil_2.json"
+  },
+  {
+    "name": "lavium",
+    "type": "text",
+    "data": "alloys/lavium.json"
+  },
+  {
+    "name": "lavium_2",
+    "type": "text",
+    "data": "alloys/lavium_2.json"
+  },
+  {
+    "name": "qivium",
+    "type": "text",
+    "data": "alloys/qivium.json"
+  },
+  {
+    "name": "qivium_2",
+    "type": "text",
+    "data": "alloys/qivium_2.json"
+  },
+  {
+    "name": "others",
+    "type": "text",
+    "data": "alloys/others.json"
+  },
+  {
+    "name": "others_2",
+    "type": "text",
+    "data": "alloys/others_2.json"
+  },
+  {
+    "name": "tips",
+    "type": "text",
+    "data": "alloys/tips.json"
+  },
+  {
+    "name": "tips_2",
+    "type": "text",
+    "data": "alloys/tips_2.json"
+  }
+]

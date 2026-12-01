@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "addons/contents.json"
+  },
+  {
+    "name": "leveling",
+    "type": "text",
+    "data": "addons/leveling.json"
+  },
+  {
+    "name": "leveling_2",
+    "type": "text",
+    "data": "addons/leveling_2.json"
+  },
+  {
+    "name": "addons",
+    "type": "text",
+    "data": "addons/addons.json"
+  },
+  {
+    "name": "arsenal",
+    "type": "text",
+    "data": "addons/arsenal.json"
+  },
+  {
+    "name": "reforged",
+    "type": "text",
+    "data": "addons/reforged.json"
+  },
+  {
+    "name": "reforged_2",
+    "type": "text",
+    "data": "addons/reforged_2.json"
+  },
+  {
+    "name": "jei",
+    "type": "text",
+    "data": "addons/jei.json"
+  }
+]

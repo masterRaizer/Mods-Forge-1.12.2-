@@ -1,0 +1,49 @@
+{
+  "title": "Обожжённый нагреватель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tcomplement:melter",
+    "damage": 8,
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Ставится под плавильник: жжёт уголь, дрова и прочее твёрдое топливо."
+    }
+  ]
+}

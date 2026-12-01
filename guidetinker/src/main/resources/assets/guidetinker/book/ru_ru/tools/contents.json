@@ -1,0 +1,54 @@
+{
+  "title": "Инструменты",
+  "text": [
+    {
+      "text": "» Кирка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_pickaxe",
+      "paragraph": true
+    },
+    {
+      "text": "» Лопата",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_shovel",
+      "paragraph": true
+    },
+    {
+      "text": "» Топорик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_hatchet",
+      "paragraph": true
+    },
+    {
+      "text": "» Мотыга-кирка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_mattock",
+      "paragraph": true
+    },
+    {
+      "text": "» Серп",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_kama",
+      "paragraph": true
+    },
+    {
+      "text": "» Молот",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_hammer",
+      "paragraph": true
+    },
+    {
+      "text": "» Экскаватор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_excavator",
+      "paragraph": true
+    }
+  ]
+}

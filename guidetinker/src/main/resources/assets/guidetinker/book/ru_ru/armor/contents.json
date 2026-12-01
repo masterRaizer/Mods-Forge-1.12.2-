@@ -1,0 +1,40 @@
+{
+  "title": "Броня",
+  "text": [
+    {
+      "text": "» Бронная станция",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:armor.station",
+      "paragraph": true
+    },
+    {
+      "text": "» Бронная кузница",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:armor.forge",
+      "paragraph": true
+    },
+    {
+      "text": "» Части брони",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:armor.parts",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшения брони",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:armor.mods",
+      "paragraph": true
+    },
+    {
+      "text": "» Снаряжение путешественника",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:armor.travel",
+      "paragraph": true
+    }
+  ]
+}

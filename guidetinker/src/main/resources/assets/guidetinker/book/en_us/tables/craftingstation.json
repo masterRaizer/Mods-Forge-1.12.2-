@@ -1,0 +1,31 @@
+{
+  "title": "Станция крафта",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:tooltables",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Верстак, который не теряет предметы и видит соседние сундуки."
+    }
+  ]
+}

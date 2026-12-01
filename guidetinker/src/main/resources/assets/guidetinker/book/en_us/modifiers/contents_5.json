@@ -1,0 +1,54 @@
+{
+  "title": "Модификаторы (5)",
+  "text": [
+    {
+      "text": "» Охлаждение",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.cooling",
+      "paragraph": true
+    },
+    {
+      "text": "» Антиводный",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.antiaquatic",
+      "paragraph": true
+    },
+    {
+      "text": "» Убийца",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.killager",
+      "paragraph": true
+    },
+    {
+      "text": "» Подрывная добыча",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.blast_mining",
+      "paragraph": true
+    },
+    {
+      "text": "» Неразрушаемый",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.indestructible",
+      "paragraph": true
+    },
+    {
+      "text": "» Замена",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.exchanging",
+      "paragraph": true
+    },
+    {
+      "text": "» Досягаемость",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.reach",
+      "paragraph": true
+    }
+  ]
+}

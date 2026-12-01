@@ -1,0 +1,48 @@
+{
+  "title": "Бронная станция",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:pattern"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:pattern"
+      },
+      {
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "id": "tconstruct:pattern"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:pattern"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "conarm:armorstation",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Собирает броню Тинкерса из частей, чинит её и ставит улучшения."
+    }
+  ]
+}

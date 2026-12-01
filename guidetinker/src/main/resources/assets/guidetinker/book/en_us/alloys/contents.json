@@ -1,0 +1,54 @@
+{
+  "title": "Сплавы",
+  "text": [
+    {
+      "text": "» Свиносталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.pigiron",
+      "paragraph": true
+    },
+    {
+      "text": "» Рыцарская слизь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.knightslime",
+      "paragraph": true
+    },
+    {
+      "text": "» Манюллин",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.manyullyn",
+      "paragraph": true
+    },
+    {
+      "text": "» Обсидиан",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.obsidian",
+      "paragraph": true
+    },
+    {
+      "text": "» Глина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.clay",
+      "paragraph": true
+    },
+    {
+      "text": "» Слизневая сталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.slimesteel",
+      "paragraph": true
+    },
+    {
+      "text": "» Розовое золото",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.rose_gold",
+      "paragraph": true
+    }
+  ]
+}

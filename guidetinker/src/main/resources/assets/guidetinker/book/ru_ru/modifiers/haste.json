@@ -1,0 +1,15 @@
+{
+  "modifier": "haste",
+  "text": [
+    {
+      "text": "Редстоун (блок = 9): скорость добычи и атаки."
+    }
+  ],
+  "effects": [
+    "Ускорение"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword"
+  ]
+}

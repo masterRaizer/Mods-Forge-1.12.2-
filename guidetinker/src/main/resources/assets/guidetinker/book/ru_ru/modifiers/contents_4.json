@@ -1,0 +1,54 @@
+{
+  "title": "Модификаторы (4)",
+  "text": [
+    {
+      "text": "» Взрывной",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.blasting",
+      "paragraph": true
+    },
+    {
+      "text": "» Шалкеровый",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.shulking",
+      "paragraph": true
+    },
+    {
+      "text": "» Пробивание брони",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.pierce",
+      "paragraph": true
+    },
+    {
+      "text": "» Опытный",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.experienced",
+      "paragraph": true
+    },
+    {
+      "text": "» Сверхслизь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.overslime",
+      "paragraph": true
+    },
+    {
+      "text": "» Световая скорость",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.lightspeed",
+      "paragraph": true
+    },
+    {
+      "text": "» Гидравлический",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.hydraulic",
+      "paragraph": true
+    }
+  ]
+}

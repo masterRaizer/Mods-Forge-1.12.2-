@@ -1,0 +1,14 @@
+{
+  "modifier": "harvestwidth",
+  "text": [
+    {
+      "text": "Расширитель (горизонтальный): шире область у молота и т.п."
+    }
+  ],
+  "effects": [
+    "Ширина++"
+  ],
+  "demoTool": [
+    "tconstruct:hammer"
+  ]
+}

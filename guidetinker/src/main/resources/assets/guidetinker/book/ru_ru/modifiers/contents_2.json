@@ -1,0 +1,54 @@
+{
+  "title": "Модификаторы (2)",
+  "text": [
+    {
+      "text": "» Шёлковое касание",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.silktouch",
+      "paragraph": true
+    },
+    {
+      "text": "» Чинящий мох",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.mending_moss",
+      "paragraph": true
+    },
+    {
+      "text": "» Ширина++",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.harvestwidth",
+      "paragraph": true
+    },
+    {
+      "text": "» Высота++",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.harvestheight",
+      "paragraph": true
+    },
+    {
+      "text": "» Огненный",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.fiery",
+      "paragraph": true
+    },
+    {
+      "text": "» Небесная кара",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.smite",
+      "paragraph": true
+    },
+    {
+      "text": "» Гроза членистоногих",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.bane_of_arthopods",
+      "paragraph": true
+    }
+  ]
+}

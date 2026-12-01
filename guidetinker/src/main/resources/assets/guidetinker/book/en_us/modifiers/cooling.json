@@ -1,0 +1,14 @@
+{
+  "modifier": "cooling",
+  "text": [
+    {
+      "text": "Кристаллы призмарина: урон огненным мобам."
+    }
+  ],
+  "effects": [
+    "Охлаждение"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

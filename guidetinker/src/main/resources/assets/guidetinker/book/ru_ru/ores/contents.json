@@ -1,0 +1,40 @@
+{
+  "title": "Руды и ресурсы",
+  "text": [
+    {
+      "text": "» Кобальт и ардит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.cobalt",
+      "paragraph": true
+    },
+    {
+      "text": "» Слизневые острова",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.islands",
+      "paragraph": true
+    },
+    {
+      "text": "» Слизь в плавильне",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.slimes",
+      "paragraph": true
+    },
+    {
+      "text": "» Руды других модов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.other",
+      "paragraph": true
+    },
+    {
+      "text": "» Прочее",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.misc",
+      "paragraph": true
+    }
+  ]
+}

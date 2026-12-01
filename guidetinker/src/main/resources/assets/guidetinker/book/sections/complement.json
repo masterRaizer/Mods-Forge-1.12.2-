@@ -1,0 +1,77 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "complement/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "complement/contents_2.json"
+  },
+  {
+    "name": "melter",
+    "type": "crafting",
+    "data": "complement/melter.json"
+  },
+  {
+    "name": "heater",
+    "type": "crafting",
+    "data": "complement/heater.json"
+  },
+  {
+    "name": "alloy_tank",
+    "type": "crafting",
+    "data": "complement/alloy_tank.json"
+  },
+  {
+    "name": "scorched",
+    "type": "text",
+    "data": "complement/scorched.json"
+  },
+  {
+    "name": "oven",
+    "type": "crafting",
+    "data": "complement/oven.json"
+  },
+  {
+    "name": "oven_rules",
+    "type": "text",
+    "data": "complement/oven_rules.json"
+  },
+  {
+    "name": "oven_rules_2",
+    "type": "text",
+    "data": "complement/oven_rules_2.json"
+  },
+  {
+    "name": "oven_structure",
+    "type": "structure",
+    "data": "complement/oven_structure.json"
+  },
+  {
+    "name": "steel",
+    "type": "text",
+    "data": "complement/steel.json"
+  },
+  {
+    "name": "steel_2",
+    "type": "text",
+    "data": "complement/steel_2.json"
+  },
+  {
+    "name": "mixes",
+    "type": "text",
+    "data": "complement/mixes.json"
+  },
+  {
+    "name": "mixes_2",
+    "type": "text",
+    "data": "complement/mixes_2.json"
+  },
+  {
+    "name": "extras",
+    "type": "text",
+    "data": "complement/extras.json"
+  }
+]

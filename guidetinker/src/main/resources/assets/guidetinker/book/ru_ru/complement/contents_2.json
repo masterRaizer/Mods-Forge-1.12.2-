@@ -1,0 +1,26 @@
+{
+  "title": "Tinkers' Complement (2)",
+  "text": [
+    {
+      "text": "» Сталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.steel",
+      "paragraph": true
+    },
+    {
+      "text": "» Другие смеси",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.mixes",
+      "paragraph": true
+    },
+    {
+      "text": "» Ещё из Complement",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.extras",
+      "paragraph": true
+    }
+  ]
+}

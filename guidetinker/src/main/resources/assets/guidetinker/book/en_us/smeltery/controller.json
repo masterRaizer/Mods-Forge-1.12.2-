@@ -1,0 +1,48 @@
+{
+  "title": "Контроллер плавильни",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:smeltery_controller",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Сердце плавильни: в него кладут предметы для плавки. Один на плавильню, в стене."
+    }
+  ]
+}

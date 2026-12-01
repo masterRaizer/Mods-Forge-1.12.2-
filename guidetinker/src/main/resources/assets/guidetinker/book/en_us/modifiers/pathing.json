@@ -1,0 +1,14 @@
+{
+  "modifier": "pathing",
+  "text": [
+    {
+      "text": "Стальной слиток: ПКМ делает тропинку."
+    }
+  ],
+  "effects": [
+    "Тропинки"
+  ],
+  "demoTool": [
+    "tconstruct:shovel"
+  ]
+}

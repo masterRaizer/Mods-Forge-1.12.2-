@@ -1,0 +1,33 @@
+{
+  "title": "Пьютер",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 3 части олова",
+      "paragraph": true
+    },
+    {
+      "text": "• 1 часть свинца",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "3 слитка олова + 1 свинца = 4 слитка пьютера",
+      "paragraph": true
+    },
+    {
+      "text": "Сильный удар (6), черта «Яростный».",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "modifier": "blast_mining",
+  "text": [
+    {
+      "text": "Порох (динамит = 5)."
+    }
+  ],
+  "effects": [
+    "Подрывная добыча"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

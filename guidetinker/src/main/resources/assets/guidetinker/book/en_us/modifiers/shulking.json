@@ -1,0 +1,14 @@
+{
+  "modifier": "shulking",
+  "text": [
+    {
+      "text": "Плод хоруса: левитация врагов."
+    }
+  ],
+  "effects": [
+    "Шалкеровый"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

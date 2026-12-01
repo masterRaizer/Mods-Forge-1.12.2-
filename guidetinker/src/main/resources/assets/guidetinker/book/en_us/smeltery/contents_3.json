@@ -1,0 +1,12 @@
+{
+  "title": "Плавильня (3)",
+  "text": [
+    {
+      "text": "» Плавильня на максимум",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.max",
+      "paragraph": true
+    }
+  ]
+}

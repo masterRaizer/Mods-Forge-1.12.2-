@@ -1,0 +1,33 @@
+{
+  "title": "Зольная слизь",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 72 мВ золота (½ слитка)",
+      "paragraph": true
+    },
+    {
+      "text": "• 125 мВ ихора (½ магмового шарика слизи)",
+      "paragraph": true
+    },
+    {
+      "text": "• 72 мВ камня (1 булыжник)",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "144 мВ (1 слиток)",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Аметистовая бронза",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• медь и аметист поровну",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "144 мВ меди + 144 мВ аметиста = 144 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "Уровень «Обсидиан», черта «Дробитель».",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Цистерна Тинкерса",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:tinker_tank_controller",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Огромный бак для жидкостей."
+    }
+  ]
+}

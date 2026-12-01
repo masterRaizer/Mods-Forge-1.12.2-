@@ -1,0 +1,33 @@
+{
+  "title": "Глина",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 250 мВ воды",
+      "paragraph": true
+    },
+    {
+      "text": "• 72 мВ камня",
+      "paragraph": true
+    },
+    {
+      "text": "• 144 мВ грязи",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "144 мВ глины",
+      "paragraph": true
+    }
+  ]
+}

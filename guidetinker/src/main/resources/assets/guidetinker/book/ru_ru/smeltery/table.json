@@ -1,0 +1,48 @@
+{
+  "title": "Литейный стол",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:casting",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Отливает слитки, кусочки, части инструментов и отливки. Ставится под кран."
+    }
+  ]
+}

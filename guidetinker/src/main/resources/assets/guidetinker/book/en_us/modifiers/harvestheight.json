@@ -1,0 +1,14 @@
+{
+  "modifier": "harvestheight",
+  "text": [
+    {
+      "text": "Расширитель (вертикальный)."
+    }
+  ],
+  "effects": [
+    "Высота++"
+  ],
+  "demoTool": [
+    "tconstruct:hammer"
+  ]
+}

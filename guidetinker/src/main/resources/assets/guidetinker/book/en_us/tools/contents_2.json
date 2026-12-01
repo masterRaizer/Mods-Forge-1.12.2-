@@ -1,0 +1,54 @@
+{
+  "title": "Инструменты (2)",
+  "text": [
+    {
+      "text": "» Секира",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_lumberaxe",
+      "paragraph": true
+    },
+    {
+      "text": "» Коса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_scythe",
+      "paragraph": true
+    },
+    {
+      "text": "» Палаш",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_broadsword",
+      "paragraph": true
+    },
+    {
+      "text": "» Длинный меч",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_longsword",
+      "paragraph": true
+    },
+    {
+      "text": "» Рапира",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_rapier",
+      "paragraph": true
+    },
+    {
+      "text": "» Сковорода",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_frypan",
+      "paragraph": true
+    },
+    {
+      "text": "» Боевая табличка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tconstruct_battlesign",
+      "paragraph": true
+    }
+  ]
+}

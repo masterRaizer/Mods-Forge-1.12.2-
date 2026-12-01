@@ -1,0 +1,14 @@
+{
+  "modifier": "emerald",
+  "text": [
+    {
+      "text": "Изумруд: +50% прочности."
+    }
+  ],
+  "effects": [
+    "Изумруд"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

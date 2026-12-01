@@ -1,0 +1,14 @@
+{
+  "modifier": "fiery",
+  "text": [
+    {
+      "text": "Огненный порошок: поджигает врагов."
+    }
+  ],
+  "effects": [
+    "Огненный"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

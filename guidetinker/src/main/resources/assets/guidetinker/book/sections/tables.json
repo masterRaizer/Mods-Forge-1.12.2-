@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "tables/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "tables/contents_2.json"
+  },
+  {
+    "name": "pattern",
+    "type": "crafting",
+    "data": "tables/pattern.json"
+  },
+  {
+    "name": "stencil",
+    "type": "crafting",
+    "data": "tables/stencil.json"
+  },
+  {
+    "name": "partbuilder",
+    "type": "crafting",
+    "data": "tables/partbuilder.json"
+  },
+  {
+    "name": "toolstation",
+    "type": "crafting",
+    "data": "tables/toolstation.json"
+  },
+  {
+    "name": "toolforge",
+    "type": "crafting",
+    "data": "tables/toolforge.json"
+  },
+  {
+    "name": "craftingstation",
+    "type": "crafting",
+    "data": "tables/craftingstation.json"
+  },
+  {
+    "name": "chests",
+    "type": "crafting",
+    "data": "tables/chests.json"
+  },
+  {
+    "name": "howto",
+    "type": "text",
+    "data": "tables/howto.json"
+  },
+  {
+    "name": "howto_2",
+    "type": "text",
+    "data": "tables/howto_2.json"
+  }
+]

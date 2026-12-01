@@ -1,0 +1,14 @@
+{
+  "modifier": "tilling",
+  "text": [
+    {
+      "text": "Стальной слиток: ПКМ вспахивает."
+    }
+  ],
+  "effects": [
+    "Вспахивание"
+  ],
+  "demoTool": [
+    "tconstruct:mattock"
+  ]
+}

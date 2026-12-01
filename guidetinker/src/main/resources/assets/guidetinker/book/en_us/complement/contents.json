@@ -1,0 +1,54 @@
+{
+  "title": "Tinkers' Complement",
+  "text": [
+    {
+      "text": "» Плавильник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.melter",
+      "paragraph": true
+    },
+    {
+      "text": "» Нагреватель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.heater",
+      "paragraph": true
+    },
+    {
+      "text": "» Бак сплавов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.alloy_tank",
+      "paragraph": true
+    },
+    {
+      "text": "» Опалённые кирпичи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.scorched",
+      "paragraph": true
+    },
+    {
+      "text": "» Контроллер домны",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.oven",
+      "paragraph": true
+    },
+    {
+      "text": "» Как построить домну",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.oven_rules",
+      "paragraph": true
+    },
+    {
+      "text": "» Схема домны",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.oven_structure",
+      "paragraph": true
+    }
+  ]
+}

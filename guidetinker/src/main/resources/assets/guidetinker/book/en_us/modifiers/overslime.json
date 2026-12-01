@@ -1,0 +1,14 @@
+{
+  "modifier": "overslime",
+  "text": [
+    {
+      "text": "Синий кристалл слизи: слизь вместо прочности."
+    }
+  ],
+  "effects": [
+    "Сверхслизь"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

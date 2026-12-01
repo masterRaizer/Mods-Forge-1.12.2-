@@ -1,0 +1,54 @@
+{
+  "title": "Верстаки",
+  "text": [
+    {
+      "text": "» Пустой шаблон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.pattern",
+      "paragraph": true
+    },
+    {
+      "text": "» Стол шаблонов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.stencil",
+      "paragraph": true
+    },
+    {
+      "text": "» Стол вырезки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.partbuilder",
+      "paragraph": true
+    },
+    {
+      "text": "» Инструментальный стол",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.toolstation",
+      "paragraph": true
+    },
+    {
+      "text": "» Кузница инструментов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.toolforge",
+      "paragraph": true
+    },
+    {
+      "text": "» Станция крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.craftingstation",
+      "paragraph": true
+    },
+    {
+      "text": "» Сундук шаблонов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.chests",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "tools/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "tools/contents_2.json"
+  },
+  {
+    "name": "contents_3",
+    "type": "text",
+    "data": "tools/contents_3.json"
+  },
+  {
+    "name": "contents_4",
+    "type": "text",
+    "data": "tools/contents_4.json"
+  },
+  {
+    "name": "contents_5",
+    "type": "text",
+    "data": "tools/contents_5.json"
+  },
+  {
+    "name": "contents_6",
+    "type": "text",
+    "data": "tools/contents_6.json"
+  },
+  {
+    "name": "tconstruct_pickaxe",
+    "type": "tool",
+    "data": "tools/tconstruct_pickaxe.json"
+  },
+  {
+    "name": "tconstruct_shovel",
+    "type": "tool",
+    "data": "tools/tconstruct_shovel.json"
+  },
+  {
+    "name": "tconstruct_hatchet",
+    "type": "tool",
+    "data": "tools/tconstruct_hatchet.json"
+  },
+  {
+    "name": "tconstruct_mattock",
+    "type": "tool",
+    "data": "tools/tconstruct_mattock.json"
+  },
+  {
+    "name": "tconstruct_kama",
+    "type": "tool",
+    "data": "tools/tconstruct_kama.json"
+  },
+  {
+    "name": "tconstruct_hammer",
+    "type": "tool",
+    "data": "tools/tconstruct_hammer.json"
+  },
+  {
+    "name": "tconstruct_excavator",
+    "type": "tool",
+    "data": "tools/tconstruct_excavator.json"
+  },
+  {
+    "name": "tconstruct_lumberaxe",
+    "type": "tool",
+    "data": "tools/tconstruct_lumberaxe.json"
+  },
+  {
+    "name": "tconstruct_scythe",
+    "type": "tool",
+    "data": "tools/tconstruct_scythe.json"
+  },
+  {
+    "name": "tconstruct_broadsword",
+    "type": "tool",
+    "data": "tools/tconstruct_broadsword.json"
+  },
+  {
+    "name": "tconstruct_longsword",
+    "type": "tool",
+    "data": "tools/tconstruct_longsword.json"
+  },
+  {
+    "name": "tconstruct_rapier",
+    "type": "tool",
+    "data": "tools/tconstruct_rapier.json"
+  },
+  {
+    "name": "tconstruct_frypan",
+    "type": "tool",
+    "data": "tools/tconstruct_frypan.json"
+  },
+  {
+    "name": "tconstruct_battlesign",
+    "type": "tool",
+    "data": "tools/tconstruct_battlesign.json"
+  },
+  {
+    "name": "tconstruct_cleaver",
+    "type": "tool",
+    "data": "tools/tconstruct_cleaver.json"
+  },
+  {
+    "name": "tconstruct_shortbow",
+    "type": "tool",
+    "data": "tools/tconstruct_shortbow.json"
+  },
+  {
+    "name": "tconstruct_longbow",
+    "type": "tool",
+    "data": "tools/tconstruct_longbow.json"
+  },
+  {
+    "name": "tconstruct_crossbow",
+    "type": "tool",
+    "data": "tools/tconstruct_crossbow.json"
+  },
+  {
+    "name": "tconstruct_arrow",
+    "type": "tool",
+    "data": "tools/tconstruct_arrow.json"
+  },
+  {
+    "name": "tconstruct_bolt",
+    "type": "tool",
+    "data": "tools/tconstruct_bolt.json"
+  },
+  {
+    "name": "tconstruct_shuriken",
+    "type": "tool",
+    "data": "tools/tconstruct_shuriken.json"
+  },
+  {
+    "name": "tinkers_reforged_gladius",
+    "type": "tool",
+    "data": "tools/tinkers_reforged_gladius.json"
+  },
+  {
+    "name": "tinkers_reforged_lightsword",
+    "type": "tool",
+    "data": "tools/tinkers_reforged_lightsword.json"
+  },
+  {
+    "name": "tinkersarsenal_boomstick",
+    "type": "tool",
+    "data": "tools/tinkersarsenal_boomstick.json"
+  },
+  {
+    "name": "tinkersarsenal_boomstick_shot",
+    "type": "tool",
+    "data": "tools/tinkersarsenal_boomstick_shot.json"
+  },
+  {
+    "name": "tinkersarsenal_toolshears",
+    "type": "tool",
+    "data": "tools/tinkersarsenal_toolshears.json"
+  },
+  {
+    "name": "tinkersbackports_dagger",
+    "type": "tool",
+    "data": "tools/tinkersbackports_dagger.json"
+  },
+  {
+    "name": "tinkersbackports_cutlass",
+    "type": "tool",
+    "data": "tools/tinkersbackports_cutlass.json"
+  },
+  {
+    "name": "tinkersbackports_pickadze",
+    "type": "tool",
+    "data": "tools/tinkersbackports_pickadze.json"
+  },
+  {
+    "name": "tinkersbackports_battleaxe",
+    "type": "tool",
+    "data": "tools/tinkersbackports_battleaxe.json"
+  },
+  {
+    "name": "tinkersbackports_vein_hammer",
+    "type": "tool",
+    "data": "tools/tinkersbackports_vein_hammer.json"
+  },
+  {
+    "name": "tinkersbackports_javelin",
+    "type": "tool",
+    "data": "tools/tinkersbackports_javelin.json"
+  },
+  {
+    "name": "tinkersbackports_throwing_axe",
+    "type": "tool",
+    "data": "tools/tinkersbackports_throwing_axe.json"
+  },
+  {
+    "name": "tinkersbackports_fishing_rod",
+    "type": "tool",
+    "data": "tools/tinkersbackports_fishing_rod.json"
+  },
+  {
+    "name": "tinkersbackports_war_pick",
+    "type": "tool",
+    "data": "tools/tinkersbackports_war_pick.json"
+  },
+  {
+    "name": "tinkersbackports_minotaur_axe",
+    "type": "tool",
+    "data": "tools/tinkersbackports_minotaur_axe.json"
+  },
+  {
+    "name": "tinkersbackports_melting_pan",
+    "type": "tool",
+    "data": "tools/tinkersbackports_melting_pan.json"
+  },
+  {
+    "name": "tinkersbackports_swasher",
+    "type": "tool",
+    "data": "tools/tinkersbackports_swasher.json"
+  },
+  {
+    "name": "tinkersbackports_throwing_knife",
+    "type": "tool",
+    "data": "tools/tinkersbackports_throwing_knife.json"
+  },
+  {
+    "name": "tinkersbackports_travelers_shield",
+    "type": "tool",
+    "data": "tools/tinkersbackports_travelers_shield.json"
+  },
+  {
+    "name": "tinkersbackports_plate_shield",
+    "type": "tool",
+    "data": "tools/tinkersbackports_plate_shield.json"
+  },
+  {
+    "name": "tinkersbackports_chisel",
+    "type": "tool",
+    "data": "tools/tinkersbackports_chisel.json"
+  }
+]

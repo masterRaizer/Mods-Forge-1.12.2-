@@ -1,0 +1,14 @@
+{
+  "modifier": "bane_of_arthopods",
+  "text": [
+    {
+      "text": "Приготовленный паучий глаз."
+    }
+  ],
+  "effects": [
+    "Гроза членистоногих"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

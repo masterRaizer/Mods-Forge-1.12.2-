@@ -1,0 +1,435 @@
+{
+  "size": [
+    11,
+    5,
+    12
+  ],
+  "structure": [
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "endPos": [
+        9,
+        0,
+        9
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "endPos": [
+        10,
+        1,
+        0
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "endPos": [
+        0,
+        1,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        10,
+        1,
+        0
+      ],
+      "endPos": [
+        10,
+        1,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        1,
+        10
+      ],
+      "endPos": [
+        10,
+        1,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "endPos": [
+        10,
+        2,
+        0
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "endPos": [
+        0,
+        2,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        10,
+        2,
+        0
+      ],
+      "endPos": [
+        10,
+        2,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        2,
+        10
+      ],
+      "endPos": [
+        10,
+        2,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        3,
+        0
+      ],
+      "endPos": [
+        10,
+        3,
+        0
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        3,
+        0
+      ],
+      "endPos": [
+        0,
+        3,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        10,
+        3,
+        0
+      ],
+      "endPos": [
+        10,
+        3,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        3,
+        10
+      ],
+      "endPos": [
+        10,
+        3,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        4,
+        0
+      ],
+      "endPos": [
+        10,
+        4,
+        0
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        4,
+        0
+      ],
+      "endPos": [
+        0,
+        4,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        10,
+        4,
+        0
+      ],
+      "endPos": [
+        10,
+        4,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        0,
+        4,
+        10
+      ],
+      "endPos": [
+        10,
+        4,
+        10
+      ],
+      "block": "tconstruct:seared",
+      "meta": 3
+    },
+    {
+      "pos": [
+        5,
+        1,
+        10
+      ],
+      "endPos": [
+        5,
+        1,
+        10
+      ],
+      "block": "tconstruct:smeltery_controller",
+      "state": {
+        "facing": "south",
+        "active": "true"
+      }
+    },
+    {
+      "pos": [
+        2,
+        1,
+        10
+      ],
+      "endPos": [
+        2,
+        1,
+        10
+      ],
+      "block": "tconstruct:smeltery_io",
+      "state": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        2,
+        1,
+        11
+      ],
+      "endPos": [
+        2,
+        1,
+        11
+      ],
+      "block": "tconstruct:faucet",
+      "state": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        8,
+        1,
+        10
+      ],
+      "endPos": [
+        8,
+        1,
+        10
+      ],
+      "block": "tconstruct:smeltery_io",
+      "state": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        8,
+        1,
+        11
+      ],
+      "endPos": [
+        8,
+        1,
+        11
+      ],
+      "block": "tconstruct:faucet",
+      "state": {
+        "facing": "south"
+      }
+    },
+    {
+      "pos": [
+        2,
+        0,
+        11
+      ],
+      "endPos": [
+        2,
+        0,
+        11
+      ],
+      "block": "tconstruct:casting",
+      "meta": 1
+    },
+    {
+      "pos": [
+        8,
+        0,
+        11
+      ],
+      "endPos": [
+        8,
+        0,
+        11
+      ],
+      "block": "tconstruct:casting",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        1,
+        2
+      ],
+      "endPos": [
+        0,
+        1,
+        2
+      ],
+      "block": "tconstruct:seared_tank"
+    },
+    {
+      "pos": [
+        10,
+        1,
+        2
+      ],
+      "endPos": [
+        10,
+        1,
+        2
+      ],
+      "block": "tconstruct:seared_tank"
+    },
+    {
+      "pos": [
+        0,
+        1,
+        8
+      ],
+      "endPos": [
+        0,
+        1,
+        8
+      ],
+      "block": "tconstruct:seared_tank"
+    },
+    {
+      "pos": [
+        10,
+        1,
+        8
+      ],
+      "endPos": [
+        10,
+        1,
+        8
+      ],
+      "block": "tconstruct:seared_tank"
+    },
+    {
+      "pos": [
+        4,
+        2,
+        10
+      ],
+      "endPos": [
+        6,
+        3,
+        10
+      ],
+      "block": "tconstruct:seared_glass"
+    },
+    {
+      "pos": [
+        2,
+        1,
+        0
+      ],
+      "endPos": [
+        2,
+        1,
+        0
+      ],
+      "block": "tconstruct:seared_tank",
+      "meta": 2
+    }
+  ]
+}

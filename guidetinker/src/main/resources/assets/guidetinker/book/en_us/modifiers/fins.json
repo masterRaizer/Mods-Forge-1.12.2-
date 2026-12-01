@@ -1,0 +1,14 @@
+{
+  "modifier": "fins",
+  "text": [
+    {
+      "text": "Сырая рыба: быстрее под водой."
+    }
+  ],
+  "effects": [
+    "Плавники"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

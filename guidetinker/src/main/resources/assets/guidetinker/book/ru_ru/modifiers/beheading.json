@@ -1,0 +1,14 @@
+{
+  "modifier": "beheading",
+  "text": [
+    {
+      "text": "Эндер-жемчуг (+ обсидиан): головы мобов."
+    }
+  ],
+  "effects": [
+    "Обезглавливание"
+  ],
+  "demoTool": [
+    "tconstruct:cleaver"
+  ]
+}

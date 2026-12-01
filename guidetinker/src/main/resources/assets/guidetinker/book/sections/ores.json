@@ -1,0 +1,62 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "ores/contents.json"
+  },
+  {
+    "name": "cobalt",
+    "type": "text",
+    "data": "ores/cobalt.json"
+  },
+  {
+    "name": "cobalt_2",
+    "type": "text",
+    "data": "ores/cobalt_2.json"
+  },
+  {
+    "name": "islands",
+    "type": "text",
+    "data": "ores/islands.json"
+  },
+  {
+    "name": "islands_2",
+    "type": "text",
+    "data": "ores/islands_2.json"
+  },
+  {
+    "name": "slimes",
+    "type": "text",
+    "data": "ores/slimes.json"
+  },
+  {
+    "name": "slimes_2",
+    "type": "text",
+    "data": "ores/slimes_2.json"
+  },
+  {
+    "name": "other",
+    "type": "text",
+    "data": "ores/other.json"
+  },
+  {
+    "name": "other_2",
+    "type": "text",
+    "data": "ores/other_2.json"
+  },
+  {
+    "name": "misc",
+    "type": "text",
+    "data": "ores/misc.json"
+  },
+  {
+    "name": "misc_2",
+    "type": "text",
+    "data": "ores/misc_2.json"
+  },
+  {
+    "name": "misc_3",
+    "type": "text",
+    "data": "ores/misc_3.json"
+  }
+]

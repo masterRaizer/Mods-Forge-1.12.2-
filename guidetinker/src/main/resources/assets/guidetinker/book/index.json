@@ -1,0 +1,131 @@
+[
+  {
+    "name": "intro",
+    "icon": {
+      "item": {
+        "id": "guidetinker:guide"
+      }
+    },
+    "data": "sections/intro.json"
+  },
+  {
+    "name": "tables",
+    "icon": {
+      "item": {
+        "id": "tconstruct:tooltables",
+        "damage": 3
+      }
+    },
+    "data": "sections/tables.json"
+  },
+  {
+    "name": "smeltery",
+    "icon": {
+      "item": {
+        "id": "tconstruct:smeltery_controller"
+      }
+    },
+    "data": "sections/smeltery.json"
+  },
+  {
+    "name": "furnace",
+    "icon": {
+      "item": {
+        "id": "tconstruct:seared_furnace_controller"
+      }
+    },
+    "data": "sections/furnace.json"
+  },
+  {
+    "name": "complement",
+    "icon": {
+      "item": {
+        "id": "tcomplement:high_oven_controller"
+      }
+    },
+    "data": "sections/complement.json"
+  },
+  {
+    "name": "ores",
+    "icon": {
+      "item": {
+        "id": "tconstruct:ore"
+      }
+    },
+    "data": "sections/ores.json"
+  },
+  {
+    "name": "alloys",
+    "icon": {
+      "item": {
+        "id": "tconstruct:ingots",
+        "damage": 2
+      }
+    },
+    "data": "sections/alloys.json"
+  },
+  {
+    "name": "materials",
+    "icon": {
+      "item": {
+        "id": "minecraft:iron_ingot"
+      }
+    },
+    "data": "sections/materials.json"
+  },
+  {
+    "name": "bowmaterials",
+    "icon": {
+      "item": {
+        "id": "minecraft:bow"
+      }
+    },
+    "data": "sections/bowmaterials.json"
+  },
+  {
+    "name": "tools",
+    "icon": {
+      "item": {
+        "id": "minecraft:iron_pickaxe"
+      }
+    },
+    "data": "sections/tools.json"
+  },
+  {
+    "name": "modifiers",
+    "icon": {
+      "item": {
+        "id": "minecraft:redstone"
+      }
+    },
+    "data": "sections/modifiers.json"
+  },
+  {
+    "name": "armor",
+    "icon": {
+      "item": {
+        "id": "conarm:armorstation"
+      }
+    },
+    "data": "sections/armor.json"
+  },
+  {
+    "name": "backports",
+    "icon": {
+      "item": {
+        "id": "tinkersbackports:slimesteel_ingot"
+      }
+    },
+    "data": "sections/backports.json"
+  },
+  {
+    "name": "addons",
+    "icon": {
+      "item": {
+        "id": "tinkersaddons:modifier_item",
+        "damage": 3
+      }
+    },
+    "data": "sections/addons.json"
+  }
+]

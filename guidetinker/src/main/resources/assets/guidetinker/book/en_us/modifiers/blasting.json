@@ -1,0 +1,14 @@
+{
+  "modifier": "blasting",
+  "text": [
+    {
+      "text": "Динамит."
+    }
+  ],
+  "effects": [
+    "Взрывной"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

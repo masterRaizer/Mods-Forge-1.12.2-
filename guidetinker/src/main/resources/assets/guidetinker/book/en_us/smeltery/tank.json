@@ -1,0 +1,48 @@
+{
+  "title": "Обожжённый резервуар",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:seared_tank",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Хранит топливо (лаву). Нужен хотя бы один в стене. Чем больше, тем дольше горит."
+    }
+  ]
+}

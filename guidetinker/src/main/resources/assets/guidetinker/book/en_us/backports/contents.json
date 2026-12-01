@@ -1,0 +1,47 @@
+{
+  "title": "Tinkers' Backports",
+  "text": [
+    {
+      "text": "» Tinkers' Backports",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:backports.about",
+      "paragraph": true
+    },
+    {
+      "text": "» Контейнеры сердец",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:backports.hearts",
+      "paragraph": true
+    },
+    {
+      "text": "» Посохи слизи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:backports.staffs",
+      "paragraph": true
+    },
+    {
+      "text": "» Слизневая броня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:backports.slimearmor",
+      "paragraph": true
+    },
+    {
+      "text": "» Дерево слизи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:backports.woods",
+      "paragraph": true
+    },
+    {
+      "text": "» Мелочи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:backports.misc",
+      "paragraph": true
+    }
+  ]
+}

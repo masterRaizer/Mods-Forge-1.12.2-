@@ -1,0 +1,12 @@
+{
+  "title": "Верстаки (2)",
+  "text": [
+    {
+      "text": "» Как собрать инструмент",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.howto",
+      "paragraph": true
+    }
+  ]
+}

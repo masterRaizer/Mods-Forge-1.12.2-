@@ -1,0 +1,23 @@
+{
+  "title": "С чего начать (3)",
+  "text": [
+    {
+      "text": "5. Домна Tinkers' Complement - сталь. Броня Construct's Armory. Прокачка инструментов.",
+      "paragraph": true
+    },
+    {
+      "text": "Tinkers' Complement",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:complement.contents",
+      "paragraph": true
+    },
+    {
+      "text": "Броня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:armor.contents",
+      "paragraph": true
+    }
+  ]
+}

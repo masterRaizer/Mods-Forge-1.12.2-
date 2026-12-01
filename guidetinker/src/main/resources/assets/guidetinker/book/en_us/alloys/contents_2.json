@@ -1,0 +1,54 @@
+{
+  "title": "Сплавы (2)",
+  "text": [
+    {
+      "text": "» Пьютер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.pewter",
+      "paragraph": true
+    },
+    {
+      "text": "» Аметистовая бронза",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.amethyst_bronze",
+      "paragraph": true
+    },
+    {
+      "text": "» Гепатизон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.hepatizon",
+      "paragraph": true
+    },
+    {
+      "text": "» Королевская слизь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.queens_slime",
+      "paragraph": true
+    },
+    {
+      "text": "» Зольная слизь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.cinderslime",
+      "paragraph": true
+    },
+    {
+      "text": "» Никросил",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.nicrosil",
+      "paragraph": true
+    },
+    {
+      "text": "» Лавиум",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.lavium",
+      "paragraph": true
+    }
+  ]
+}

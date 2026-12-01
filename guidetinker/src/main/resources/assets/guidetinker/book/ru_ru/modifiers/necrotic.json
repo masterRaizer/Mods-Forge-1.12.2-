@@ -1,0 +1,14 @@
+{
+  "modifier": "necrotic",
+  "text": [
+    {
+      "text": "Некротическая кость: лечит от ударов."
+    }
+  ],
+  "effects": [
+    "Некротический"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Литейный жёлоб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:channel",
+    "amount": 3
+  },
+  "description": [
+    {
+      "text": "Разводит расплав от крана к нескольким столам."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Плавильня (2)",
+  "text": [
+    {
+      "text": "» Жёлоб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.channel",
+      "paragraph": true
+    },
+    {
+      "text": "» Как построить",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.rules",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо и температура",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Отливки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.casting",
+      "paragraph": true
+    },
+    {
+      "text": "» Что сколько даёт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.melting",
+      "paragraph": true
+    },
+    {
+      "text": "» Схема: малая",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.structure_small",
+      "paragraph": true
+    },
+    {
+      "text": "» Схема: максимальная",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.structure_max",
+      "paragraph": true
+    }
+  ]
+}

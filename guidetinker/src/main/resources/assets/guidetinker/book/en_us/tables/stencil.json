@@ -1,0 +1,32 @@
+{
+  "title": "Стол шаблонов",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:pattern"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:tooltables",
+    "damage": 1,
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Превращает пустой шаблон в узор нужной части: голова кирки, рукоять, связка и т.д."
+    }
+  ]
+}

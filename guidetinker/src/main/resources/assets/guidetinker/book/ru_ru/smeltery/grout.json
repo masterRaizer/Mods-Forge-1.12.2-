@@ -1,0 +1,48 @@
+{
+  "title": "Раствор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:gravel"
+      },
+      {
+        "id": "minecraft:sand"
+      },
+      {
+        "id": "minecraft:gravel"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:sand"
+      },
+      {
+        "id": "minecraft:clay"
+      },
+      {
+        "id": "minecraft:sand"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gravel"
+      },
+      {
+        "id": "minecraft:sand"
+      },
+      {
+        "id": "minecraft:gravel"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:soil",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Раствор (глина + песок + гравий) переплавьте в обычной печи - получится обожжённый кирпич. Из кирпичей - все блоки плавильни. 4 кирпича = блок обожжённых кирпичей."
+    }
+  ]
+}

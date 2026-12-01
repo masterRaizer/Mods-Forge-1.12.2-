@@ -1,0 +1,14 @@
+{
+  "modifier": "crystalshot",
+  "text": [
+    {
+      "text": "Зелёный кристалл слизи: лук стреляет кристаллами."
+    }
+  ],
+  "effects": [
+    "Кристаллический выстрел"
+  ],
+  "demoTool": [
+    "tconstruct:shortbow"
+  ]
+}

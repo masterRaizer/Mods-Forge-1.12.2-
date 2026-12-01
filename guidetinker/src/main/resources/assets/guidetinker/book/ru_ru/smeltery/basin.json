@@ -1,0 +1,49 @@
+{
+  "title": "Литейный чан",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:casting",
+    "damage": 1,
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Отливает блоки (1296 мВ)."
+    }
+  ]
+}

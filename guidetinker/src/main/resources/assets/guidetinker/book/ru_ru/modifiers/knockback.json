@@ -1,0 +1,14 @@
+{
+  "modifier": "knockback",
+  "text": [
+    {
+      "text": "Поршень."
+    }
+  ],
+  "effects": [
+    "Отбрасывание"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

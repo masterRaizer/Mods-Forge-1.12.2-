@@ -1,0 +1,31 @@
+{
+  "title": "Пустой шаблон",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:pattern",
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Основа всего: из шаблонов делают столы, а на столе шаблонов - узоры частей."
+    }
+  ]
+}

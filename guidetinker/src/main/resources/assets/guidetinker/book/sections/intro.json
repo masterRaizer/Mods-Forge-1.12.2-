@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "intro/contents.json"
+  },
+  {
+    "name": "welcome",
+    "type": "text",
+    "data": "intro/welcome.json"
+  },
+  {
+    "name": "welcome_2",
+    "type": "text",
+    "data": "intro/welcome_2.json"
+  },
+  {
+    "name": "path",
+    "type": "text",
+    "data": "intro/path.json"
+  },
+  {
+    "name": "path_2",
+    "type": "text",
+    "data": "intro/path_2.json"
+  },
+  {
+    "name": "path_3",
+    "type": "text",
+    "data": "intro/path_3.json"
+  },
+  {
+    "name": "units",
+    "type": "text",
+    "data": "intro/units.json"
+  },
+  {
+    "name": "units_2",
+    "type": "text",
+    "data": "intro/units_2.json"
+  }
+]

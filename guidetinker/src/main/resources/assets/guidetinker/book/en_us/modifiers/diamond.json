@@ -1,0 +1,14 @@
+{
+  "modifier": "diamond",
+  "text": [
+    {
+      "text": "Алмаз: +500 прочности, +1 уровень добычи."
+    }
+  ],
+  "effects": [
+    "Алмаз"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Кивиум",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 1000 мВ стекла (1 песок)",
+      "paragraph": true
+    },
+    {
+      "text": "• 288 мВ ардита (2 слитка)",
+      "paragraph": true
+    },
+    {
+      "text": "• 125 мВ фиолетовой слизи",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "144 мВ (1 слиток)",
+      "paragraph": true
+    }
+  ]
+}

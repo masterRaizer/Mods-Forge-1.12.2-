@@ -1,0 +1,47 @@
+{
+  "title": "Модификаторы (6)",
+  "text": [
+    {
+      "text": "» Вспахивание",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.tilling",
+      "paragraph": true
+    },
+    {
+      "text": "» Тропинки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.pathing",
+      "paragraph": true
+    },
+    {
+      "text": "» Поджигатель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.firestarter",
+      "paragraph": true
+    },
+    {
+      "text": "» Кристаллический выстрел",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.crystalshot",
+      "paragraph": true
+    },
+    {
+      "text": "» Самопочинка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.auto_repair",
+      "paragraph": true
+    },
+    {
+      "text": "» Набор: доп. слот",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.bonus_modifier_1",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "modifier": "soulbound",
+  "text": [
+    {
+      "text": "Звезда Незера: остаётся после смерти."
+    }
+  ],
+  "effects": [
+    "Привязка души"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

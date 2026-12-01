@@ -1,0 +1,15 @@
+{
+  "modifier": "luck",
+  "text": [
+    {
+      "text": "Лазурит (блок = 9): Удача/Добыча."
+    }
+  ],
+  "effects": [
+    "Удача"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe",
+    "tconstruct:broadsword"
+  ]
+}

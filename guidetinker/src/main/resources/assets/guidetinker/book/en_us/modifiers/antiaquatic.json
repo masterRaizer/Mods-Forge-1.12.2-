@@ -1,0 +1,14 @@
+{
+  "modifier": "antiaquatic",
+  "text": [
+    {
+      "text": "Иглобрюх: урон морским мобам."
+    }
+  ],
+  "effects": [
+    "Антиводный"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

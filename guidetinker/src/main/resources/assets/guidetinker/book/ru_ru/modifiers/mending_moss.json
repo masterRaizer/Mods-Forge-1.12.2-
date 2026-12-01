@@ -1,0 +1,14 @@
+{
+  "modifier": "mending_moss",
+  "text": [
+    {
+      "text": "Чинящий мох: инструмент сам чинится."
+    }
+  ],
+  "effects": [
+    "Чинящий мох"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

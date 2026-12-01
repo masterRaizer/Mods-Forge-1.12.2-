@@ -1,0 +1,48 @@
+{
+  "title": "Сток",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:smeltery_io",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Через сток расплав выливается наружу. Снаружи на сток ставят кран."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "modifier": "pierce",
+  "text": [
+    {
+      "text": "Колья пунджи."
+    }
+  ],
+  "effects": [
+    "Пробивание брони"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

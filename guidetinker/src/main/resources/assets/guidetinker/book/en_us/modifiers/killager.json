@@ -1,0 +1,14 @@
+{
+  "modifier": "killager",
+  "text": [
+    {
+      "text": "Тотем бессмертия: урон жителям и разбойникам."
+    }
+  ],
+  "effects": [
+    "Убийца"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

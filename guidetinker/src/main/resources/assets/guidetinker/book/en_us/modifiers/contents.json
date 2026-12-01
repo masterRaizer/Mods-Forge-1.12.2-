@@ -1,0 +1,54 @@
+{
+  "title": "Модификаторы",
+  "text": [
+    {
+      "text": "» Как ставить",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.howto",
+      "paragraph": true
+    },
+    {
+      "text": "» Ускорение",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.haste",
+      "paragraph": true
+    },
+    {
+      "text": "» Удача",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.luck",
+      "paragraph": true
+    },
+    {
+      "text": "» Острота",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.sharpness",
+      "paragraph": true
+    },
+    {
+      "text": "» Алмаз",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.diamond",
+      "paragraph": true
+    },
+    {
+      "text": "» Изумруд",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.emerald",
+      "paragraph": true
+    },
+    {
+      "text": "» Укрепление",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:modifiers.reinforced",
+      "paragraph": true
+    }
+  ]
+}

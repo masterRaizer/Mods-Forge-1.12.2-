@@ -1,0 +1,14 @@
+{
+  "modifier": "smite",
+  "text": [
+    {
+      "text": "Освящённая земля: урон нежити."
+    }
+  ],
+  "effects": [
+    "Небесная кара"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

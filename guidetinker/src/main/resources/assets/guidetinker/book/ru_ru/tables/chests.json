@@ -1,0 +1,32 @@
+{
+  "title": "Сундук шаблонов",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:pattern"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:chest"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:tooltables",
+    "damage": 4,
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Хранит шаблоны и отливки; стоя рядом со столом, отдаёт их прямо в его окно."
+    }
+  ]
+}

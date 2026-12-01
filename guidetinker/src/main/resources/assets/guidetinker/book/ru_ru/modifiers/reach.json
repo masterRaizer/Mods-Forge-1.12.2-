@@ -1,0 +1,14 @@
+{
+  "modifier": "reach",
+  "text": [
+    {
+      "text": "Слиток королевской слизи: +1,5 блока дальности."
+    }
+  ],
+  "effects": [
+    "Досягаемость"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Обожжённая печь",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:seared_furnace_controller",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Большая печь: обжигает и жарит много предметов сразу (руду, еду...) на лаве."
+    }
+  ]
+}

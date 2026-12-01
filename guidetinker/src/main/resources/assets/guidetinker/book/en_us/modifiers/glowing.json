@@ -1,0 +1,14 @@
+{
+  "modifier": "glowing",
+  "text": [
+    {
+      "text": "Светокаменная пыль: ставит свет по ПКМ."
+    }
+  ],
+  "effects": [
+    "Светящийся"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

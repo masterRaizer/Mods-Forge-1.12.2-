@@ -1,0 +1,52 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "armor/contents.json"
+  },
+  {
+    "name": "station",
+    "type": "crafting",
+    "data": "armor/station.json"
+  },
+  {
+    "name": "forge",
+    "type": "crafting",
+    "data": "armor/forge.json"
+  },
+  {
+    "name": "parts",
+    "type": "text",
+    "data": "armor/parts.json"
+  },
+  {
+    "name": "parts_2",
+    "type": "text",
+    "data": "armor/parts_2.json"
+  },
+  {
+    "name": "mods",
+    "type": "text",
+    "data": "armor/mods.json"
+  },
+  {
+    "name": "mods_2",
+    "type": "text",
+    "data": "armor/mods_2.json"
+  },
+  {
+    "name": "mods_3",
+    "type": "text",
+    "data": "armor/mods_3.json"
+  },
+  {
+    "name": "travel",
+    "type": "text",
+    "data": "armor/travel.json"
+  },
+  {
+    "name": "travel_2",
+    "type": "text",
+    "data": "armor/travel_2.json"
+  }
+]

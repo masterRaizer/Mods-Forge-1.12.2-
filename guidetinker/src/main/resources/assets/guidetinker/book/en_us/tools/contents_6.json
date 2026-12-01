@@ -1,0 +1,54 @@
+{
+  "title": "Инструменты (6)",
+  "text": [
+    {
+      "text": "» Топор минотавра",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_minotaur_axe",
+      "paragraph": true
+    },
+    {
+      "text": "» Плавящая сковорода",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_melting_pan",
+      "paragraph": true
+    },
+    {
+      "text": "» Меч-ружьё",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_swasher",
+      "paragraph": true
+    },
+    {
+      "text": "» Метательные ножи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_throwing_knife",
+      "paragraph": true
+    },
+    {
+      "text": "» Щит путешественника",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_travelers_shield",
+      "paragraph": true
+    },
+    {
+      "text": "» Латный щит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_plate_shield",
+      "paragraph": true
+    },
+    {
+      "text": "» Долото",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_chisel",
+      "paragraph": true
+    }
+  ]
+}

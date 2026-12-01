@@ -1,0 +1,33 @@
+{
+  "title": "Гепатизон",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 144 мВ меди (1 слиток)",
+      "paragraph": true
+    },
+    {
+      "text": "• 72 мВ кобальта (½ слитка)",
+      "paragraph": true
+    },
+    {
+      "text": "• 72 мВ кварца (½ кварца)",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "144 мВ (1 слиток)",
+      "paragraph": true
+    }
+  ]
+}

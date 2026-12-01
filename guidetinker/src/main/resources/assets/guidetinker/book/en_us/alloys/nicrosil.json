@@ -1,0 +1,33 @@
+{
+  "title": "Никросил",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 144 мВ никеля (1 слиток)",
+      "paragraph": true
+    },
+    {
+      "text": "• 333 мВ изумруда (½ изумруда)",
+      "paragraph": true
+    },
+    {
+      "text": "• 72 мВ кварца (½ кварца)",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "288 мВ (2 слитка)",
+      "paragraph": true
+    }
+  ]
+}

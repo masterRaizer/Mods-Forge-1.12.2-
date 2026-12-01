@@ -1,0 +1,7 @@
+[
+  {
+    "name": "intro",
+    "type": "text",
+    "data": "materials/intro.json"
+  }
+]

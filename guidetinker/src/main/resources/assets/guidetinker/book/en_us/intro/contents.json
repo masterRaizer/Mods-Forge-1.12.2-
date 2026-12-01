@@ -1,0 +1,26 @@
+{
+  "title": "Вступление",
+  "text": [
+    {
+      "text": "» Справочник Тинкерса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» С чего начать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.path",
+      "paragraph": true
+    },
+    {
+      "text": "» Меры жидкого металла",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.units",
+      "paragraph": true
+    }
+  ]
+}

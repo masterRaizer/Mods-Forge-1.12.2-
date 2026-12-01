@@ -1,0 +1,14 @@
+{
+  "modifier": "firestarter",
+  "text": [
+    {
+      "text": "Стальной слиток: Shift+ПКМ поджигает."
+    }
+  ],
+  "effects": [
+    "Поджигатель"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

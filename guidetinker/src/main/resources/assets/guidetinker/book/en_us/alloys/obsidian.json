@@ -1,0 +1,29 @@
+{
+  "title": "Обсидиан",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 125 мВ воды",
+      "paragraph": true
+    },
+    {
+      "text": "• 125 мВ лавы",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "36 мВ обсидиана",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Слизневая сталь",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 72 мВ железа (½ слитка)",
+      "paragraph": true
+    },
+    {
+      "text": "• 125 мВ синей слизи (½ синего шарика)",
+      "paragraph": true
+    },
+    {
+      "text": "• 72 мВ камня (1 булыжник)",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "144 мВ (1 слиток)",
+      "paragraph": true
+    }
+  ]
+}

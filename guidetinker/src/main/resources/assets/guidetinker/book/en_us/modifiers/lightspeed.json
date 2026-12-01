@@ -1,0 +1,14 @@
+{
+  "modifier": "lightspeed",
+  "text": [
+    {
+      "text": "Светокамень (блок = 4): быстрее на свету."
+    }
+  ],
+  "effects": [
+    "Световая скорость"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

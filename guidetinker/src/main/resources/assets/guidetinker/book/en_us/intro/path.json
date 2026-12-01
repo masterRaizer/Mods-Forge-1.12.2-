@@ -1,0 +1,27 @@
+{
+  "title": "С чего начать",
+  "text": [
+    {
+      "text": "1. Шаблоны и столы: стол шаблонов, стол вырезки, инструментальный стол. Первые инструменты - из камня, кремня, кости.",
+      "paragraph": true
+    },
+    {
+      "text": "Верстаки Тинкерса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tables.contents",
+      "paragraph": true
+    },
+    {
+      "text": "2. Раствор, обожжённые кирпичи и плавильня. С ней - железо, золото и отливки.",
+      "paragraph": true
+    },
+    {
+      "text": "Плавильня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.contents",
+      "paragraph": true
+    }
+  ]
+}

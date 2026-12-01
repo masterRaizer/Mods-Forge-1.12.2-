@@ -1,0 +1,14 @@
+{
+  "modifier": "experienced",
+  "text": [
+    {
+      "text": "Пузырёк опыта: +50% опыта."
+    }
+  ],
+  "effects": [
+    "Опытный"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

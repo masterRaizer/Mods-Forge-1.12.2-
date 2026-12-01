@@ -1,0 +1,14 @@
+{
+  "modifier": "webbed",
+  "text": [
+    {
+      "text": "Паутина: замедляет врагов."
+    }
+  ],
+  "effects": [
+    "Паутина"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword"
+  ]
+}

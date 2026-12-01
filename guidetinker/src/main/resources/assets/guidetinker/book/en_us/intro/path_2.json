@@ -1,0 +1,27 @@
+{
+  "title": "С чего начать (2)",
+  "text": [
+    {
+      "text": "3. Свиносталь, рыцарская слизь, слизневая сталь, розовое золото - первые сильные металлы.",
+      "paragraph": true
+    },
+    {
+      "text": "Сплавы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.contents",
+      "paragraph": true
+    },
+    {
+      "text": "4. Обсидиановая кирка (уровень «Кобальт») - чтобы копать кобальт и ардит в Незере. Из них - манюллин.",
+      "paragraph": true
+    },
+    {
+      "text": "Руды и ресурсы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.contents",
+      "paragraph": true
+    }
+  ]
+}

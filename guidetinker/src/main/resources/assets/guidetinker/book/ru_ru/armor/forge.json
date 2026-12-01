@@ -1,0 +1,48 @@
+{
+  "title": "Бронная кузница",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:seared"
+      },
+      {
+        "id": "tconstruct:seared"
+      },
+      {
+        "id": "tconstruct:seared"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_block"
+      },
+      {
+        "id": "conarm:armorstation"
+      },
+      {
+        "id": "minecraft:iron_block"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_block"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_block"
+      }
+    ]
+  ],
+  "result": {
+    "id": "conarm:armorforge",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "То же, что станция, но красивее; вместо железных блоков - любые металлические блоки Тинкерса."
+    }
+  ]
+}

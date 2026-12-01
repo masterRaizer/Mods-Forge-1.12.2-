@@ -1,0 +1,54 @@
+{
+  "title": "Плавильня",
+  "text": [
+    {
+      "text": "» Раствор и кирпичи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.grout",
+      "paragraph": true
+    },
+    {
+      "text": "» Контроллер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.controller",
+      "paragraph": true
+    },
+    {
+      "text": "» Резервуар",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.tank",
+      "paragraph": true
+    },
+    {
+      "text": "» Сток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.drain",
+      "paragraph": true
+    },
+    {
+      "text": "» Кран",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.faucet",
+      "paragraph": true
+    },
+    {
+      "text": "» Литейный стол",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.table",
+      "paragraph": true
+    },
+    {
+      "text": "» Литейный чан",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:smeltery.basin",
+      "paragraph": true
+    }
+  ]
+}

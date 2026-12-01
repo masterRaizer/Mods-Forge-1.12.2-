@@ -1,0 +1,48 @@
+{
+  "title": "Плавильник",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:seared_tank"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "tcomplement:melter",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Маленькая плавильня в один блок: плавит по одному предмету, без сплавов. Снизу - обожжённый нагреватель с твёрдым топливом или резервуар с лавой. Удобен в самом начале."
+    }
+  ]
+}

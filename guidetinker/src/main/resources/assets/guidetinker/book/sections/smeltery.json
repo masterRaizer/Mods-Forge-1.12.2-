@@ -1,0 +1,122 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "smeltery/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "smeltery/contents_2.json"
+  },
+  {
+    "name": "contents_3",
+    "type": "text",
+    "data": "smeltery/contents_3.json"
+  },
+  {
+    "name": "grout",
+    "type": "crafting",
+    "data": "smeltery/grout.json"
+  },
+  {
+    "name": "controller",
+    "type": "crafting",
+    "data": "smeltery/controller.json"
+  },
+  {
+    "name": "tank",
+    "type": "crafting",
+    "data": "smeltery/tank.json"
+  },
+  {
+    "name": "drain",
+    "type": "crafting",
+    "data": "smeltery/drain.json"
+  },
+  {
+    "name": "faucet",
+    "type": "crafting",
+    "data": "smeltery/faucet.json"
+  },
+  {
+    "name": "table",
+    "type": "crafting",
+    "data": "smeltery/table.json"
+  },
+  {
+    "name": "basin",
+    "type": "crafting",
+    "data": "smeltery/basin.json"
+  },
+  {
+    "name": "channel",
+    "type": "crafting",
+    "data": "smeltery/channel.json"
+  },
+  {
+    "name": "rules",
+    "type": "text",
+    "data": "smeltery/rules.json"
+  },
+  {
+    "name": "rules_2",
+    "type": "text",
+    "data": "smeltery/rules_2.json"
+  },
+  {
+    "name": "fuel",
+    "type": "text",
+    "data": "smeltery/fuel.json"
+  },
+  {
+    "name": "fuel_2",
+    "type": "text",
+    "data": "smeltery/fuel_2.json"
+  },
+  {
+    "name": "casting",
+    "type": "text",
+    "data": "smeltery/casting.json"
+  },
+  {
+    "name": "casting_2",
+    "type": "text",
+    "data": "smeltery/casting_2.json"
+  },
+  {
+    "name": "melting",
+    "type": "text",
+    "data": "smeltery/melting.json"
+  },
+  {
+    "name": "melting_2",
+    "type": "text",
+    "data": "smeltery/melting_2.json"
+  },
+  {
+    "name": "structure_small",
+    "type": "structure",
+    "data": "smeltery/structure_small.json"
+  },
+  {
+    "name": "structure_max",
+    "type": "structure",
+    "data": "smeltery/structure_max.json"
+  },
+  {
+    "name": "max",
+    "type": "text",
+    "data": "smeltery/max.json"
+  },
+  {
+    "name": "max_2",
+    "type": "text",
+    "data": "smeltery/max_2.json"
+  },
+  {
+    "name": "max_3",
+    "type": "text",
+    "data": "smeltery/max_3.json"
+  }
+]

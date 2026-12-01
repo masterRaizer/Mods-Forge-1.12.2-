@@ -1,0 +1,15 @@
+{
+  "modifier": "sharpness",
+  "text": [
+    {
+      "text": "Кварц (блок = 4): больше урона."
+    }
+  ],
+  "effects": [
+    "Острота"
+  ],
+  "demoTool": [
+    "tconstruct:broadsword",
+    "tconstruct:hatchet"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Рыцарская слизь",
+  "text": [
+    {
+      "text": "Что залить в плавильню:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• 72 мВ железа (½ слитка)",
+      "paragraph": true
+    },
+    {
+      "text": "• 125 мВ фиолетовой слизи (½ фиолетового шарика)",
+      "paragraph": true
+    },
+    {
+      "text": "• 144 мВ камня (2 булыжника)",
+      "paragraph": true
+    },
+    {
+      "text": "Получится:",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "72 мВ (½ слитка)",
+      "paragraph": true
+    }
+  ]
+}

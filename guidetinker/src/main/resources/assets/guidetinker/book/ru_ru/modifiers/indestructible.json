@@ -1,0 +1,14 @@
+{
+  "modifier": "indestructible",
+  "text": [
+    {
+      "text": "Панцирь шалкера: не теряет прочность."
+    }
+  ],
+  "effects": [
+    "Неразрушаемый"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

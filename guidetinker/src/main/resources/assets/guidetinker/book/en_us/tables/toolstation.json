@@ -1,0 +1,32 @@
+{
+  "title": "Инструментальный стол",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:pattern"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:tooltables",
+    "damage": 3,
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Собирает инструмент из частей, чинит его и ставит улучшения (модификаторы). Большие инструменты - только в кузнице."
+    }
+  ]
+}

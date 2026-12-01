@@ -1,0 +1,26 @@
+{
+  "title": "Сплавы (3)",
+  "text": [
+    {
+      "text": "» Кивиум",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.qivium",
+      "paragraph": true
+    },
+    {
+      "text": "» Сплавы металлов других модов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.others",
+      "paragraph": true
+    },
+    {
+      "text": "» Как сплавлять",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.tips",
+      "paragraph": true
+    }
+  ]
+}

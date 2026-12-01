@@ -1,0 +1,14 @@
+{
+  "modifier": "exchanging",
+  "text": [
+    {
+      "text": "Липкий поршень: ломаемый блок меняется на блок из второй руки."
+    }
+  ],
+  "effects": [
+    "Замена"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}

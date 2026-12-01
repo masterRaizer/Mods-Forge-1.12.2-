@@ -1,0 +1,48 @@
+{
+  "title": "Кран",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "tconstruct:faucet",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "Ставится на сток. ПКМ - льёт расплав в стол или чан под ним. Можно включать редстоуном."
+    }
+  ]
+}

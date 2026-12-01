@@ -1,0 +1,14 @@
+{
+  "modifier": "bonus-modifier_1",
+  "text": [
+    {
+      "text": "Наборы инструментов (Tinkers' Addons): железный, золотой, алмазный, эндер - по слоту модификатора каждый."
+    }
+  ],
+  "effects": [
+    "Набор: доп. слот"
+  ],
+  "demoTool": [
+    "tconstruct:pickaxe"
+  ]
+}
