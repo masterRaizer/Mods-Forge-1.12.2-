@@ -1,0 +1,43 @@
+{
+  "title": "Часть водяного колеса",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": "immersiveengineering:material"
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": "immersiveengineering:treated_wood"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:material",
+    "damage": 10
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Ветряная мельница",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 11
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:wooden_device1",
+    "damage": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Парус мельницы",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 5
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 5
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 5
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 5
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 5
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 5
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:material",
+    "damage": 12
+  },
+  "description": [
+    {
+      "text": "ПКМ парусом по поставленной мельнице. С парусами она даёт больше энергии."
+    }
+  ]
+}

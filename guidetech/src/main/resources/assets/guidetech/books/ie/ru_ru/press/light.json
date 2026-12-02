@@ -1,0 +1,49 @@
+{
+  "title": "Лёгкий инженерный блок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_decoration0",
+    "damage": 4,
+    "amount": 2
+  }
+}

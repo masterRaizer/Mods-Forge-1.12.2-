@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Сплавы без энергии",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloy.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Печной кирпич",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloy.brick",
+      "paragraph": true
+    },
+    {
+      "text": "» Сборка 2x2x2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloy.build",
+      "paragraph": true
+    },
+    {
+      "text": "» Бронза",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloy.bronze",
+      "paragraph": true
+    },
+    {
+      "text": "» Электрум",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloy.electrum",
+      "paragraph": true
+    },
+    {
+      "text": "» Константан",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloy.constantan",
+      "paragraph": true
+    }
+  ]
+}

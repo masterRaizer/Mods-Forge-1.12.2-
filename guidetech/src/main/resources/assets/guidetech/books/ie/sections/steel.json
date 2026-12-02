@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "steel/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "steel/why.json"
+  },
+  {
+    "name": "brick",
+    "type": "crafting",
+    "data": "steel/brick.json"
+  },
+  {
+    "name": "build",
+    "type": "structure",
+    "data": "steel/build.json"
+  },
+  {
+    "name": "steel",
+    "type": "guidetech:machine",
+    "data": "steel/steel.json"
+  },
+  {
+    "name": "advanced",
+    "type": "text",
+    "data": "steel/advanced.json"
+  },
+  {
+    "name": "adv_brick",
+    "type": "crafting",
+    "data": "steel/adv_brick.json"
+  },
+  {
+    "name": "preheater",
+    "type": "crafting",
+    "data": "steel/preheater.json"
+  },
+  {
+    "name": "adv_build",
+    "type": "structure",
+    "data": "steel/adv_build.json"
+  }
+]

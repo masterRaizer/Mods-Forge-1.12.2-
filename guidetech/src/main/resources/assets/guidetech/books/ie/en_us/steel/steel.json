@@ -1,0 +1,30 @@
+{
+  "title": "Сталь из железа",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 7
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Один слиток за раз, это долго. Блок железа сразу даёт блок стали.",
+      "paragraph": true
+    }
+  ]
+}

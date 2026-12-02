@@ -1,0 +1,54 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Как получить первую энергию",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.how",
+      "paragraph": true
+    },
+    {
+      "text": "» Кинетический генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.dynamo",
+      "paragraph": true
+    },
+    {
+      "text": "» Часть водяного колеса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.wheel_part",
+      "paragraph": true
+    },
+    {
+      "text": "» Водяное колесо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.wheel",
+      "paragraph": true
+    },
+    {
+      "text": "» Лопасть мельницы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.blade",
+      "paragraph": true
+    },
+    {
+      "text": "» Ветряная мельница",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.windmill",
+      "paragraph": true
+    },
+    {
+      "text": "» Парус мельницы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.sail",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "oil/contents.json"
+  },
+  {
+    "name": "chain",
+    "type": "text",
+    "data": "oil/chain.json"
+  },
+  {
+    "name": "chain_2",
+    "type": "text",
+    "data": "oil/chain_2.json"
+  },
+  {
+    "name": "squeezer",
+    "type": "guidetech:machine",
+    "data": "oil/squeezer.json"
+  },
+  {
+    "name": "squeezer_build",
+    "type": "structure",
+    "data": "oil/squeezer_build.json"
+  },
+  {
+    "name": "fermenter",
+    "type": "guidetech:machine",
+    "data": "oil/fermenter.json"
+  },
+  {
+    "name": "fermenter_build",
+    "type": "structure",
+    "data": "oil/fermenter_build.json"
+  },
+  {
+    "name": "refinery",
+    "type": "structure",
+    "data": "oil/refinery.json"
+  },
+  {
+    "name": "diesel",
+    "type": "structure",
+    "data": "oil/diesel.json"
+  },
+  {
+    "name": "diesel_text",
+    "type": "text",
+    "data": "oil/diesel_text.json"
+  }
+]

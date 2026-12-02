@@ -1,0 +1,71 @@
+{
+  "title": "Бронза",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128,
+        "amount": 3
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 2,
+        "amount": 3
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 5,
+        "amount": 3
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "amount": 3
+      },
+      {
+        "id": "forestry:ingot_copper",
+        "amount": 3
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 100,
+        "amount": 3
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 6
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 6
+      },
+      {
+        "id": "forestry:ingot_tin"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 101
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163,
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "3 меди и 1 олово дают 4 бронзы. Пыль тоже подходит.",
+      "paragraph": true
+    }
+  ]
+}

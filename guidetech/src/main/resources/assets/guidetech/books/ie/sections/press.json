@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "press/contents.json"
+  },
+  {
+    "name": "blocks",
+    "type": "text",
+    "data": "press/blocks.json"
+  },
+  {
+    "name": "mech",
+    "type": "crafting",
+    "data": "press/mech.json"
+  },
+  {
+    "name": "light",
+    "type": "crafting",
+    "data": "press/light.json"
+  },
+  {
+    "name": "heavy",
+    "type": "crafting",
+    "data": "press/heavy.json"
+  },
+  {
+    "name": "press",
+    "type": "structure",
+    "data": "press/press.json"
+  },
+  {
+    "name": "press_text",
+    "type": "text",
+    "data": "press/press_text.json"
+  },
+  {
+    "name": "press_text_2",
+    "type": "text",
+    "data": "press/press_text_2.json"
+  },
+  {
+    "name": "press_plate",
+    "type": "guidetech:machine",
+    "data": "press/press_plate.json"
+  },
+  {
+    "name": "crusher",
+    "type": "structure",
+    "data": "press/crusher.json"
+  },
+  {
+    "name": "crusher_text",
+    "type": "text",
+    "data": "press/crusher_text.json"
+  }
+]

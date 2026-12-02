@@ -1,0 +1,51 @@
+{
+  "title": "Тяжёлый инженерный блок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 9
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      },
+      {
+        "id": "minecraft:piston"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 9
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_decoration0",
+    "damage": 5,
+    "amount": 2
+  }
+}

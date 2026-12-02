@@ -27,6 +27,35 @@
     }
   },
   {
+    "name": "alloy",
+    "data": "sections/alloy.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:stone_decoration",
+        "damage": 10
+      }
+    }
+  },
+  {
+    "name": "steel",
+    "data": "sections/steel.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:stone_decoration",
+        "damage": 1
+      }
+    }
+  },
+  {
+    "name": "power",
+    "data": "sections/power.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:wooden_device1"
+      }
+    }
+  },
+  {
     "name": "wires",
     "data": "sections/wires.json",
     "icon": {
@@ -36,12 +65,22 @@
     }
   },
   {
-    "name": "machines",
-    "data": "sections/machines.json",
+    "name": "press",
+    "data": "sections/press.json",
     "icon": {
       "item": {
         "id": "immersiveengineering:metal_decoration0",
         "damage": 5
+      }
+    }
+  },
+  {
+    "name": "oil",
+    "data": "sections/oil.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:metal_decoration0",
+        "damage": 6
       }
     }
   }

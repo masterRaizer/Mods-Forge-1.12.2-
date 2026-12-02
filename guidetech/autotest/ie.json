@@ -1,0 +1,12 @@
+{
+ "name": "guidetech-ie",
+ "world": {"name": "autotest", "fresh": true, "type": "flat", "seed": "1", "mode": "creative", "cheats": true},
+ "timeoutSeconds": 900,
+ "steps": [
+  {"cmd": ["/gamerule doDaylightCycle false", "/time set 6000", "/weather clear"]},
+  {"waitChunks": 30},
+  {"label": "shots", "cmd": "/gtshots ie"},
+  {"waitSec": 120},
+  {"shot": "after"}
+ ]
+}

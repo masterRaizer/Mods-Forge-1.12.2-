@@ -1,0 +1,54 @@
+{
+  "title": "Константан",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 5
+      },
+      {
+        "id": "immersiveengineering:metal"
+      },
+      {
+        "id": "forestry:ingot_copper"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 100
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 133
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 4
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 164,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Медь и никель дают 2 константана.",
+      "paragraph": true
+    }
+  ]
+}
