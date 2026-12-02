@@ -38,7 +38,10 @@
   ],
   "result": {
     "id": "mekanism:machineblock2",
-    "damage": 11
+    "damage": 11,
+    "nbt": {
+      "tier": 0
+    }
   },
   "description": [
     {

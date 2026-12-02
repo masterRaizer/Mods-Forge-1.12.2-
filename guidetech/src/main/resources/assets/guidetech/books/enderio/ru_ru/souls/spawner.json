@@ -41,7 +41,10 @@
     ]
   ],
   "result": {
-    "id": "enderio:block_powered_spawner"
+    "id": "enderio:block_powered_spawner",
+    "nbt": {
+      "entityId": "minecraft:enderman"
+    }
   },
   "description": [
     {

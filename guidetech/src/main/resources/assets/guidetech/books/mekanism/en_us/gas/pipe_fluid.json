@@ -41,7 +41,10 @@
   "result": {
     "id": "mekanism:transmitter",
     "damage": 1,
-    "amount": 8
+    "amount": 8,
+    "nbt": {
+      "tier": 0
+    }
   },
   "description": [
     {

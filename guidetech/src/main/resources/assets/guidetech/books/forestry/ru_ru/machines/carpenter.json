@@ -1,0 +1,53 @@
+{
+  "title": "Плотник",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:carpenter"
+  },
+  "description": [
+    {
+      "text": "Делает корпуса, палки, анализаторы и многое другое."
+    }
+  ]
+}

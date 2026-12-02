@@ -15,28 +15,13 @@
     "data": "intro/eu.json"
   },
   {
-    "name": "eu_2",
-    "type": "text",
-    "data": "intro/eu_2.json"
-  },
-  {
     "name": "tiers",
     "type": "text",
     "data": "intro/tiers.json"
   },
   {
-    "name": "tiers_2",
-    "type": "text",
-    "data": "intro/tiers_2.json"
-  },
-  {
     "name": "plan",
     "type": "text",
     "data": "intro/plan.json"
-  },
-  {
-    "name": "plan_2",
-    "type": "text",
-    "data": "intro/plan_2.json"
   }
 ]

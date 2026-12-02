@@ -22,7 +22,10 @@
         "damage": 129
       },
       {
-        "id": "mekanism:gastank"
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
       },
       {
         "id": "thermalfoundation:material",

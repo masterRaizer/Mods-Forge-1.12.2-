@@ -10,11 +10,6 @@
     "data": "reactor/r_over.json"
   },
   {
-    "name": "r_over_2",
-    "type": "text",
-    "data": "reactor/r_over_2.json"
-  },
-  {
     "name": "r_chamber",
     "type": "crafting",
     "data": "reactor/r_chamber.json"
@@ -40,21 +35,6 @@
     "data": "reactor/r_st3.json"
   },
   {
-    "name": "r_ports",
-    "type": "text",
-    "data": "reactor/r_ports.json"
-  },
-  {
-    "name": "r_hatch",
-    "type": "crafting",
-    "data": "reactor/r_hatch.json"
-  },
-  {
-    "name": "r_rs",
-    "type": "crafting",
-    "data": "reactor/r_rs.json"
-  },
-  {
     "name": "r_heat",
     "type": "text",
     "data": "reactor/r_heat.json"
@@ -65,19 +45,9 @@
     "data": "reactor/r_comp.json"
   },
   {
-    "name": "r_comp_2",
-    "type": "text",
-    "data": "reactor/r_comp_2.json"
-  },
-  {
     "name": "r_comp2",
     "type": "text",
     "data": "reactor/r_comp2.json"
-  },
-  {
-    "name": "r_comp2_2",
-    "type": "text",
-    "data": "reactor/r_comp2_2.json"
   },
   {
     "name": "r_vent",
@@ -88,21 +58,6 @@
     "name": "r_rvent",
     "type": "crafting",
     "data": "reactor/r_rvent.json"
-  },
-  {
-    "name": "r_exch",
-    "type": "crafting",
-    "data": "reactor/r_exch.json"
-  },
-  {
-    "name": "r_plate",
-    "type": "crafting",
-    "data": "reactor/r_plate.json"
-  },
-  {
-    "name": "r_refl",
-    "type": "crafting",
-    "data": "reactor/r_refl.json"
   },
   {
     "name": "r_fuel",
@@ -118,10 +73,5 @@
     "name": "r_safe",
     "type": "text",
     "data": "reactor/r_safe.json"
-  },
-  {
-    "name": "r_safe_2",
-    "type": "text",
-    "data": "reactor/r_safe_2.json"
   }
 ]

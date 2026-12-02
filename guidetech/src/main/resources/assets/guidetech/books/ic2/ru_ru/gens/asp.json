@@ -2,24 +2,14 @@
   "title": "Улучшенные солнечные панели",
   "text": [
     {
-      "text": "Мод Advanced Solar Panels даёт панели мощнее. Цифры: день / ночь, EU/t.",
+      "text": "Advanced Solar Panels, день / ночь, EU/t: улучшенная 8 / 1, гибридная 64 / 8, ультимативная 512 / 64, квантовая 4096 / 2048.",
       "paragraph": true
     },
     {
-      "text": "Улучшенная: 8 / 1",
-      "paragraph": true
-    },
-    {
-      "text": "Гибридная: 64 / 8",
-      "paragraph": true
-    },
-    {
-      "text": "Ультимативная: 512 / 64",
-      "paragraph": true
-    },
-    {
-      "text": "Квантовая: 4096 / 2048",
-      "paragraph": true
+      "text": "Рецепты дорогие: в настройках включены сложные.",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
     }
   ]
 }

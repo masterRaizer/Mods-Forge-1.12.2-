@@ -22,7 +22,11 @@
   ],
   "result": {
     "id": "ic2:cable",
-    "amount": 2
+    "amount": 2,
+    "nbt": {
+      "type": 0,
+      "insulation": 0
+    }
   },
   "description": [
     {

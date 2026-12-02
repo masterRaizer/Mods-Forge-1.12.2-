@@ -37,13 +37,6 @@
       "paragraph": true
     },
     {
-      "text": "» Охлаждающий блок",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:htc.h_cas1",
-      "paragraph": true
-    },
-    {
       "text": "» Разогнанный теплоотвод",
       "color": "blue",
       "underlined": true,
@@ -51,31 +44,10 @@
       "paragraph": true
     },
     {
-      "text": "» Аэротермальная турбина",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:htc.h_turb",
-      "paragraph": true
-    },
-    {
-      "text": "» Криогенная помпа",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:htc.h_pump",
-      "paragraph": true
-    },
-    {
       "text": "» Нанит-комплекс",
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:htc.h_nano",
-      "paragraph": true
-    },
-    {
-      "text": "» Сборка многоблока",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:htc.h_struct",
       "paragraph": true
     }
   ]

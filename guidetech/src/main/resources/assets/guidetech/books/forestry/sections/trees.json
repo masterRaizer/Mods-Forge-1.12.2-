@@ -1,0 +1,17 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "trees/contents.json"
+  },
+  {
+    "name": "trees_info",
+    "type": "text",
+    "data": "trees/trees_info.json"
+  },
+  {
+    "name": "grafter",
+    "type": "crafting",
+    "data": "trees/grafter.json"
+  }
+]

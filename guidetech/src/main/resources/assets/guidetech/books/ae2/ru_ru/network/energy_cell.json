@@ -41,7 +41,11 @@
     ]
   ],
   "result": {
-    "id": "appliedenergistics2:energy_cell"
+    "id": "appliedenergistics2:energy_cell",
+    "nbt": {
+      "internalCurrentPower": 200000.0,
+      "internalMaxPower": 200000.0
+    }
   },
   "description": [
     {

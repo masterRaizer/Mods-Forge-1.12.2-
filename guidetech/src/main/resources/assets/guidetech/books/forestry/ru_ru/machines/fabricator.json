@@ -1,0 +1,42 @@
+{
+  "title": "Электроламповый завод",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:chest"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:fabricator"
+  }
+}

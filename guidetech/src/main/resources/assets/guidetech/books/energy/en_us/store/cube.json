@@ -38,6 +38,9 @@
     ]
   ],
   "result": {
-    "id": "mekanism:energycube"
+    "id": "mekanism:energycube",
+    "nbt": {
+      "tier": 0
+    }
   }
 }

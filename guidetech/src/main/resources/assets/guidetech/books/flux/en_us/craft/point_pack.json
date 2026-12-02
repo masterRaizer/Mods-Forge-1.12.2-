@@ -17,7 +17,11 @@
     [
       {
         "id": "ic2:cable",
-        "damage": 1
+        "damage": 1,
+        "nbt": {
+          "type": 1,
+          "insulation": 0
+        }
       },
       {
         "id": "ic2:te",
@@ -25,7 +29,11 @@
       },
       {
         "id": "ic2:cable",
-        "damage": 1
+        "damage": 1,
+        "nbt": {
+          "type": 1,
+          "insulation": 0
+        }
       }
     ],
     [

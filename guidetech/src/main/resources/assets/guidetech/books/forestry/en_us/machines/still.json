@@ -1,0 +1,47 @@
+{
+  "title": "Дистиллятор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:still"
+  },
+  "description": [
+    {
+      "text": "Делает из Биомассы Этанол."
+    }
+  ]
+}

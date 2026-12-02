@@ -16,27 +16,6 @@
       "paragraph": true
     },
     {
-      "text": "» Сканер",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:matter.uu_scan",
-      "paragraph": true
-    },
-    {
-      "text": "» Репликатор",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:matter.uu_repl",
-      "paragraph": true
-    },
-    {
-      "text": "» Хранилище шаблонов",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:matter.uu_store",
-      "paragraph": true
-    },
-    {
       "text": "» Иридиевая руда",
       "color": "blue",
       "underlined": true,

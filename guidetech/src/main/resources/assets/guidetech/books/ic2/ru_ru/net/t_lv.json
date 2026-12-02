@@ -8,7 +8,10 @@
       },
       {
         "id": "ic2:cable",
-        "damage": 4
+        "nbt": {
+          "type": 4,
+          "insulation": 1
+        }
       },
       {
         "id": "minecraft:planks"
@@ -32,7 +35,10 @@
       },
       {
         "id": "ic2:cable",
-        "damage": 4
+        "nbt": {
+          "type": 4,
+          "insulation": 1
+        }
       },
       {
         "id": "minecraft:planks"
@@ -45,7 +51,7 @@
   },
   "description": [
     {
-      "text": "Тир 1 и 2. Нужны оловянные провода, доски и машинная электросхема."
+      "text": "Тир 1 и 2. Нужны изолированные оловянные провода, доски и катушка."
     }
   ]
 }

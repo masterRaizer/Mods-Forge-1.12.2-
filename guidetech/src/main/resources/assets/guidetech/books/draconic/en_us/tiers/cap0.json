@@ -37,7 +37,10 @@
     ]
   ],
   "result": {
-    "id": "draconicevolution:draconium_capacitor"
+    "id": "draconicevolution:draconium_capacitor",
+    "nbt": {
+      "Energy": 64000000
+    }
   },
   "description": [
     {

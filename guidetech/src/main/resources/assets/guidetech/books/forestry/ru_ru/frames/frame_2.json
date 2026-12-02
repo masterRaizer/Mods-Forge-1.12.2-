@@ -1,0 +1,42 @@
+{
+  "title": "Пропитанная рамка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "forestry:oak_stick"
+      },
+      {
+        "id": "forestry:oak_stick"
+      },
+      {
+        "id": "forestry:oak_stick"
+      }
+    ],
+    [
+      {
+        "id": "forestry:oak_stick"
+      },
+      {
+        "id": "minecraft:string"
+      },
+      {
+        "id": "forestry:oak_stick"
+      }
+    ],
+    [
+      {
+        "id": "forestry:oak_stick"
+      },
+      {
+        "id": "forestry:oak_stick"
+      },
+      {
+        "id": "forestry:oak_stick"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:frame_impregnated"
+  }
+}

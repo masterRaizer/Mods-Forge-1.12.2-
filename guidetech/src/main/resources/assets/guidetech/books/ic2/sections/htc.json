@@ -30,33 +30,13 @@
     "data": "htc/h_cas2.json"
   },
   {
-    "name": "h_cas1",
-    "type": "crafting",
-    "data": "htc/h_cas1.json"
-  },
-  {
     "name": "h_vent",
     "type": "crafting",
     "data": "htc/h_vent.json"
   },
   {
-    "name": "h_turb",
-    "type": "crafting",
-    "data": "htc/h_turb.json"
-  },
-  {
-    "name": "h_pump",
-    "type": "crafting",
-    "data": "htc/h_pump.json"
-  },
-  {
     "name": "h_nano",
     "type": "text",
     "data": "htc/h_nano.json"
-  },
-  {
-    "name": "h_struct",
-    "type": "text",
-    "data": "htc/h_struct.json"
   }
 ]

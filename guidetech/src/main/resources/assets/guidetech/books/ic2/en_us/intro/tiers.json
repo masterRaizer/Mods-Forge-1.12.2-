@@ -6,24 +6,14 @@
       "paragraph": true
     },
     {
-      "text": "Тир 1: 32 EU/t",
+      "text": "Тир 1: 32, тир 2: 128, тир 3: 512, тир 4: 2048, тир 5: 8192, тир 6: 32768 EU/t.",
       "paragraph": true
     },
     {
-      "text": "Тир 2: 128 EU/t",
-      "paragraph": true
-    },
-    {
-      "text": "Тир 3: 512 EU/t",
-      "paragraph": true
-    },
-    {
-      "text": "Тир 4: 2048 EU/t",
-      "paragraph": true
-    },
-    {
-      "text": "Тир 5: 8192 EU/t",
-      "paragraph": true
+      "text": "В HiTech есть тиры 7 (131072) и 8 (524288).",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
     }
   ]
 }

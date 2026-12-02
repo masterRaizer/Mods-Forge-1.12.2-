@@ -40,7 +40,10 @@
   ],
   "result": {
     "id": "mekanism:machineblock",
-    "damage": 5
+    "damage": 5,
+    "nbt": {
+      "recipeType": 1
+    }
   },
   "description": [
     {

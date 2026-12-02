@@ -1,0 +1,22 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "gendustry/contents.json"
+  },
+  {
+    "name": "gend_info",
+    "type": "text",
+    "data": "gendustry/gend_info.json"
+  },
+  {
+    "name": "ind_apiary",
+    "type": "crafting",
+    "data": "gendustry/ind_apiary.json"
+  },
+  {
+    "name": "gend_tip",
+    "type": "text",
+    "data": "gendustry/gend_tip.json"
+  }
+]

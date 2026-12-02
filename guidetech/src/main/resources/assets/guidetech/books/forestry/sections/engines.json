@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "engines/contents.json"
+  },
+  {
+    "name": "engines_info",
+    "type": "text",
+    "data": "engines/engines_info.json"
+  },
+  {
+    "name": "peat",
+    "type": "crafting",
+    "data": "engines/peat.json"
+  },
+  {
+    "name": "biogas",
+    "type": "crafting",
+    "data": "engines/biogas.json"
+  },
+  {
+    "name": "clockwork",
+    "type": "crafting",
+    "data": "engines/clockwork.json"
+  }
+]

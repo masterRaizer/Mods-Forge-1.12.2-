@@ -44,27 +44,6 @@
       "paragraph": true
     },
     {
-      "text": "» Люк, помпа, красный порт",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:reactor.r_ports",
-      "paragraph": true
-    },
-    {
-      "text": "» Люк реактора",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:reactor.r_hatch",
-      "paragraph": true
-    },
-    {
-      "text": "» Порт красного камня",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:reactor.r_rs",
-      "paragraph": true
-    },
-    {
       "text": "» Что такое тепло",
       "color": "blue",
       "underlined": true,
@@ -97,27 +76,6 @@
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:reactor.r_rvent",
-      "paragraph": true
-    },
-    {
-      "text": "» Теплообменник",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:reactor.r_exch",
-      "paragraph": true
-    },
-    {
-      "text": "» Теплоёмкая обшивка",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:reactor.r_plate",
-      "paragraph": true
-    },
-    {
-      "text": "» Отражатель нейтронов",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:reactor.r_refl",
       "paragraph": true
     },
     {

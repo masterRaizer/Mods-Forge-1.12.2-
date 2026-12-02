@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "frames/contents.json"
+  },
+  {
+    "name": "frames_info",
+    "type": "text",
+    "data": "frames/frames_info.json"
+  },
+  {
+    "name": "frame_1",
+    "type": "crafting",
+    "data": "frames/frame_1.json"
+  },
+  {
+    "name": "frame_2",
+    "type": "crafting",
+    "data": "frames/frame_2.json"
+  },
+  {
+    "name": "alyzer_info",
+    "type": "text",
+    "data": "frames/alyzer_info.json"
+  },
+  {
+    "name": "portable",
+    "type": "guidetech:machine",
+    "data": "frames/portable.json"
+  },
+  {
+    "name": "analyzer",
+    "type": "crafting",
+    "data": "frames/analyzer.json"
+  }
+]

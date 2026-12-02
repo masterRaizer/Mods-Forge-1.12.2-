@@ -86,20 +86,6 @@
       "paragraph": true
     },
     {
-      "text": "» Аккумулятор",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:first.bat",
-      "paragraph": true
-    },
-    {
-      "text": "» Дробитель",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:first.macer",
-      "paragraph": true
-    },
-    {
       "text": "» Электрическая печь",
       "color": "blue",
       "underlined": true,

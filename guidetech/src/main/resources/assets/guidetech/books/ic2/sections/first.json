@@ -65,16 +65,6 @@
     "data": "first/gen_use.json"
   },
   {
-    "name": "bat",
-    "type": "crafting",
-    "data": "first/bat.json"
-  },
-  {
-    "name": "macer",
-    "type": "crafting",
-    "data": "first/macer.json"
-  },
-  {
     "name": "efurn",
     "type": "crafting",
     "data": "first/efurn.json"

@@ -1,0 +1,47 @@
+{
+  "title": "Пасека",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:wooden_slab"
+      },
+      {
+        "id": "minecraft:wooden_slab"
+      },
+      {
+        "id": "minecraft:wooden_slab"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "forestry:impregnated_casing"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:apiary"
+  },
+  "description": [
+    {
+      "text": "Главный блок для пчёл. Ставь под открытым небом."
+    }
+  ]
+}

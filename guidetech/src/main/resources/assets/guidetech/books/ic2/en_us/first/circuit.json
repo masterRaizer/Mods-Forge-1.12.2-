@@ -4,13 +4,25 @@
   "grid": [
     [
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       },
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       },
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       }
     ],
     [
@@ -27,13 +39,25 @@
     ],
     [
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       },
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       },
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       }
     ]
   ],

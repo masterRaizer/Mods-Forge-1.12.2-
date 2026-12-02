@@ -24,7 +24,10 @@
         "damage": 9
       },
       {
-        "id": "mekanism:gastank"
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
       }
     ],
     [

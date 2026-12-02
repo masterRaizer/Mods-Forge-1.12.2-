@@ -13,12 +13,22 @@ import slimeknights.mantle.client.gui.book.element.ElementText;
 
 /**
  * Page type "guidetech:structure": Mantle's structure page, but the caption is drawn after the
- * structure in a taller box (Mantle's own 30 px caption box did not show our captions in game).
+ * structure in a taller box, and the caption survives Mantle's load() of the structure file.
  */
 @SideOnly(Side.CLIENT)
 public class ContentStructureText extends ContentStructure {
 
     private static final int TEXT_H = 40;
+
+    /** Mantle's load() copies size/structure/text from the structure file, wiping the page caption. */
+    @Override
+    public void load() {
+        String caption = text;
+        super.load();
+        if ((text == null || text.isEmpty()) && caption != null) {
+            text = caption;
+        }
+    }
 
     @Override
     public void build(BookData book, ArrayList<BookElement> list, boolean rightSide) {

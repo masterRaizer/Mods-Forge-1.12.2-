@@ -17,13 +17,21 @@
     ],
     [
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       },
       {
         "id": "contenttweaker:modeladvbat"
       },
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
       }
     ],
     [
@@ -42,7 +50,10 @@
   ],
   "result": {
     "id": "ic2:te",
-    "damage": 73
+    "damage": 73,
+    "nbt": {
+      "energy": 300000.0
+    }
   },
   "description": [
     {

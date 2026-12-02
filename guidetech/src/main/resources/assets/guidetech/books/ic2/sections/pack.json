@@ -20,11 +20,6 @@
     "data": "pack/conv_fe.json"
   },
   {
-    "name": "conv_eu",
-    "type": "crafting",
-    "data": "pack/conv_eu.json"
-  },
-  {
     "name": "disabled",
     "type": "text",
     "data": "pack/disabled.json"

@@ -8,7 +8,10 @@
       },
       {
         "id": "ic2:cable",
-        "damage": 4
+        "nbt": {
+          "type": 4,
+          "insulation": 1
+        }
       },
       {
         "id": "minecraft:planks"
@@ -42,7 +45,10 @@
   ],
   "result": {
     "id": "ic2:te",
-    "damage": 72
+    "damage": 72,
+    "nbt": {
+      "energy": 40000.0
+    }
   },
   "description": [
     {

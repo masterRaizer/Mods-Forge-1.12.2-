@@ -30,34 +30,6 @@
       "paragraph": true
     },
     {
-      "text": "» Водяная мельница",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:gens.water",
-      "paragraph": true
-    },
-    {
-      "text": "» Ветряной генератор",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:gens.wind",
-      "paragraph": true
-    },
-    {
-      "text": "» Полужидкостный генератор",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:gens.semi",
-      "paragraph": true
-    },
-    {
-      "text": "» Генератор Стирлинга",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:gens.stirling",
-      "paragraph": true
-    },
-    {
       "text": "» РТГ",
       "color": "blue",
       "underlined": true,

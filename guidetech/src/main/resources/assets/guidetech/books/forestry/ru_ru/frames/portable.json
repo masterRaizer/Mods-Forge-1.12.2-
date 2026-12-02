@@ -1,0 +1,173 @@
+{
+  "title": "Портативный анализатор",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 6
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 6
+      },
+      {
+        "id": "forestry:ingot_tin"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 101
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": "minecraft:stained_glass_pane"
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 6
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 6
+      },
+      {
+        "id": "forestry:ingot_tin"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 101
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 6
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 6
+      },
+      {
+        "id": "forestry:ingot_tin"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 101
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": "minecraft:stained_glass_pane"
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:stained_glass_pane",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 6
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 6
+      },
+      {
+        "id": "forestry:ingot_tin"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 101
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "forestry:portable_alyzer"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Вход: Вода, 2000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    }
+  ],
+  "machine": {
+    "id": "forestry:carpenter"
+  }
+}

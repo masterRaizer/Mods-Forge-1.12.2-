@@ -1,0 +1,65 @@
+{
+  "size": [
+    5,
+    2,
+    5
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        4,
+        0,
+        4
+      ],
+      "block": "minecraft:grass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "endPos": [
+        2,
+        1,
+        2
+      ],
+      "block": "forestry:apiary",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "endPos": [
+        4,
+        1,
+        0
+      ],
+      "block": "minecraft:red_flower",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        1,
+        4
+      ],
+      "endPos": [
+        4,
+        1,
+        4
+      ],
+      "block": "minecraft:yellow_flower",
+      "meta": 0
+    }
+  ]
+}

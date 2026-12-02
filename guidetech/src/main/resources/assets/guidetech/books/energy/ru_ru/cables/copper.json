@@ -7,7 +7,11 @@
         "id": "ic2:crafting"
       },
       {
-        "id": "ic2:cable"
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 0
+        }
       }
     ],
     [
@@ -20,6 +24,10 @@
     ]
   ],
   "result": {
-    "id": "ic2:cable"
+    "id": "ic2:cable",
+    "nbt": {
+      "type": 0,
+      "insulation": 1
+    }
   }
 }

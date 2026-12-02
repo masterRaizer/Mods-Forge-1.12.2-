@@ -1,0 +1,50 @@
+{
+  "title": "Прочный корпус",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:sturdy_machine"
+  }
+}

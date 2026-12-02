@@ -42,7 +42,10 @@
     ]
   ],
   "result": {
-    "id": "ic2:heat_vent"
+    "id": "ic2:heat_vent",
+    "nbt": {
+      "advDmg": 0
+    }
   },
   "description": [
     {

@@ -4,41 +4,77 @@
   "grid": [
     [
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       },
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       },
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       }
     ],
     [
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       },
       {
         "id": "appliedenergistics2:material",
         "damage": 23
       },
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       }
     ],
     [
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       },
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       },
       {
-        "id": "appliedenergistics2:energy_cell"
+        "id": "appliedenergistics2:energy_cell",
+        "nbt": {
+          "internalCurrentPower": 200000.0,
+          "internalMaxPower": 200000.0
+        }
       }
     ]
   ],
   "result": {
-    "id": "appliedenergistics2:dense_energy_cell"
+    "id": "appliedenergistics2:dense_energy_cell",
+    "nbt": {
+      "internalCurrentPower": 1600000.0,
+      "internalMaxPower": 1600000.0
+    }
   },
   "description": [
     {

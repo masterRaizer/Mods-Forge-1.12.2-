@@ -1,0 +1,47 @@
+{
+  "title": "Разливочный механизм",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "forestry:can"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "forestry:can"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "forestry:can"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "forestry:can"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:bottler"
+  },
+  "description": [
+    {
+      "text": "Наполняет и опустошает ёмкости."
+    }
+  ]
+}

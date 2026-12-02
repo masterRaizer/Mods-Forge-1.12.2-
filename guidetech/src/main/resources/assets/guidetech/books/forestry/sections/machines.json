@@ -1,0 +1,62 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "machines/contents.json"
+  },
+  {
+    "name": "machines_info",
+    "type": "text",
+    "data": "machines/machines_info.json"
+  },
+  {
+    "name": "sturdy",
+    "type": "crafting",
+    "data": "machines/sturdy.json"
+  },
+  {
+    "name": "carpenter",
+    "type": "crafting",
+    "data": "machines/carpenter.json"
+  },
+  {
+    "name": "carpenter_info",
+    "type": "text",
+    "data": "machines/carpenter_info.json"
+  },
+  {
+    "name": "squeezer",
+    "type": "crafting",
+    "data": "machines/squeezer.json"
+  },
+  {
+    "name": "centrifuge",
+    "type": "crafting",
+    "data": "machines/centrifuge.json"
+  },
+  {
+    "name": "fermenter",
+    "type": "crafting",
+    "data": "machines/fermenter.json"
+  },
+  {
+    "name": "still",
+    "type": "crafting",
+    "data": "machines/still.json"
+  },
+  {
+    "name": "moistener",
+    "type": "crafting",
+    "data": "machines/moistener.json"
+  },
+  {
+    "name": "bottler",
+    "type": "crafting",
+    "data": "machines/bottler.json"
+  },
+  {
+    "name": "fabricator",
+    "type": "crafting",
+    "data": "machines/fabricator.json"
+  }
+]

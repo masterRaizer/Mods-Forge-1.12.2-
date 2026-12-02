@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что это",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gendustry.gend_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Промышленная пасека",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gendustry.ind_apiary",
+      "paragraph": true
+    },
+    {
+      "text": "» Советы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gendustry.gend_tip",
+      "paragraph": true
+    }
+  ]
+}

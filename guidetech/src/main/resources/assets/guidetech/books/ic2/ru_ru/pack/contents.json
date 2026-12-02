@@ -23,13 +23,6 @@
       "paragraph": true
     },
     {
-      "text": "» Производитель EU (тир 1)",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:pack.conv_eu",
-      "paragraph": true
-    },
-    {
       "text": "» Что отключено",
       "color": "blue",
       "underlined": true,

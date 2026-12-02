@@ -18,7 +18,10 @@
         "id": "minecraft:diamond"
       },
       {
-        "id": "mekanism:energycube"
+        "id": "mekanism:energycube",
+        "nbt": {
+          "tier": 2
+        }
       },
       {
         "id": "minecraft:diamond"
@@ -37,7 +40,10 @@
     ]
   ],
   "result": {
-    "id": "mekanism:energycube"
+    "id": "mekanism:energycube",
+    "nbt": {
+      "tier": 3
+    }
   },
   "description": [
     {

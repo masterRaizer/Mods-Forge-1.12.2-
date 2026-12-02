@@ -28,7 +28,11 @@
     ],
     [
       {
-        "id": "appliedenergistics2:dense_energy_cell"
+        "id": "appliedenergistics2:dense_energy_cell",
+        "nbt": {
+          "internalCurrentPower": 1600000.0,
+          "internalMaxPower": 1600000.0
+        }
       },
       {
         "id": ""
@@ -39,7 +43,11 @@
     ]
   ],
   "result": {
-    "id": "appliedenergistics2:wireless_terminal"
+    "id": "appliedenergistics2:wireless_terminal",
+    "nbt": {
+      "internalCurrentPower": 1600000.0,
+      "internalMaxPower": 1600000.0
+    }
   },
   "description": [
     {

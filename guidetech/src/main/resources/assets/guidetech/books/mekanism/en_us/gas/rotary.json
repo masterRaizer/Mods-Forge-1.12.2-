@@ -16,14 +16,20 @@
     ],
     [
       {
-        "id": "mekanism:gastank"
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
       },
       {
         "id": "mekanism:energytablet"
       },
       {
         "id": "mekanism:machineblock2",
-        "damage": 11
+        "damage": 11,
+        "nbt": {
+          "tier": 0
+        }
       }
     ],
     [

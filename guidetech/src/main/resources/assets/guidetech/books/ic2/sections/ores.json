@@ -15,11 +15,6 @@
     "data": "ores/chain.json"
   },
   {
-    "name": "chain_2",
-    "type": "text",
-    "data": "ores/chain_2.json"
-  },
-  {
     "name": "macer_iron",
     "type": "guidetech:machine",
     "data": "ores/macer_iron.json"

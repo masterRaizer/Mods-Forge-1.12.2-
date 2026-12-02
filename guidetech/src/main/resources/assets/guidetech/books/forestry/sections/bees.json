@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "bees/contents.json"
+  },
+  {
+    "name": "lifecycle",
+    "type": "text",
+    "data": "bees/lifecycle.json"
+  },
+  {
+    "name": "genes",
+    "type": "text",
+    "data": "bees/genes.json"
+  },
+  {
+    "name": "genes_2",
+    "type": "text",
+    "data": "bees/genes_2.json"
+  },
+  {
+    "name": "mutate",
+    "type": "text",
+    "data": "bees/mutate.json"
+  },
+  {
+    "name": "mutate_2",
+    "type": "text",
+    "data": "bees/mutate_2.json"
+  },
+  {
+    "name": "database",
+    "type": "crafting",
+    "data": "bees/database.json"
+  },
+  {
+    "name": "climate",
+    "type": "text",
+    "data": "bees/climate.json"
+  },
+  {
+    "name": "products",
+    "type": "text",
+    "data": "bees/products.json"
+  }
+]

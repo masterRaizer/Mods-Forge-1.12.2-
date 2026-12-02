@@ -16,13 +16,6 @@
       "paragraph": true
     },
     {
-      "text": "» Высоковольтный провод",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:net.hv_cable",
-      "paragraph": true
-    },
-    {
       "text": "» Трансформаторы",
       "color": "blue",
       "underlined": true,
@@ -48,13 +41,6 @@
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:net.t_hv",
-      "paragraph": true
-    },
-    {
-      "text": "» Трансформатор сверхвысокого напряжения",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:net.t_ev",
       "paragraph": true
     },
     {
@@ -90,27 +76,6 @@
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:net.mfsu",
-      "paragraph": true
-    },
-    {
-      "text": "» ИВСУ и УВСУ",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:net.hi_storage",
-      "paragraph": true
-    },
-    {
-      "text": "» ИВСУ",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:net.ivsu",
-      "paragraph": true
-    },
-    {
-      "text": "» Зарядная плита (тир 1)",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:net.pad",
       "paragraph": true
     },
     {

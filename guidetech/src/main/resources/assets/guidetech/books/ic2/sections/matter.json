@@ -15,21 +15,6 @@
     "data": "matter/uu_gen.json"
   },
   {
-    "name": "uu_scan",
-    "type": "crafting",
-    "data": "matter/uu_scan.json"
-  },
-  {
-    "name": "uu_repl",
-    "type": "crafting",
-    "data": "matter/uu_repl.json"
-  },
-  {
-    "name": "uu_store",
-    "type": "crafting",
-    "data": "matter/uu_store.json"
-  },
-  {
     "name": "uu_iron",
     "type": "guidetech:machine",
     "data": "matter/uu_iron.json"

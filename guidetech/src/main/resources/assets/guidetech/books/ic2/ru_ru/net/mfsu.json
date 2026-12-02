@@ -20,7 +20,10 @@
       },
       {
         "id": "ic2:te",
-        "damage": 74
+        "damage": 74,
+        "nbt": {
+          "energy": 4000000.0
+        }
       },
       {
         "id": "contenttweaker:modelbatlamacrystal"
@@ -41,7 +44,10 @@
   ],
   "result": {
     "id": "ic2:te",
-    "damage": 75
+    "damage": 75,
+    "nbt": {
+      "energy": 40000000.0
+    }
   },
   "description": [
     {

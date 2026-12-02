@@ -1,0 +1,52 @@
+{
+  "title": "Дымарь",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:leather"
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": "minecraft:leather"
+      },
+      {
+        "id": "minecraft:flint_and_steel"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:smoker"
+  },
+  "description": [
+    {
+      "text": "Держи дымарь в руке, пока ломаешь улей."
+    }
+  ]
+}

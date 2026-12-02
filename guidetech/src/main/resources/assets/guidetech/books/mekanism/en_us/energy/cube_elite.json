@@ -18,7 +18,10 @@
         "id": "minecraft:gold_ingot"
       },
       {
-        "id": "mekanism:energycube"
+        "id": "mekanism:energycube",
+        "nbt": {
+          "tier": 1
+        }
       },
       {
         "id": "minecraft:gold_ingot"
@@ -37,7 +40,10 @@
     ]
   ],
   "result": {
-    "id": "mekanism:energycube"
+    "id": "mekanism:energycube",
+    "nbt": {
+      "tier": 2
+    }
   },
   "description": [
     {

@@ -20,7 +20,10 @@
         "id": "mekanism:energytablet"
       },
       {
-        "id": "mekanism:energycube"
+        "id": "mekanism:energycube",
+        "nbt": {
+          "tier": 0
+        }
       },
       {
         "id": "mekanism:energytablet"
@@ -42,7 +45,10 @@
   ],
   "result": {
     "id": "mekanism:basicblock2",
-    "damage": 3
+    "damage": 3,
+    "nbt": {
+      "tier": 0
+    }
   },
   "description": [
     {

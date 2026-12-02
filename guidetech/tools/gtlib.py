@@ -37,6 +37,33 @@ ITEMS = {}      # 'mod:item@meta' -> (name, ores)
 for r in _tsv('items.tsv'):
     ITEMS[r[0]] = (r[1] if len(r) > 1 else '', r[2] if len(r) > 2 else '')
 ITEM_IDS = {k.split('@')[0] for k in ITEMS}
+
+
+def _snbt_flat(txt):
+    """a flat SNBT compound '{a:1b,b:"x"}' -> dict for Mantle ItemStackData.nbt, or None if nested/odd"""
+    txt = txt.strip()
+    if not (txt.startswith('{') and txt.endswith('}')) or '{' in txt[1:] or '[' in txt:
+        return None
+    d = {}
+    for part in filter(None, re.split(r',(?=[A-Za-z_][A-Za-z0-9_]*:)', txt[1:-1])):
+        k, _, v = part.partition(':')
+        if v.startswith('"') and v.endswith('"'):
+            d[k] = v[1:-1]
+            continue
+        m = re.match(r'^(-?\d+(?:\.\d+)?(?:E-?\d+)?)([bslfdBSLFD]?)$', v)
+        if not m:
+            return None
+        num = m.group(1)
+        d[k] = float(num) if ('.' in num or 'E' in num or m.group(2) in 'fdFD' and m.group(2)) else int(num)
+    return d
+
+
+NBT_BY_NAME = {}  # ('mod:item@meta', name) -> flat nbt dict (variants that differ only by NBT, e.g. IC2 cables, Mekanism tiers)
+for r in _tsv('items.tsv'):
+    if len(r) > 3 and r[3].startswith('NBT '):
+        nb = _snbt_flat(r[3][4:])
+        if nb is not None and (r[0], r[1]) not in NBT_BY_NAME:
+            NBT_BY_NAME[(r[0], r[1])] = nb
 BLOCKS = {r[0]: (r[1] if len(r) > 1 else '', r[2] if len(r) > 2 else '') for r in _tsv('blocks.tsv')}
 FLUIDS = {r[0]: (r[1] if len(r) > 1 else r[0]) for r in _tsv('fluids.tsv')}
 MODS = {r[0]: r for r in _tsv('mods.tsv')}
@@ -58,6 +85,7 @@ class Slot(object):
         self.text = text.strip()
         self.fluid = None
         self.stacks = []
+        self.names = []
         m = FLUID.match(self.text)
         if m:
             self.fluid = (m.group(1), int(m.group(2)))
@@ -65,6 +93,8 @@ class Slot(object):
             for sm in STACK.finditer(self.text):
                 meta = '0' if sm.group(2) == '*' else sm.group(2)
                 self.stacks.append(('%s@%s' % (sm.group(1), meta), int(sm.group(3) or 1)))
+                nm = re.match(r'([^)]*)\)', self.text[sm.end():])
+                self.names.append(nm.group(1) if nm else '')
 
     @property
     def empty(self):
@@ -72,6 +102,13 @@ class Slot(object):
 
     def first(self):
         return self.stacks[0][0] if self.stacks else None
+
+    def items(self, n=6):
+        """Mantle item dicts of the first n alternatives, with the NBT that tells variants apart"""
+        out = []
+        for i, (spec, c) in enumerate(self.stacks[:n]):
+            out.append(item_nbt(spec, self.names[i] if i < len(self.names) else '', c))
+        return out
 
     def __repr__(self):
         return self.text
@@ -166,6 +203,15 @@ def item(spec, amount=1):
         d['damage'] = int(meta)
     if amount > 1:
         d['amount'] = min(amount, 64)
+    return d
+
+
+def item_nbt(spec, nm, amount=1):
+    """item() plus the NBT of the variant called `nm` in the dump (if it is one of several NBT variants)"""
+    d = item(spec, amount)
+    nb = NBT_BY_NAME.get((norm(spec), nm))
+    if nb:
+        d['nbt'] = nb
     return d
 
 
@@ -312,11 +358,15 @@ class Section(object):
             self._add(n, 'text', {'title': tt, 'text': chunk})
         return self
 
-    def crafting(self, pname, output, title, desc=None, which=0, has=None, uid='minecraft.crafting', subst=None):
+    def crafting(self, pname, output, title, desc=None, which=0, has=None, uid='minecraft.crafting', subst=None, result_nbt=None):
         """a crafting-table recipe from the dump (JEI category minecraft.crafting);
         subst = {'id@meta': item dict} replaces cells, e.g. {'forge:bucketfilled@0': g.bucket('creosote')}"""
         r = find(uid, output, which, has)
         ings = [s.first() or '-' for s in r.inputs]
+        named = {}
+        for s_ in r.inputs:
+            if s_.stacks:
+                named.setdefault(s_.first(), s_.items(1)[0])
         subst = subst or {}
         if r.shape:
             w, hgt = r.shape
@@ -328,8 +378,11 @@ class Section(object):
         rows = [r_ + ['-'] * (size - len(r_)) for r_ in rows] + [['-'] * size] * (size - hgt)
         count = r.outputs[0].stacks[0][1]
         page = {'title': title, 'grid_size': 'small' if size == 2 else 'large',
-                'grid': [[subst[c] if c in subst else _cell(c) for c in row] for row in rows],
-                'result': item(r.outputs[0].first(), count)}
+                'grid': [[subst[c] if c in subst else (named[c] if c in named and 'nbt' in named[c] else _cell(c))
+                          for c in row] for row in rows],
+                'result': r.outputs[0].items(1)[0]}
+        if result_nbt:
+            page['result']['nbt'] = result_nbt
         if desc:
             # under a 3x3 grid only three lines fit above the page number
             limit = 3 if size == 3 else 6
@@ -361,7 +414,7 @@ class Section(object):
                 if s.fluid:
                     fluids.append(s.fluid)
                 elif s.stacks:
-                    items_.append([item(i, c) for i, c in s.stacks[:6]])
+                    items_.append(s.items(6))
             return items_, fluids
         ins, fin = slots(inputs)
         outs, fout = slots(outputs)

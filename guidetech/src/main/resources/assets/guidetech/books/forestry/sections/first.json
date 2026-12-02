@@ -1,0 +1,72 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "first/contents.json"
+  },
+  {
+    "name": "hives",
+    "type": "text",
+    "data": "first/hives.json"
+  },
+  {
+    "name": "scoop",
+    "type": "crafting",
+    "data": "first/scoop.json"
+  },
+  {
+    "name": "smoker",
+    "type": "crafting",
+    "data": "first/smoker.json"
+  },
+  {
+    "name": "bag",
+    "type": "crafting",
+    "data": "first/bag.json"
+  },
+  {
+    "name": "casing_first",
+    "type": "text",
+    "data": "first/casing_first.json"
+  },
+  {
+    "name": "bee_house",
+    "type": "crafting",
+    "data": "first/bee_house.json"
+  },
+  {
+    "name": "casing",
+    "type": "guidetech:machine",
+    "data": "first/casing.json"
+  },
+  {
+    "name": "apiary",
+    "type": "crafting",
+    "data": "first/apiary.json"
+  },
+  {
+    "name": "apiary_use",
+    "type": "text",
+    "data": "first/apiary_use.json"
+  },
+  {
+    "name": "apiary_use_2",
+    "type": "text",
+    "data": "first/apiary_use_2.json"
+  },
+  {
+    "name": "garden_1",
+    "type": "guidetech:structure",
+    "data": "first/garden_1.json"
+  },
+  {
+    "name": "garden_2",
+    "type": "guidetech:structure",
+    "data": "first/garden_2.json"
+  },
+  {
+    "name": "flowers",
+    "type": "text",
+    "data": "first/flowers.json"
+  }
+]

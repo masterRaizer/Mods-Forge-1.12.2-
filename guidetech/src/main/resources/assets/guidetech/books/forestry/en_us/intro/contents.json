@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» Что в сборке по-другому",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергия",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.energy",
+      "paragraph": true
+    },
+    {
+      "text": "» План развития",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    }
+  ]
+}

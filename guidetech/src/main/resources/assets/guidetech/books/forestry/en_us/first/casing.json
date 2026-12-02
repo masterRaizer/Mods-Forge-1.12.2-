@@ -1,0 +1,214 @@
+{
+  "title": "Пропитанный корпус",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:log"
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:log",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:log2"
+      },
+      {
+        "id": "minecraft:log2",
+        "damage": 1
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "forestry:impregnated_casing"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Вход: Растительное масло, 250 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    }
+  ],
+  "machine": {
+    "id": "forestry:carpenter"
+  }
+}

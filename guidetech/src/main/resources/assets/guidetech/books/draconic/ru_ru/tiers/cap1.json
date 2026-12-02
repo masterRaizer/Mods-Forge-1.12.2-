@@ -18,7 +18,10 @@
         "id": "draconicevolution:draconic_ingot"
       },
       {
-        "id": "draconicevolution:draconium_capacitor"
+        "id": "draconicevolution:draconium_capacitor",
+        "nbt": {
+          "Energy": 64000000
+        }
       },
       {
         "id": "draconicevolution:draconic_ingot"
@@ -38,7 +41,10 @@
   ],
   "result": {
     "id": "draconicevolution:draconium_capacitor",
-    "damage": 1
+    "damage": 1,
+    "nbt": {
+      "Energy": 64000000
+    }
   },
   "description": [
     {
