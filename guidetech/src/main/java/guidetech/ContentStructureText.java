@@ -9,6 +9,7 @@ import slimeknights.mantle.client.book.data.content.ContentStructure;
 import slimeknights.mantle.client.book.data.element.TextData;
 import slimeknights.mantle.client.gui.book.GuiBook;
 import slimeknights.mantle.client.gui.book.element.BookElement;
+import slimeknights.mantle.client.gui.book.element.ElementStructure;
 import slimeknights.mantle.client.gui.book.element.ElementText;
 
 /**
@@ -37,9 +38,15 @@ public class ContentStructureText extends ContentStructure {
         if (text == null || text.trim().isEmpty()) {
             return;
         }
-        for (int i = list.size() - 1; i >= before; i--) {
-            if (list.get(i) instanceof ElementText) {
-                list.remove(i);
+        // Mantle adds: [title text], caption text, structure, buttons. Drop only its small caption box.
+        boolean hasTitle = title != null && !title.isEmpty();
+        for (int i = before; i < list.size(); i++) {
+            if (list.get(i) instanceof ElementStructure) {
+                int c = i - 1;
+                if (c >= before + (hasTitle ? 1 : 0) && list.get(c) instanceof ElementText) {
+                    list.remove(c);
+                }
+                break;
             }
         }
         TextData[] caption = { new TextData(text) };

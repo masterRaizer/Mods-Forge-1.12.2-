@@ -178,7 +178,7 @@ final class ClientCommands extends CommandBase {
                 gui = new GuiBook(b, new ItemStack(GuideTech.book, 1, job.def.meta));
                 mc.displayGuiScreen(gui);
                 spread = Math.max(-1, job.from);
-                last = Math.min(job.to, b.getFullPageCount() / 2 + 1);
+                last = Math.min(job.to, b.getFullPageCount()); // Mantle counts spreads here
                 frame = 0;
                 ticks = 0;
                 return;
