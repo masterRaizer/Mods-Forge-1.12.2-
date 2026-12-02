@@ -81,10 +81,73 @@ final class Dump {
                 w.println(m.getModId() + "\t" + m.getName() + "\t" + m.getVersion());
             }
         }
+        String mb = "";
+        if (Loader.isModLoaded("immersiveengineering")) {
+            mb = ", ie multiblocks " + ieMultiblocks(new File(dir, "multiblocks_ie.txt"));
+        }
         String jei = "no jei";
         if (Loader.isModLoaded("jei")) {
             jei = "jei categories " + JeiHook.dump(dir);
         }
-        return "items " + items + ", " + jei + ", lang " + Minecraft.getMinecraft().getLanguageManager().getCurrentLanguage().getLanguageCode();
+        return "items " + items + ", " + jei + mb + ", lang " + Minecraft.getMinecraft().getLanguageManager().getCurrentLanguage().getLanguageCode();
+    }
+
+    /**
+     * IE multiblocks by reflection: "## name scale", layers "h=N" (bottom first), one row per l,
+     * cells "block@meta" (state used by the manual render) or "-", then "total: stack | stack".
+     */
+    static int ieMultiblocks(File file) {
+        int n = 0;
+        try (PrintWriter w = new PrintWriter(file, StandardCharsets.UTF_8.name())) {
+            Class<?> handler = Class.forName("blusunrize.immersiveengineering.api.MultiblockHandler");
+            java.util.List<?> list = (java.util.List<?>) handler.getMethod("getMultiblocks").invoke(null);
+            for (Object m : list) {
+                Class<?> c = Class.forName("blusunrize.immersiveengineering.api.MultiblockHandler$IMultiblock");
+                String name = (String) c.getMethod("getUniqueName").invoke(m);
+                ItemStack[][][] st = (ItemStack[][][]) c.getMethod("getStructureManual").invoke(m);
+                w.println("## " + name + " " + c.getMethod("getManualScale").invoke(m) + " class " + m.getClass().getName());
+                java.lang.reflect.Method toState = c.getMethod("getBlockstateFromStack", int.class, ItemStack.class);
+                int idx = 0;
+                for (int h = 0; h < st.length; h++) {
+                    w.println("h=" + h);
+                    for (int l = 0; l < st[h].length; l++) {
+                        StringBuilder row = new StringBuilder();
+                        for (int x = 0; x < st[h][l].length; x++) {
+                            ItemStack s = st[h][l][x];
+                            String cell = "-";
+                            if (s != null && !s.isEmpty()) {
+                                cell = s.getItem().getRegistryName() + "@" + s.getMetadata() + "(item)";
+                                try {
+                                    net.minecraft.block.state.IBlockState bs = (net.minecraft.block.state.IBlockState) toState.invoke(m, idx, s);
+                                    if (bs != null) {
+                                        cell = bs.getBlock().getRegistryName() + "@" + bs.getBlock().getMetaFromState(bs);
+                                    }
+                                } catch (Throwable t) {
+                                    // keep the item id
+                                }
+                            }
+                            idx++;
+                            row.append(x == 0 ? "" : " ").append(cell);
+                        }
+                        w.println(row);
+                    }
+                }
+                StringBuilder tot = new StringBuilder();
+                try {
+                    Object[] mats = (Object[]) c.getMethod("getTotalMaterials").invoke(m);
+                    for (Object is : mats) {
+                        Object ex = is.getClass().getMethod("getExampleStack").invoke(is);
+                        tot.append(tot.length() == 0 ? "" : " | ").append(stack((ItemStack) ex));
+                    }
+                } catch (Throwable t) {
+                    tot.append("? ").append(t);
+                }
+                w.println("total: " + tot);
+                n++;
+            }
+        } catch (Throwable t) {
+            return -1;
+        }
+        return n;
     }
 }

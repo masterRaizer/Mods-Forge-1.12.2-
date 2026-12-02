@@ -209,6 +209,40 @@ def block(pos, end, bid, meta=None, state=None, nbt=None):
 def box(x0, y0, z0, x1, y1, z1, bid, meta=None, state=None):
     return block((x0, y0, z0), (x1, y1, z1), bid, meta, state)
 
+def ie_multiblock(name):
+    """IE multiblock from the dump (multiblocks_ie.txt): blocks for Section.structure() and its size.
+    IE keeps structure[y][x][z] (checked in ManualPageMultiblock$MultiblockBlockAccess), the dump rows are x, columns z."""
+    path = os.path.join(DUMP, 'multiblocks_ie.txt')
+    layers, cur, found = [], None, False
+    with open(path, encoding='utf-8') as f:
+        for line in f:
+            line = line.rstrip('
+')
+            if line.startswith('## '):
+                if found:
+                    break
+                found = line.split()[1] == name
+            elif found and line.startswith('h='):
+                cur = []
+                layers.append(cur)
+            elif found and line.startswith('total:'):
+                break
+            elif found and cur is not None:
+                cur.append(line.split(' '))
+    if not found:
+        raise SystemExit('no IE multiblock ' + name)
+    blocks = []
+    sx = max(len(layer) for layer in layers)
+    sz = max(len(row) for layer in layers for row in layer)
+    for y, layer in enumerate(layers):
+        for x, row in enumerate(layer):
+            for z, cell in enumerate(row):
+                if cell == '-' or cell.endswith('(item)'):
+                    continue
+                bid, meta = cell.split('@')
+                blocks.append(block((x, y, z), (x, y, z), bid, int(meta)))
+    return blocks, (sx, len(layers), sz)
+
 # --------------------------------------------------------------------------- pages and sections
 
 CHARS_PER_LINE = 34
