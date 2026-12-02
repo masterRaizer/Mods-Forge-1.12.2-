@@ -1,0 +1,17 @@
+{
+  "title": "Топливо для двигателя",
+  "text": [
+    {
+      "text": "Сырую нефть можно сжигать в двигателе внутреннего сгорания, но она грязная и слабая.",
+      "paragraph": true
+    },
+    {
+      "text": "Лучше пустить нефть в перегонку. Из неё получают разные виды топлива: Light Fuel, Dense Fuel и другие.",
+      "paragraph": true
+    },
+    {
+      "text": "В игре жидкости называются по-английски: Oil, Light Fuel, Dense Fuel, Residue, Heavy Oil, Distilled Oil.",
+      "paragraph": true
+    }
+  ]
+}

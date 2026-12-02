@@ -1,0 +1,34 @@
+{
+  "title": "x3: руда в комки",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:oreblock"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:clump",
+        "damage": 2,
+        "amount": 3
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен газ: кислород.",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Из руды выходит 3 комка.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 9
+  }
+}

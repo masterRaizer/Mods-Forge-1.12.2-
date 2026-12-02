@@ -1,0 +1,47 @@
+{
+  "title": "Энергетическое ядро Виверны",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:wyvern_energy_core"
+  },
+  "description": [
+    {
+      "text": "Оригинальный рецепт: ядра и слитки вокруг."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Ядро реактора",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:chaos_shard"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:reactor_core"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен осколок хаоса и пробуждённый дракониум.",
+      "paragraph": true
+    }
+  ]
+}

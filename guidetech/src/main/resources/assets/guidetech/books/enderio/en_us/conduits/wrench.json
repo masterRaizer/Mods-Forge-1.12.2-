@@ -1,0 +1,48 @@
+{
+  "title": "Ключ Yeta",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_yeta_wrench"
+  },
+  "description": [
+    {
+      "text": "Настраивает трубы и поворачивает машины."
+    }
+  ]
+}

@@ -26,7 +26,7 @@
   },
   {
     "name": "press",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "press/press.json"
   },
   {
@@ -46,7 +46,7 @@
   },
   {
     "name": "crusher",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "press/crusher.json"
   },
   {

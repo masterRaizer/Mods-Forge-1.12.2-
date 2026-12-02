@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "start/contents.json"
+  },
+  {
+    "name": "choose",
+    "type": "text",
+    "data": "start/choose.json"
+  },
+  {
+    "name": "choose_2",
+    "type": "text",
+    "data": "start/choose_2.json"
+  },
+  {
+    "name": "ic2gen",
+    "type": "crafting",
+    "data": "start/ic2gen.json"
+  },
+  {
+    "name": "steam",
+    "type": "crafting",
+    "data": "start/steam.json"
+  },
+  {
+    "name": "heatgen",
+    "type": "crafting",
+    "data": "start/heatgen.json"
+  },
+  {
+    "name": "solar",
+    "type": "text",
+    "data": "start/solar.json"
+  }
+]

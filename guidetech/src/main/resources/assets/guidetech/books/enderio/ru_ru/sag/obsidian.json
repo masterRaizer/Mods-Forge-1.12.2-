@@ -1,0 +1,55 @@
+{
+  "title": "Обсидиан",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 2052
+      }
+    ],
+    [
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_alloy_ball"
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 2053,
+        "amount": 4
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 770
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Дробитель делает порошок из обсидиана. Шарик ускоряет.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_sag_mill"
+  }
+}

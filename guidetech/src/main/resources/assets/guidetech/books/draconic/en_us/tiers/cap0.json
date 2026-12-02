@@ -1,0 +1,47 @@
+{
+  "title": "Конденсатор Виверны",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:wyvern_core"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconium_capacitor"
+  },
+  "description": [
+    {
+      "text": "Накопитель энергии в предмете: 64 000 000 RF."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Отпечатанный кремний",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 5
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 5
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 20
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Кремниевый пресс и кремний.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

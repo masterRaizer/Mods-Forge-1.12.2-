@@ -1,0 +1,54 @@
+{
+  "title": "Беспроводной соединитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 24
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 41
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 24
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      }
+    ]
+  ],
+  "result": {
+    "id": "ae2stuff:wireless"
+  },
+  "description": [
+    {
+      "text": "Соединяет две части сети без кабеля."
+    }
+  ]
+}

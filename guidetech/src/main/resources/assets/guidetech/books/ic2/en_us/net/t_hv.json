@@ -1,0 +1,52 @@
+{
+  "title": "Трансформатор высокого напряжения",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 2
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "ic2:te",
+        "damage": 78
+      },
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 2
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 79
+  },
+  "description": [
+    {
+      "text": "Тир 3 и 4. Нужен Лапотронный кристалл из мода сборки."
+    }
+  ]
+}

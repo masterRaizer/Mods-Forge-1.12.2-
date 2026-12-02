@@ -1,0 +1,57 @@
+{
+  "title": "Улучшенная солнечная панель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "advanced_solar_panels:crafting",
+        "damage": 6
+      },
+      {
+        "id": "advanced_solar_panels:crafting",
+        "damage": 6
+      },
+      {
+        "id": "advanced_solar_panels:crafting",
+        "damage": 6
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 3
+      },
+      {
+        "id": "ic2:te",
+        "damage": 8
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "advanced_solar_panels:crafting",
+        "damage": 9
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "advanced_solar_panels:machines",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Из обычного солнечного генератора и излучающего стекла."
+    }
+  ]
+}

@@ -16,7 +16,7 @@
   },
   {
     "name": "build",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "steel/build.json"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
     "name": "adv_build",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "steel/adv_build.json"
   }
 ]

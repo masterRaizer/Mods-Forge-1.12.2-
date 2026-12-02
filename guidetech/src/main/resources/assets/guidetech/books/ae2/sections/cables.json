@@ -1,0 +1,67 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "cables/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "cables/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "cables/what_2.json"
+  },
+  {
+    "name": "glass",
+    "type": "crafting",
+    "data": "cables/glass.json"
+  },
+  {
+    "name": "covered",
+    "type": "crafting",
+    "data": "cables/covered.json"
+  },
+  {
+    "name": "smart",
+    "type": "crafting",
+    "data": "cables/smart.json"
+  },
+  {
+    "name": "dense",
+    "type": "crafting",
+    "data": "cables/dense.json"
+  },
+  {
+    "name": "channels",
+    "type": "text",
+    "data": "cables/channels.json"
+  },
+  {
+    "name": "anchor",
+    "type": "crafting",
+    "data": "cables/anchor.json"
+  },
+  {
+    "name": "p2p",
+    "type": "text",
+    "data": "cables/p2p.json"
+  },
+  {
+    "name": "p2p_2",
+    "type": "text",
+    "data": "cables/p2p_2.json"
+  },
+  {
+    "name": "p2p_me",
+    "type": "crafting",
+    "data": "cables/p2p_me.json"
+  },
+  {
+    "name": "memory",
+    "type": "crafting",
+    "data": "cables/memory.json"
+  }
+]

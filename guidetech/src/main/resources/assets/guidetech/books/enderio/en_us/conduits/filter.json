@@ -1,0 +1,47 @@
+{
+  "title": "Основной фильтр",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:paper"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:paper"
+      },
+      {
+        "id": "minecraft:hopper"
+      },
+      {
+        "id": "minecraft:paper"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:paper"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_basic_item_filter"
+  },
+  "description": [
+    {
+      "text": "Для предметной трубы."
+    }
+  ]
+}

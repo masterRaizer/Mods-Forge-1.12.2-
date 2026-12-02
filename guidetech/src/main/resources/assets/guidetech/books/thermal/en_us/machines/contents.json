@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Рама механизма",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.frame_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Рама механизма",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.frame",
+      "paragraph": true
+    },
+    {
+      "text": "» Что общего у всех машин",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.common",
+      "paragraph": true
+    },
+    {
+      "text": "» Редстоуновая печь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.furnace",
+      "paragraph": true
+    },
+    {
+      "text": "» Измельчитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.pulverizer",
+      "paragraph": true
+    },
+    {
+      "text": "» Лесопилка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.sawmill",
+      "paragraph": true
+    },
+    {
+      "text": "» Лесопилка: бревно",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.saw_log",
+      "paragraph": true
+    },
+    {
+      "text": "» Индукционная плавильня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.smelter",
+      "paragraph": true
+    },
+    {
+      "text": "» Окно плавильни",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.smelter_gui",
+      "paragraph": true
+    },
+    {
+      "text": "» Серповидный молот",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.wrench",
+      "paragraph": true
+    },
+    {
+      "text": "» Мультиметр",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.meter",
+      "paragraph": true
+    }
+  ]
+}

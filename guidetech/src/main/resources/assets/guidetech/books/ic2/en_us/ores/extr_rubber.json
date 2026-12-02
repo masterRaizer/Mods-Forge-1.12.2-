@@ -1,0 +1,34 @@
+{
+  "title": "Экстрактор: резина",
+  "inputs": [
+    [
+      {
+        "id": "ic2:misc_resource",
+        "damage": 4
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:crafting",
+        "amount": 3
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Расход: 2 EU/t, 300 тиков",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Латекс даёт 3 резины. Саженец или древесина гевеи дают 1.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 45
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Серповидный молот",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:wrench"
+  },
+  "description": [
+    {
+      "text": "Это гаечный ключ Thermal: ею настраивают машины и трубы. Подробности смотри в JEI и в подсказке предмета."
+    }
+  ]
+}

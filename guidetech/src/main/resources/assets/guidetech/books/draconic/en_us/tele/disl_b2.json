@@ -1,0 +1,31 @@
+{
+  "title": "Телепортер: игрок",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:dislocator"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:ghast_tear"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:dislocator_bound",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Связывающий телепортер на игрока."
+    }
+  ]
+}

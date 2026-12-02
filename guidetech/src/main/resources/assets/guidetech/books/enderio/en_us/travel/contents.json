@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Телепорт без порталов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:travel.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Якорь путешествия",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:travel.anchor",
+      "paragraph": true
+    },
+    {
+      "text": "» Посох путешествия",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:travel.staff",
+      "paragraph": true
+    },
+    {
+      "text": "» Дальность и цена",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:travel.numbers",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Изолированный медный провод",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting"
+      },
+      {
+        "id": "ic2:cable"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:cable"
+  }
+}

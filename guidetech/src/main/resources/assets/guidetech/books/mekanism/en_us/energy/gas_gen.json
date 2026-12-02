@@ -1,0 +1,54 @@
+{
+  "title": "Газовый генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:electrolyticcore"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Сжигает газ (водород и т. п.). Принимает газ по герметичной трубе."
+    }
+  ]
+}

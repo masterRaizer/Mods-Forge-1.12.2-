@@ -1,0 +1,48 @@
+{
+  "title": "Карта памяти",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:memory_card"
+  },
+  "description": [
+    {
+      "text": "Копирует настройки устройств."
+    }
+  ]
+}

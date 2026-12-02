@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "cables/contents.json"
+  },
+  {
+    "name": "table",
+    "type": "text",
+    "data": "cables/table.json"
+  },
+  {
+    "name": "table_2",
+    "type": "text",
+    "data": "cables/table_2.json"
+  },
+  {
+    "name": "flux",
+    "type": "text",
+    "data": "cables/flux.json"
+  },
+  {
+    "name": "flux_2",
+    "type": "text",
+    "data": "cables/flux_2.json"
+  },
+  {
+    "name": "ic2",
+    "type": "text",
+    "data": "cables/ic2.json"
+  },
+  {
+    "name": "ic2_2",
+    "type": "text",
+    "data": "cables/ic2_2.json"
+  },
+  {
+    "name": "copper",
+    "type": "crafting",
+    "data": "cables/copper.json"
+  }
+]

@@ -1,6 +1,78 @@
 [
   {
     "name": "intro",
-    "data": "sections/intro.json"
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:machineblock"
+      }
+    }
+  },
+  {
+    "name": "first",
+    "data": "sections/first.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:machineblock",
+        "damage": 8
+      }
+    }
+  },
+  {
+    "name": "ore",
+    "data": "sections/ore.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:machineblock"
+      }
+    }
+  },
+  {
+    "name": "gas",
+    "data": "sections/gas.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:machineblock2",
+        "damage": 4
+      }
+    }
+  },
+  {
+    "name": "energy",
+    "data": "sections/energy.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:energycube"
+      }
+    }
+  },
+  {
+    "name": "multi",
+    "data": "sections/multi.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:basicblock2",
+        "damage": 1
+      }
+    }
+  },
+  {
+    "name": "tools",
+    "data": "sections/tools.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:machineblock",
+        "damage": 4
+      }
+    }
+  },
+  {
+    "name": "pack",
+    "data": "sections/pack.json",
+    "icon": {
+      "item": {
+        "id": "mekanism:dictionary"
+      }
+    }
   }
 ]

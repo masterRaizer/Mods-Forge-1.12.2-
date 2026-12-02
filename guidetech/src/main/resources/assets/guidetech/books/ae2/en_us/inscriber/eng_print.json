@@ -1,0 +1,33 @@
+{
+  "title": "Инженерный контур",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 17
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Инженерный пресс и алмаз.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

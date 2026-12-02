@@ -20,6 +20,7 @@ public class ClientProxy extends CommonProxy {
     @Override
     public void preInit() {
         BookLoader.registerPageType(GuideTech.MODID + ":machine", ContentMachine.class);
+        BookLoader.registerPageType(GuideTech.MODID + ":structure", ContentStructureText.class);
         for (Books.Def d : Books.ALL) {
             BookData b = BookLoader.registerBook(GuideTech.MODID + "_" + d.key, false, false,
                     new FileRepository(GuideTech.MODID + ":books/" + d.key));

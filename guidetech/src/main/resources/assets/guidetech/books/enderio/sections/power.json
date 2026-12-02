@@ -1,0 +1,87 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "power/contents.json"
+  },
+  {
+    "name": "intro",
+    "type": "text",
+    "data": "power/intro.json"
+  },
+  {
+    "name": "intro_2",
+    "type": "text",
+    "data": "power/intro_2.json"
+  },
+  {
+    "name": "simple_stirling",
+    "type": "crafting",
+    "data": "power/simple_stirling.json"
+  },
+  {
+    "name": "stirling",
+    "type": "crafting",
+    "data": "power/stirling.json"
+  },
+  {
+    "name": "stirling_use",
+    "type": "text",
+    "data": "power/stirling_use.json"
+  },
+  {
+    "name": "combustion",
+    "type": "crafting",
+    "data": "power/combustion.json"
+  },
+  {
+    "name": "combustion_use",
+    "type": "text",
+    "data": "power/combustion_use.json"
+  },
+  {
+    "name": "combustion_use_2",
+    "type": "text",
+    "data": "power/combustion_use_2.json"
+  },
+  {
+    "name": "hootch",
+    "type": "guidetech:machine",
+    "data": "power/hootch.json"
+  },
+  {
+    "name": "rocket",
+    "type": "guidetech:machine",
+    "data": "power/rocket.json"
+  },
+  {
+    "name": "zombie",
+    "type": "crafting",
+    "data": "power/zombie.json"
+  },
+  {
+    "name": "nutrient",
+    "type": "guidetech:machine",
+    "data": "power/nutrient.json"
+  },
+  {
+    "name": "ender_gen",
+    "type": "crafting",
+    "data": "power/ender_gen.json"
+  },
+  {
+    "name": "ender_fluid",
+    "type": "guidetech:machine",
+    "data": "power/ender_fluid.json"
+  },
+  {
+    "name": "solar",
+    "type": "crafting",
+    "data": "power/solar.json"
+  },
+  {
+    "name": "solar_use",
+    "type": "text",
+    "data": "power/solar_use.json"
+  }
+]

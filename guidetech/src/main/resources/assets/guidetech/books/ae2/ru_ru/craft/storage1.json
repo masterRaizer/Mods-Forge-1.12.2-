@@ -1,0 +1,31 @@
+{
+  "title": "Хранилище крафта 1k",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:crafting_unit"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 35
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:crafting_storage_1k"
+  },
+  "description": [
+    {
+      "text": "Блок крафта и компонент хранения."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "terminals/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "terminals/why.json"
+  },
+  {
+    "name": "terminal",
+    "type": "crafting",
+    "data": "terminals/terminal.json"
+  },
+  {
+    "name": "craft_terminal",
+    "type": "crafting",
+    "data": "terminals/craft_terminal.json"
+  },
+  {
+    "name": "import",
+    "type": "crafting",
+    "data": "terminals/import.json"
+  },
+  {
+    "name": "export",
+    "type": "crafting",
+    "data": "terminals/export.json"
+  },
+  {
+    "name": "storage_bus",
+    "type": "crafting",
+    "data": "terminals/storage_bus.json"
+  },
+  {
+    "name": "interface",
+    "type": "crafting",
+    "data": "terminals/interface.json"
+  },
+  {
+    "name": "cards",
+    "type": "text",
+    "data": "terminals/cards.json"
+  },
+  {
+    "name": "cards_2",
+    "type": "text",
+    "data": "terminals/cards_2.json"
+  },
+  {
+    "name": "card",
+    "type": "crafting",
+    "data": "terminals/card.json"
+  },
+  {
+    "name": "speed",
+    "type": "crafting",
+    "data": "terminals/speed.json"
+  },
+  {
+    "name": "io_port",
+    "type": "crafting",
+    "data": "terminals/io_port.json"
+  },
+  {
+    "name": "example",
+    "type": "text",
+    "data": "terminals/example.json"
+  }
+]

@@ -1,6 +1,74 @@
 [
   {
     "name": "intro",
-    "data": "sections/intro.json"
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxplug"
+      }
+    }
+  },
+  {
+    "name": "dust",
+    "data": "sections/dust.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:flux"
+      }
+    }
+  },
+  {
+    "name": "craft",
+    "data": "sections/craft.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxcore"
+      }
+    }
+  },
+  {
+    "name": "setup",
+    "data": "sections/setup.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxplug"
+      }
+    }
+  },
+  {
+    "name": "settings",
+    "data": "sections/settings.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxstorage"
+      }
+    }
+  },
+  {
+    "name": "wireless",
+    "data": "sections/wireless.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxcontroller"
+      }
+    }
+  },
+  {
+    "name": "limits",
+    "data": "sections/limits.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxconfigurator"
+      }
+    }
+  },
+  {
+    "name": "tips",
+    "data": "sections/tips.json",
+    "icon": {
+      "item": {
+        "id": "fluxnetworks:fluxconfigurator"
+      }
+    }
   }
 ]

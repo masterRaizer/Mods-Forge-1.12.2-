@@ -1,0 +1,56 @@
+{
+  "title": "Шасси машины",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 354
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 2
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 354
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 2
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 354
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 2
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 354
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_material",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Основа обычных машин."
+    }
+  ]
+}

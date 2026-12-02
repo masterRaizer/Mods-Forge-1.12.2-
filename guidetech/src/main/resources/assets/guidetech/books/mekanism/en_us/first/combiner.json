@@ -1,0 +1,51 @@
+{
+  "title": "Объединитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Склеивает 8 пылей и булыжник обратно в руду. Нужны схема, булыжник и укреплённый сплав."
+    }
+  ]
+}

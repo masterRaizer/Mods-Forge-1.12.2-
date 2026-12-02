@@ -1,0 +1,49 @@
+{
+  "title": "Стол интеграции",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "buildcraftsilicon:redstone_chipset",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 26
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftsilicon:integration_table"
+  },
+  "description": [
+    {
+      "text": "Ещё один стол из серии сборочных. Обсидиан, золото, железная микросхема."
+    }
+  ]
+}

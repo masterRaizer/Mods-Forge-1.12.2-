@@ -1,0 +1,53 @@
+{
+  "title": "Центробежный разделитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:compass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 164
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 164
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine",
+    "damage": 10
+  },
+  "description": [
+    {
+      "text": "Разделяет предметы на составляющие."
+    }
+  ]
+}

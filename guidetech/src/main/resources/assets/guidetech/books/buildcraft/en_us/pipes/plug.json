@@ -1,0 +1,31 @@
+{
+  "title": "Заглушка",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "buildcrafttransport:pipe_structure"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:plug_blocker",
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Закрывает сторону трубы, чтобы жидкость не вытекала."
+    }
+  ]
+}

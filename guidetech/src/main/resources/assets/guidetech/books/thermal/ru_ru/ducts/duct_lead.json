@@ -1,0 +1,50 @@
+{
+  "title": "Свинцовая энерготруба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermaldynamics:duct_0",
+    "amount": 6
+  },
+  "description": [
+    {
+      "text": "6 штук за раз. Самая слабая энергетическая труба."
+    }
+  ]
+}

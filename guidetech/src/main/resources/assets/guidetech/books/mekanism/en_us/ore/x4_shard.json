@@ -1,0 +1,34 @@
+{
+  "title": "x4: руда в осколки",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:oreblock"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:shard",
+        "damage": 2,
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен газ: хлороводород.",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Из руды выходит 4 осколка.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock2",
+    "damage": 3
+  }
+}

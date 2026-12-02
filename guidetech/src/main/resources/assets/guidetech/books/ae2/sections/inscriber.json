@@ -1,0 +1,67 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "inscriber/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "inscriber/why.json"
+  },
+  {
+    "name": "inscriber",
+    "type": "crafting",
+    "data": "inscriber/inscriber.json"
+  },
+  {
+    "name": "presses",
+    "type": "text",
+    "data": "inscriber/presses.json"
+  },
+  {
+    "name": "presses_2",
+    "type": "text",
+    "data": "inscriber/presses_2.json"
+  },
+  {
+    "name": "silicon_print",
+    "type": "guidetech:machine",
+    "data": "inscriber/silicon_print.json"
+  },
+  {
+    "name": "logic_print",
+    "type": "guidetech:machine",
+    "data": "inscriber/logic_print.json"
+  },
+  {
+    "name": "calc_print",
+    "type": "guidetech:machine",
+    "data": "inscriber/calc_print.json"
+  },
+  {
+    "name": "eng_print",
+    "type": "guidetech:machine",
+    "data": "inscriber/eng_print.json"
+  },
+  {
+    "name": "logic",
+    "type": "guidetech:machine",
+    "data": "inscriber/logic.json"
+  },
+  {
+    "name": "calc",
+    "type": "guidetech:machine",
+    "data": "inscriber/calc.json"
+  },
+  {
+    "name": "eng",
+    "type": "guidetech:machine",
+    "data": "inscriber/eng.json"
+  },
+  {
+    "name": "purity",
+    "type": "text",
+    "data": "inscriber/purity.json"
+  }
+]

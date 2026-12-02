@@ -1,0 +1,107 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "ore/contents.json"
+  },
+  {
+    "name": "ore_intro",
+    "type": "text",
+    "data": "ore/ore_intro.json"
+  },
+  {
+    "name": "ore_intro_2",
+    "type": "text",
+    "data": "ore/ore_intro_2.json"
+  },
+  {
+    "name": "x2_ore",
+    "type": "guidetech:machine",
+    "data": "ore/x2_ore.json"
+  },
+  {
+    "name": "x2_smelt",
+    "type": "guidetech:machine",
+    "data": "ore/x2_smelt.json"
+  },
+  {
+    "name": "purif",
+    "type": "crafting",
+    "data": "ore/purif.json"
+  },
+  {
+    "name": "x3_clump",
+    "type": "guidetech:machine",
+    "data": "ore/x3_clump.json"
+  },
+  {
+    "name": "x3_dirty",
+    "type": "guidetech:machine",
+    "data": "ore/x3_dirty.json"
+  },
+  {
+    "name": "x3_dust",
+    "type": "guidetech:machine",
+    "data": "ore/x3_dust.json"
+  },
+  {
+    "name": "inject",
+    "type": "crafting",
+    "data": "ore/inject.json"
+  },
+  {
+    "name": "x4_shard",
+    "type": "guidetech:machine",
+    "data": "ore/x4_shard.json"
+  },
+  {
+    "name": "x4_clump",
+    "type": "guidetech:machine",
+    "data": "ore/x4_clump.json"
+  },
+  {
+    "name": "x5",
+    "type": "text",
+    "data": "ore/x5.json"
+  },
+  {
+    "name": "x5_2",
+    "type": "text",
+    "data": "ore/x5_2.json"
+  },
+  {
+    "name": "x5_shard",
+    "type": "guidetech:machine",
+    "data": "ore/x5_shard.json"
+  },
+  {
+    "name": "dissolve",
+    "type": "crafting",
+    "data": "ore/dissolve.json"
+  },
+  {
+    "name": "wash",
+    "type": "crafting",
+    "data": "ore/wash.json"
+  },
+  {
+    "name": "crystal",
+    "type": "crafting",
+    "data": "ore/crystal.json"
+  },
+  {
+    "name": "osm_combine",
+    "type": "guidetech:machine",
+    "data": "ore/osm_combine.json"
+  },
+  {
+    "name": "ore_tips",
+    "type": "text",
+    "data": "ore/ore_tips.json"
+  },
+  {
+    "name": "ore_tips_2",
+    "type": "text",
+    "data": "ore/ore_tips_2.json"
+  }
+]

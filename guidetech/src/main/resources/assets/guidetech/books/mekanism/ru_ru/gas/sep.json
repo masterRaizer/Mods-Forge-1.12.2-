@@ -1,0 +1,48 @@
+{
+  "title": "Электролитический сепаратор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:electrolyticcore"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Разлагает воду на кислород и водород. Из рассола получает хлор и натрий, из тяжёлой воды дейтерий."
+    }
+  ]
+}

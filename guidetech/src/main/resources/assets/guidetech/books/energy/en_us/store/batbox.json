@@ -1,0 +1,47 @@
+{
+  "title": "Энергохранилище IC2",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 4
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": "ic2:re_battery",
+        "damage": 26
+      },
+      {
+        "id": "ic2:re_battery",
+        "damage": 26
+      },
+      {
+        "id": "ic2:re_battery",
+        "damage": 26
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 72
+  }
+}

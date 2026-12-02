@@ -1,0 +1,37 @@
+{
+  "title": "Энергетический сплав",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glowstone_dust"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Второй уровень: трубы, конденсаторы, шестерни.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

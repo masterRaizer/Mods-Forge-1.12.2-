@@ -1,0 +1,53 @@
+{
+  "title": "Комплект: Укреплённый",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 258
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      },
+      {
+        "id": "thermalfoundation:glass"
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:upgrade",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Электрум, серебряная шестерня и закалённое стекло."
+    }
+  ]
+}

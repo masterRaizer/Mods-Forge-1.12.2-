@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Курс обмена",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.rates",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергомост",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.bridge",
+      "paragraph": true
+    },
+    {
+      "text": "» RF в EU",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.bridge_rf_eu",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергомост",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.bridge_c",
+      "paragraph": true
+    },
+    {
+      "text": "» Производитель RF",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.prod_rf",
+      "paragraph": true
+    },
+    {
+      "text": "» Потребитель RF",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.swap",
+      "paragraph": true
+    },
+    {
+      "text": "» Производитель EU (НН)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.prod_eu",
+      "paragraph": true
+    },
+    {
+      "text": "» Без мостов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conv.other",
+      "paragraph": true
+    }
+  ]
+}

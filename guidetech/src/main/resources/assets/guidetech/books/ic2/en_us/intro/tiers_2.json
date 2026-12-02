@@ -1,0 +1,15 @@
+{
+  "title": "Тиры напряжения (2)",
+  "text": [
+    {
+      "text": "Тир 6: 32768 EU/t",
+      "paragraph": true
+    },
+    {
+      "text": "В HiTech есть тиры 7 (131072) и 8 (524288).",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
+    }
+  ]
+}

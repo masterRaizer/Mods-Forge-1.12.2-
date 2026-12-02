@@ -1,0 +1,30 @@
+{
+  "title": "Деревянная энергетическая труба",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "buildcrafttransport:pipe_wood_item"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_wood_power"
+  },
+  "description": [
+    {
+      "text": "Принимает энергию из двигателя."
+    }
+  ]
+}

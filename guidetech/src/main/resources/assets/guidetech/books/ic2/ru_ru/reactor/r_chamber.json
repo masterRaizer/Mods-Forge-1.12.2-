@@ -1,0 +1,53 @@
+{
+  "title": "Реакторная камера",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 24
+  },
+  "description": [
+    {
+      "text": "Увеличивает объём реактора. Ставится вплотную к реактору."
+    }
+  ]
+}

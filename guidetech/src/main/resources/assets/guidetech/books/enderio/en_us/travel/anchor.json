@@ -1,0 +1,56 @@
+{
+  "title": "Якорь путешествия",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 14
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_travel_anchor"
+  },
+  "description": [
+    {
+      "text": "Поставь несколько якорей."
+    }
+  ]
+}

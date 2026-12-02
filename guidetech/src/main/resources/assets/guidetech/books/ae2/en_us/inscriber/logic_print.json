@@ -1,0 +1,33 @@
+{
+  "title": "Логический контур",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 15
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 18
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Логический пресс и золотой слиток.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

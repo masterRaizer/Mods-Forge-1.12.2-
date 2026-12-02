@@ -1,0 +1,47 @@
+{
+  "title": "Цистерна",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftfactory:tank"
+  },
+  "description": [
+    {
+      "text": "Стеклянный блок для жидкостей. Цистерны друг на друге объединяются в большую."
+    }
+  ]
+}

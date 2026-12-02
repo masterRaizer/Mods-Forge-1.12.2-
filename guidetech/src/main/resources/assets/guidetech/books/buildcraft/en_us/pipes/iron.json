@@ -1,0 +1,48 @@
+{
+  "title": "Железная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_iron_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Направляет предметы."
+    }
+  ]
+}

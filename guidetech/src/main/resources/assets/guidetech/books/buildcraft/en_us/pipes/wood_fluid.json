@@ -1,0 +1,30 @@
+{
+  "title": "Деревянная жидкостная труба",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "buildcrafttransport:pipe_wood_item"
+      },
+      {
+        "id": "buildcrafttransport:waterproof"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_wood_fluid"
+  },
+  "description": [
+    {
+      "text": "Транспортная труба и уплотнитель."
+    }
+  ]
+}

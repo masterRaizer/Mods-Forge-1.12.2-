@@ -1,0 +1,72 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "capbank/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "capbank/why.json"
+  },
+  {
+    "name": "why_2",
+    "type": "text",
+    "data": "capbank/why_2.json"
+  },
+  {
+    "name": "cap1",
+    "type": "crafting",
+    "data": "capbank/cap1.json"
+  },
+  {
+    "name": "cap2",
+    "type": "crafting",
+    "data": "capbank/cap2.json"
+  },
+  {
+    "name": "cap3",
+    "type": "crafting",
+    "data": "capbank/cap3.json"
+  },
+  {
+    "name": "numbers",
+    "type": "text",
+    "data": "capbank/numbers.json"
+  },
+  {
+    "name": "numbers_2",
+    "type": "text",
+    "data": "capbank/numbers_2.json"
+  },
+  {
+    "name": "bank1",
+    "type": "crafting",
+    "data": "capbank/bank1.json"
+  },
+  {
+    "name": "bank2",
+    "type": "crafting",
+    "data": "capbank/bank2.json"
+  },
+  {
+    "name": "bank3",
+    "type": "crafting",
+    "data": "capbank/bank3.json"
+  },
+  {
+    "name": "bank_small",
+    "type": "guidetech:structure",
+    "data": "capbank/bank_small.json"
+  },
+  {
+    "name": "bank_big",
+    "type": "guidetech:structure",
+    "data": "capbank/bank_big.json"
+  },
+  {
+    "name": "tips",
+    "type": "text",
+    "data": "capbank/tips.json"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "title": "Компонент 1k",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 22
+      },
+      {
+        "id": "appliedenergistics2:material"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:material",
+    "damage": 35
+  },
+  "description": [
+    {
+      "text": "Логический процессор в центре."
+    }
+  ]
+}

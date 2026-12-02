@@ -1,0 +1,72 @@
+{
+  "title": "Бронза",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 6
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 6
+      },
+      {
+        "id": "forestry:ingot_tin"
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 101
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 64,
+        "amount": 3
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 4,
+        "amount": 3
+      },
+      {
+        "id": "mekanism:dust",
+        "damage": 3,
+        "amount": 3
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 9,
+        "amount": 3
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 26,
+        "amount": 3
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163,
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Медь и олово дают бронзу.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

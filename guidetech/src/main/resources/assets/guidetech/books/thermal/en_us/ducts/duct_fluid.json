@@ -1,0 +1,50 @@
+{
+  "title": "Жидкостная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermaldynamics:duct_16",
+    "amount": 6
+  },
+  "description": [
+    {
+      "text": "Медь и стекло. 6 штук за раз."
+    }
+  ]
+}

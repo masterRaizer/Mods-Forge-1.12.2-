@@ -1,6 +1,85 @@
 [
   {
     "name": "intro",
-    "data": "sections/intro.json"
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "enderio:item_alloy_ingot"
+      }
+    }
+  },
+  {
+    "name": "alloys",
+    "data": "sections/alloys.json",
+    "icon": {
+      "item": {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    }
+  },
+  {
+    "name": "sag",
+    "data": "sections/sag.json",
+    "icon": {
+      "item": {
+        "id": "enderio:block_sag_mill"
+      }
+    }
+  },
+  {
+    "name": "power",
+    "data": "sections/power.json",
+    "icon": {
+      "item": {
+        "id": "enderio:block_stirling_generator"
+      }
+    }
+  },
+  {
+    "name": "capbank",
+    "data": "sections/capbank.json",
+    "icon": {
+      "item": {
+        "id": "enderio:block_cap_bank",
+        "damage": 1
+      }
+    }
+  },
+  {
+    "name": "conduits",
+    "data": "sections/conduits.json",
+    "icon": {
+      "item": {
+        "id": "enderio:item_power_conduit"
+      }
+    }
+  },
+  {
+    "name": "souls",
+    "data": "sections/souls.json",
+    "icon": {
+      "item": {
+        "id": "enderio:block_soul_binder"
+      }
+    }
+  },
+  {
+    "name": "travel",
+    "data": "sections/travel.json",
+    "icon": {
+      "item": {
+        "id": "enderio:item_travel_staff"
+      }
+    }
+  },
+  {
+    "name": "sheet",
+    "data": "sections/sheet.json",
+    "icon": {
+      "item": {
+        "id": "enderio:item_yeta_wrench"
+      }
+    }
   }
 ]

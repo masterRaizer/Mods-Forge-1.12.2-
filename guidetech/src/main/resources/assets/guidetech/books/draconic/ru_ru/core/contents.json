@@ -1,0 +1,75 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Огромный накопитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическое ядро",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.ecore",
+      "paragraph": true
+    },
+    {
+      "text": "» Стабилизатор ядра",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.stab",
+      "paragraph": true
+    },
+    {
+      "text": "» Как построить",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.setup",
+      "paragraph": true
+    },
+    {
+      "text": "» Стабилизаторы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.stabs",
+      "paragraph": true
+    },
+    {
+      "text": "» Уровень 1",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.t1",
+      "paragraph": true
+    },
+    {
+      "text": "» Уровень 2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.t2",
+      "paragraph": true
+    },
+    {
+      "text": "» Уровень 3",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.t3",
+      "paragraph": true
+    },
+    {
+      "text": "» Состав по уровням",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.tiers",
+      "paragraph": true
+    },
+    {
+      "text": "» Большие уровни",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:core.big",
+      "paragraph": true
+    }
+  ]
+}

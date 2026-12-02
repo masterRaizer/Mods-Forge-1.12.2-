@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Автоматическая добыча",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Буровая установка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.mining_well",
+      "paragraph": true
+    },
+    {
+      "text": "» Карьер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.quarry",
+      "paragraph": true
+    },
+    {
+      "text": "» Метки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.marker_text",
+      "paragraph": true
+    },
+    {
+      "text": "» Метка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.marker",
+      "paragraph": true
+    },
+    {
+      "text": "» Чем питать карьер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.power_q",
+      "paragraph": true
+    },
+    {
+      "text": "» Карьер с двумя двигателями",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.quarry_build",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:mining.mistakes",
+      "paragraph": true
+    }
+  ]
+}

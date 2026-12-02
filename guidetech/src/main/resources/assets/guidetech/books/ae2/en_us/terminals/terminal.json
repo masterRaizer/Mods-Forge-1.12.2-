@@ -1,0 +1,35 @@
+{
+  "title": "МЭ Терминал",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 43
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 22
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 44
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 380
+  },
+  "description": [
+    {
+      "text": "Ставится на кабель."
+    }
+  ]
+}

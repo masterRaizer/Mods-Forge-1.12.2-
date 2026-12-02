@@ -1,0 +1,50 @@
+{
+  "title": "Экстрактор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:treetap"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": "ic2:treetap"
+      }
+    ],
+    [
+      {
+        "id": "ic2:treetap"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "ic2:treetap"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 45
+  },
+  "description": [
+    {
+      "text": "Вытягивает резину из латекса. Одна из первых машин."
+    }
+  ]
+}

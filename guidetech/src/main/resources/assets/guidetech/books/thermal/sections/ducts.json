@@ -1,0 +1,67 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "ducts/contents.json"
+  },
+  {
+    "name": "overview",
+    "type": "text",
+    "data": "ducts/overview.json"
+  },
+  {
+    "name": "duct_lead",
+    "type": "crafting",
+    "data": "ducts/duct_lead.json"
+  },
+  {
+    "name": "energy_ducts",
+    "type": "text",
+    "data": "ducts/energy_ducts.json"
+  },
+  {
+    "name": "duct_reinforced",
+    "type": "crafting",
+    "data": "ducts/duct_reinforced.json"
+  },
+  {
+    "name": "duct_fluid",
+    "type": "crafting",
+    "data": "ducts/duct_fluid.json"
+  },
+  {
+    "name": "duct_item",
+    "type": "crafting",
+    "data": "ducts/duct_item.json"
+  },
+  {
+    "name": "attach",
+    "type": "text",
+    "data": "ducts/attach.json"
+  },
+  {
+    "name": "attach_2",
+    "type": "text",
+    "data": "ducts/attach_2.json"
+  },
+  {
+    "name": "servo",
+    "type": "crafting",
+    "data": "ducts/servo.json"
+  },
+  {
+    "name": "retriever",
+    "type": "crafting",
+    "data": "ducts/retriever.json"
+  },
+  {
+    "name": "filter",
+    "type": "crafting",
+    "data": "ducts/filter.json"
+  },
+  {
+    "name": "routing",
+    "type": "text",
+    "data": "ducts/routing.json"
+  }
+]

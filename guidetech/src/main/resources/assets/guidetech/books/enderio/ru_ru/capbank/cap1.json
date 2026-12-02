@@ -1,0 +1,50 @@
+{
+  "title": "Основной конденсатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:gold_nugget"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 20
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_nugget"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "minecraft:gold_nugget"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 20
+      },
+      {
+        "id": "minecraft:gold_nugget"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_basic_capacitor"
+  },
+  "description": [
+    {
+      "text": "Первый уровень."
+    }
+  ]
+}

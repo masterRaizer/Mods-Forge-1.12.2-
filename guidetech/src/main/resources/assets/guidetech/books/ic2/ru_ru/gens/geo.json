@@ -1,0 +1,51 @@
+{
+  "title": "Геотермальный генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "ic2:fluid_cell"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "ic2:fluid_cell"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "ic2:casing",
+        "damage": 3
+      },
+      {
+        "id": "ic2:te",
+        "damage": 3
+      },
+      {
+        "id": "ic2:casing",
+        "damage": 3
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "20 EU/t. Бак 8000 мБ, топливо - лава (ведро или труба)."
+    }
+  ]
+}

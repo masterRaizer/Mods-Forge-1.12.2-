@@ -1,0 +1,50 @@
+{
+  "title": "Базовое хранилище (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ],
+    [
+      {
+        "id": "ic2:cable",
+        "damage": 1
+      },
+      {
+        "id": "ic2:te",
+        "damage": 74
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxstorage"
+  },
+  "description": [
+    {
+      "text": "Блоки, ядра, стекловолоконные провода и МФЭ."
+    }
+  ]
+}

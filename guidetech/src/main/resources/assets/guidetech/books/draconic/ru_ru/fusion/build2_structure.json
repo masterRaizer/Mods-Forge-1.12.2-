@@ -1,0 +1,126 @@
+{
+  "size": [
+    7,
+    1,
+    7
+  ],
+  "structure": [
+    {
+      "pos": [
+        3,
+        0,
+        3
+      ],
+      "endPos": [
+        3,
+        0,
+        3
+      ],
+      "block": "draconicevolution:fusion_crafting_core"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        3
+      ],
+      "endPos": [
+        1,
+        0,
+        3
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        5,
+        0,
+        3
+      ],
+      "endPos": [
+        5,
+        0,
+        3
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        3,
+        0,
+        1
+      ],
+      "endPos": [
+        3,
+        0,
+        1
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        3,
+        0,
+        5
+      ],
+      "endPos": [
+        3,
+        0,
+        5
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        2
+      ],
+      "endPos": [
+        1,
+        0,
+        2
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        4
+      ],
+      "endPos": [
+        1,
+        0,
+        4
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        5,
+        0,
+        2
+      ],
+      "endPos": [
+        5,
+        0,
+        2
+      ],
+      "block": "draconicevolution:crafting_injector"
+    },
+    {
+      "pos": [
+        5,
+        0,
+        4
+      ],
+      "endPos": [
+        5,
+        0,
+        4
+      ],
+      "block": "draconicevolution:crafting_injector"
+    }
+  ]
+}

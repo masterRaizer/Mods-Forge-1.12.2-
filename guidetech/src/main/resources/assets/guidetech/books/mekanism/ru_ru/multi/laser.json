@@ -1,0 +1,49 @@
+{
+  "title": "Лазер",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 13
+  },
+  "description": [
+    {
+      "text": "Греет реактор до запуска. Ему нужен Дж-запас: до 2000 RF/т."
+    }
+  ]
+}

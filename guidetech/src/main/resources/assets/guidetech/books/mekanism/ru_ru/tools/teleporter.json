@@ -1,0 +1,56 @@
+{
+  "title": "Телепорт",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:teleportationcore"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 11
+  },
+  "description": [
+    {
+      "text": "Сам портал. Нужно ядро телепортации."
+    }
+  ]
+}

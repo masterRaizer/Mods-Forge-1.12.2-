@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "sheet/contents.json"
+  },
+  {
+    "name": "order",
+    "type": "text",
+    "data": "sheet/order.json"
+  },
+  {
+    "name": "order_2",
+    "type": "text",
+    "data": "sheet/order_2.json"
+  },
+  {
+    "name": "mistakes",
+    "type": "text",
+    "data": "sheet/mistakes.json"
+  },
+  {
+    "name": "mistakes_2",
+    "type": "text",
+    "data": "sheet/mistakes_2.json"
+  }
+]

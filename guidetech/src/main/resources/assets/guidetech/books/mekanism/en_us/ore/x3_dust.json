@@ -1,0 +1,28 @@
+{
+  "title": "x3: чистая пыль",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:dirtydust",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Камера обогащения очищает грязную пыль.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock"
+  }
+}

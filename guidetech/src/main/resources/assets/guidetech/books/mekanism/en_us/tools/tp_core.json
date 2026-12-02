@@ -1,0 +1,51 @@
+{
+  "title": "Ядро телепортации",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:dye",
+        "damage": 4
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "minecraft:dye",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:dye",
+        "damage": 4
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "minecraft:dye",
+        "damage": 4
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:teleportationcore"
+  },
+  "description": [
+    {
+      "text": "Лазурит, алмаз, золото и атомный сплав. Нужно для телепортов и цифрового шахтёра."
+    }
+  ]
+}

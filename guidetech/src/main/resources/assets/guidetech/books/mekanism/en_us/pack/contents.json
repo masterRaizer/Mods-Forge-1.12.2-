@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Чем сборка отличается",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.pack_diff",
+      "paragraph": true
+    },
+    {
+      "text": "» Ключевые числа",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.pack_numbers",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.pack_mistakes",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "fluids/contents.json"
+  },
+  {
+    "name": "pump_text",
+    "type": "text",
+    "data": "fluids/pump_text.json"
+  },
+  {
+    "name": "pump_text_2",
+    "type": "text",
+    "data": "fluids/pump_text_2.json"
+  },
+  {
+    "name": "pump",
+    "type": "crafting",
+    "data": "fluids/pump.json"
+  },
+  {
+    "name": "tank",
+    "type": "crafting",
+    "data": "fluids/tank.json"
+  },
+  {
+    "name": "tank_text",
+    "type": "text",
+    "data": "fluids/tank_text.json"
+  },
+  {
+    "name": "flood_gate",
+    "type": "crafting",
+    "data": "fluids/flood_gate.json"
+  },
+  {
+    "name": "chute",
+    "type": "crafting",
+    "data": "fluids/chute.json"
+  },
+  {
+    "name": "tank_tower",
+    "type": "guidetech:structure",
+    "data": "fluids/tank_tower.json"
+  }
+]

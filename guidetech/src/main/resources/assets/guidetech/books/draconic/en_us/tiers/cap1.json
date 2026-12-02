@@ -1,0 +1,48 @@
+{
+  "title": "Конденсатор Дракона",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconic_energy_core"
+      },
+      {
+        "id": "draconicevolution:awakened_core"
+      },
+      {
+        "id": "draconicevolution:draconic_energy_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_capacitor"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_energy_core"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_energy_core"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconium_capacitor",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Накопитель энергии в предмете: 256 000 000 RF."
+    }
+  ]
+}

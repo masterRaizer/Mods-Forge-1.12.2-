@@ -1,0 +1,63 @@
+{
+  "title": "Пробуждённое ядро",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:nether_star"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:awakened_core"
+      }
+    ]
+  ],
+  "description": []
+}

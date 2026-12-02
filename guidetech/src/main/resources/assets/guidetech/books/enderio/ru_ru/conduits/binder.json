@@ -1,0 +1,17 @@
+{
+  "title": "Связующее для труб",
+  "input": {
+    "id": "enderio:item_material",
+    "damage": 22
+  },
+  "result": {
+    "id": "enderio:item_material",
+    "damage": 4,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Обжигается в печи. Из составного связующего выходит два."
+    }
+  ]
+}

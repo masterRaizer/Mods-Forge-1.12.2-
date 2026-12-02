@@ -1,0 +1,29 @@
+{
+  "title": "x2: пыль в слиток",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Пыль плавится в печи или Энергетической плавильне.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 10
+  }
+}

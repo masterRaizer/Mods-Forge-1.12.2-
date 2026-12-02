@@ -1,0 +1,42 @@
+{
+  "title": "Энергомост",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "minecraft:ender_eye"
+      },
+      {
+        "id": "minecraft:iron_bars"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "energyconverters:energy_bridge"
+  }
+}

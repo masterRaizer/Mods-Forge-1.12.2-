@@ -1,0 +1,51 @@
+{
+  "title": "Трансформатор низкого напряжения",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 4
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 5
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 4
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 77
+  },
+  "description": [
+    {
+      "text": "Тир 1 и 2. Нужны оловянные провода, доски и машинная электросхема."
+    }
+  ]
+}

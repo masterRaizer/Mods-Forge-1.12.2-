@@ -1,0 +1,47 @@
+{
+  "title": "Ядро Виверны",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:nether_star"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:wyvern_core"
+  },
+  "description": [
+    {
+      "text": "Слитки, ядра Дракона и звезда Незера. Основа Виверны."
+    }
+  ]
+}

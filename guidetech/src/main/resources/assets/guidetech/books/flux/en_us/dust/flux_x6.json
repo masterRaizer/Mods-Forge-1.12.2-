@@ -1,0 +1,48 @@
+{
+  "title": "Флакс x6",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:flux",
+    "amount": 6
+  },
+  "description": [
+    {
+      "text": "Три флакса, три редстоуновых блока и три обсидиана. Получаешь 6 флакса."
+    }
+  ]
+}

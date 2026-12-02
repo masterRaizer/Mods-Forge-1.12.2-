@@ -1,0 +1,48 @@
+{
+  "title": "Флаксовое ядро (мод)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:ender_eye"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxcore",
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Флакс, обсидиан и око Эндера. Получаешь 4 ядра."
+    }
+  ]
+}

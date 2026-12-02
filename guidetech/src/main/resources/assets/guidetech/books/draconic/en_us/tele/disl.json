@@ -1,0 +1,47 @@
+{
+  "title": "Телепортер",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "id": "draconicevolution:draconium_dust"
+      },
+      {
+        "id": "minecraft:blaze_powder"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_dust"
+      },
+      {
+        "id": "minecraft:ender_eye"
+      },
+      {
+        "id": "draconicevolution:draconium_dust"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "id": "draconicevolution:draconium_dust"
+      },
+      {
+        "id": "minecraft:blaze_powder"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:dislocator"
+  },
+  "description": [
+    {
+      "text": "Базовый телепортер."
+    }
+  ]
+}

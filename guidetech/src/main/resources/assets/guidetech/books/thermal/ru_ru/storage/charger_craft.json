@@ -1,0 +1,54 @@
+{
+  "title": "Энергетический зарядник",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 259
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine",
+    "damage": 9
+  },
+  "description": [
+    {
+      "text": "Свинцовая шестерня и две передающих катушки."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Иридиевая руда",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:misc_resource",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Железный слиток в иридиевую руду. Очень дорогой процесс.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "advanced_solar_panels:machines"
+  }
+}

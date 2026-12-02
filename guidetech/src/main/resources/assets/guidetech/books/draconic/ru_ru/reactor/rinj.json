@@ -1,0 +1,73 @@
+{
+  "title": "Инжектор реактора",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:reactor_component",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": []
+}

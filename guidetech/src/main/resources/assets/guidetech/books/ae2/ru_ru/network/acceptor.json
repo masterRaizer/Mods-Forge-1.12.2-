@@ -1,0 +1,48 @@
+{
+  "title": "Приёмщик энергии",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:energy_acceptor"
+  },
+  "description": [
+    {
+      "text": "Принимает RF и превращает в AE."
+    }
+  ]
+}

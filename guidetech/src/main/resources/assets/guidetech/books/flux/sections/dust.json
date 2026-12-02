@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "dust/contents.json"
+  },
+  {
+    "name": "about",
+    "type": "text",
+    "data": "dust/about.json"
+  },
+  {
+    "name": "about_2",
+    "type": "text",
+    "data": "dust/about_2.json"
+  },
+  {
+    "name": "flux_make",
+    "type": "guidetech:machine",
+    "data": "dust/flux_make.json"
+  },
+  {
+    "name": "multiply",
+    "type": "text",
+    "data": "dust/multiply.json"
+  },
+  {
+    "name": "multiply_2",
+    "type": "text",
+    "data": "dust/multiply_2.json"
+  },
+  {
+    "name": "flux_x6",
+    "type": "crafting",
+    "data": "dust/flux_x6.json"
+  },
+  {
+    "name": "flux_x2",
+    "type": "crafting",
+    "data": "dust/flux_x2.json"
+  }
+]

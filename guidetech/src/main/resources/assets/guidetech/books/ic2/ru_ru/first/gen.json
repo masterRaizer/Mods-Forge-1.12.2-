@@ -1,0 +1,49 @@
+{
+  "title": "Генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "contenttweaker:modelbatre"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Жжёт топливо, даёт 10 EU/t. В рецепте «Аккумулятор» из мода сборки."
+    }
+  ]
+}

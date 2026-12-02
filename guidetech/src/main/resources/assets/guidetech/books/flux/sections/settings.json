@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "settings/contents.json"
+  },
+  {
+    "name": "priority",
+    "type": "text",
+    "data": "settings/priority.json"
+  },
+  {
+    "name": "surge",
+    "type": "text",
+    "data": "settings/surge.json"
+  },
+  {
+    "name": "limit",
+    "type": "text",
+    "data": "settings/limit.json"
+  },
+  {
+    "name": "storage_num",
+    "type": "text",
+    "data": "settings/storage_num.json"
+  }
+]

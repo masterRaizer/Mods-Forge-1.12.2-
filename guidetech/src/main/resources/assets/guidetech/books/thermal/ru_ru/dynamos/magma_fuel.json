@@ -1,0 +1,20 @@
+{
+  "title": "Топливо магмового",
+  "inputs": [],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Вход: Лава, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Лава подойдёт как самое доступное топливо. Есть и другие горячие жидкости: смотри JEI.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 1
+  }
+}

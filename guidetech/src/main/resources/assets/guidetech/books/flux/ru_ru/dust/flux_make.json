@@ -1,0 +1,23 @@
+{
+  "title": "Создание флакса",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Вкладка JEI «Creating Flux»: красный камень даёт флакс. Как это сделать в мире, смотри в JEI.",
+      "paragraph": true
+    }
+  ]
+}

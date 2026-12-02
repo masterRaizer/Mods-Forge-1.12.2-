@@ -1,0 +1,341 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Правила мультиблоков",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.multi_rules",
+      "paragraph": true
+    },
+    {
+      "text": "» Динамический резервуар",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_craft",
+      "paragraph": true
+    },
+    {
+      "text": "» Динамический вентиль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_valve",
+      "paragraph": true
+    },
+    {
+      "text": "» Структурное стекло",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_glass",
+      "paragraph": true
+    },
+    {
+      "text": "» Резервуар 3x3x3: стенки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_s1",
+      "paragraph": true
+    },
+    {
+      "text": "» Резервуар: вентиль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_s2",
+      "paragraph": true
+    },
+    {
+      "text": "» Резервуар: готов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_s3",
+      "paragraph": true
+    },
+    {
+      "text": "» Резервуар в работе",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tank_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Индукционный корпус",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_case",
+      "paragraph": true
+    },
+    {
+      "text": "» Индукционный порт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_port",
+      "paragraph": true
+    },
+    {
+      "text": "» Индукционная ячейка (основная)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_cell",
+      "paragraph": true
+    },
+    {
+      "text": "» Индукционный поставщик (основной)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_prov",
+      "paragraph": true
+    },
+    {
+      "text": "» Матрица 5x3x3: корпус",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_s1",
+      "paragraph": true
+    },
+    {
+      "text": "» Матрица: порт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_s2",
+      "paragraph": true
+    },
+    {
+      "text": "» Матрица: готова",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_s3",
+      "paragraph": true
+    },
+    {
+      "text": "» Матрица в работе",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.im_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Блок теплового испарителя",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.ev_block",
+      "paragraph": true
+    },
+    {
+      "text": "» Контроллер теплового испарителя",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.ev_ctrl",
+      "paragraph": true
+    },
+    {
+      "text": "» Вентиль теплового испарителя",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.ev_valve",
+      "paragraph": true
+    },
+    {
+      "text": "» Испаритель 4x4x4: стенки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.ev_s1",
+      "paragraph": true
+    },
+    {
+      "text": "» Испаритель: вентили",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.ev_s2",
+      "paragraph": true
+    },
+    {
+      "text": "» Испаритель в работе",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.ev_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Обшивка бойлера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.boiler_case",
+      "paragraph": true
+    },
+    {
+      "text": "» Вентиль бойлера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.boiler_valve",
+      "paragraph": true
+    },
+    {
+      "text": "» Нагревательный элемент",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.boiler_elem",
+      "paragraph": true
+    },
+    {
+      "text": "» Рассеиватель давления",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.boiler_disp",
+      "paragraph": true
+    },
+    {
+      "text": "» Бойлер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.boiler",
+      "paragraph": true
+    },
+    {
+      "text": "» Ротор турбины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_rotor",
+      "paragraph": true
+    },
+    {
+      "text": "» Вращательный комплекс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_complex",
+      "paragraph": true
+    },
+    {
+      "text": "» Лезвие турбины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_blade",
+      "paragraph": true
+    },
+    {
+      "text": "» Электромагнитная катушка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_coil",
+      "paragraph": true
+    },
+    {
+      "text": "» Обшивка турбины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_case",
+      "paragraph": true
+    },
+    {
+      "text": "» Порт турбины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_port",
+      "paragraph": true
+    },
+    {
+      "text": "» Вентиль турбины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_vent",
+      "paragraph": true
+    },
+    {
+      "text": "» Насыщающий конденсатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.tur_cond",
+      "paragraph": true
+    },
+    {
+      "text": "» Турбина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.turbine",
+      "paragraph": true
+    },
+    {
+      "text": "» Каркас реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_frame",
+      "paragraph": true
+    },
+    {
+      "text": "» Панель управления реактором",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_ctrl",
+      "paragraph": true
+    },
+    {
+      "text": "» Порт реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_port",
+      "paragraph": true
+    },
+    {
+      "text": "» Стекло реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_glass",
+      "paragraph": true
+    },
+    {
+      "text": "» Матрица лазерного фокуса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_matrix",
+      "paragraph": true
+    },
+    {
+      "text": "» Логический адаптер реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_logic",
+      "paragraph": true
+    },
+    {
+      "text": "» Реакционная камера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.hohlraum",
+      "paragraph": true
+    },
+    {
+      "text": "» Лазер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.laser",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор: каркас",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_s1",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор: стекло",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_s2",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор: готов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_s3",
+      "paragraph": true
+    },
+    {
+      "text": "» Как запустить реактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:multi.fr_use",
+      "paragraph": true
+    }
+  ]
+}

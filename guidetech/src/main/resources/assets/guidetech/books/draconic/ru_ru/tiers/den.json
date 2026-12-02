@@ -1,0 +1,47 @@
+{
+  "title": "Энергетическое ядро Дракона",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:wyvern_core"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconic_energy_core"
+  },
+  "description": [
+    {
+      "text": "Пробуждённые слитки и ядро Виверны. Нужно для конденсатора и Энергетического ядра высоких уровней."
+    }
+  ]
+}

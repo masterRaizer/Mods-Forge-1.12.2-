@@ -1,0 +1,34 @@
+{
+  "title": "Лесопилка: бревно",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:log"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:planks",
+        "amount": 6
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 800
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Бревно даёт 6 досок и немного опилок. Это больше, чем 4 доски из верстака.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 2
+  }
+}

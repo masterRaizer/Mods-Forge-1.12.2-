@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "addons/contents.json"
+  },
+  {
+    "name": "list",
+    "type": "text",
+    "data": "addons/list.json"
+  },
+  {
+    "name": "list_2",
+    "type": "text",
+    "data": "addons/list_2.json"
+  },
+  {
+    "name": "dual",
+    "type": "crafting",
+    "data": "addons/dual.json"
+  },
+  {
+    "name": "grower",
+    "type": "crafting",
+    "data": "addons/grower.json"
+  },
+  {
+    "name": "wireless_link",
+    "type": "crafting",
+    "data": "addons/wireless_link.json"
+  },
+  {
+    "name": "cell256",
+    "type": "crafting",
+    "data": "addons/cell256.json"
+  },
+  {
+    "name": "fluids",
+    "type": "text",
+    "data": "addons/fluids.json"
+  }
+]

@@ -1,6 +1,94 @@
 [
   {
     "name": "intro",
-    "data": "sections/intro.json"
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:controller"
+      }
+    }
+  },
+  {
+    "name": "start",
+    "data": "sections/start.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:material"
+      }
+    }
+  },
+  {
+    "name": "inscriber",
+    "data": "sections/inscriber.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:inscriber"
+      }
+    }
+  },
+  {
+    "name": "network",
+    "data": "sections/network.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:drive"
+      }
+    }
+  },
+  {
+    "name": "cables",
+    "data": "sections/cables.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      }
+    }
+  },
+  {
+    "name": "terminals",
+    "data": "sections/terminals.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:part",
+        "damage": 380
+      }
+    }
+  },
+  {
+    "name": "craft",
+    "data": "sections/craft.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:molecular_assembler"
+      }
+    }
+  },
+  {
+    "name": "advanced",
+    "data": "sections/advanced.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:spatial_pylon"
+      }
+    }
+  },
+  {
+    "name": "addons",
+    "data": "sections/addons.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:cell_workbench"
+      }
+    }
+  },
+  {
+    "name": "sheet",
+    "data": "sections/sheet.json",
+    "icon": {
+      "item": {
+        "id": "appliedenergistics2:network_tool"
+      }
+    }
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Шаг 1. Создать сеть",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:setup.create",
+      "paragraph": true
+    },
+    {
+      "text": "» Шаг 2. Подключить блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:setup.join",
+      "paragraph": true
+    },
+    {
+      "text": "» Шаг 3. Расставить блоки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:setup.place",
+      "paragraph": true
+    },
+    {
+      "text": "» Пример сети",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:setup.line",
+      "paragraph": true
+    },
+    {
+      "text": "» Шаг 4. Проверить",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:setup.check",
+      "paragraph": true
+    }
+  ]
+}

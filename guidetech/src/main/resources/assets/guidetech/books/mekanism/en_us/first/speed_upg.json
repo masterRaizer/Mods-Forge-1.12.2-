@@ -1,0 +1,48 @@
+{
+  "title": "Улучшение: Скорость",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:dust",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:speedupgrade"
+  },
+  "description": [
+    {
+      "text": "Ставится в машину. Машина работает быстрее, но тратит больше энергии."
+    }
+  ]
+}

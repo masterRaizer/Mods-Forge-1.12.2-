@@ -1,0 +1,31 @@
+{
+  "title": "Телепортер: точка",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:dislocator"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:dislocator"
+      },
+      {
+        "id": "minecraft:ghast_tear"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:dislocator_bound",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Связывающий телепортер от точки к точке."
+    }
+  ]
+}

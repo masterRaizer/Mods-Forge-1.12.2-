@@ -1,0 +1,97 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "craft/contents.json"
+  },
+  {
+    "name": "why2",
+    "type": "text",
+    "data": "craft/why2.json"
+  },
+  {
+    "name": "why2_2",
+    "type": "text",
+    "data": "craft/why2_2.json"
+  },
+  {
+    "name": "core_mod",
+    "type": "crafting",
+    "data": "craft/core_mod.json"
+  },
+  {
+    "name": "core_pack",
+    "type": "crafting",
+    "data": "craft/core_pack.json"
+  },
+  {
+    "name": "block_mod",
+    "type": "crafting",
+    "data": "craft/block_mod.json"
+  },
+  {
+    "name": "block_pack",
+    "type": "crafting",
+    "data": "craft/block_pack.json"
+  },
+  {
+    "name": "plug_mod",
+    "type": "crafting",
+    "data": "craft/plug_mod.json"
+  },
+  {
+    "name": "plug_pack",
+    "type": "crafting",
+    "data": "craft/plug_pack.json"
+  },
+  {
+    "name": "point_mod",
+    "type": "crafting",
+    "data": "craft/point_mod.json"
+  },
+  {
+    "name": "point_pack",
+    "type": "crafting",
+    "data": "craft/point_pack.json"
+  },
+  {
+    "name": "ctrl_mod",
+    "type": "crafting",
+    "data": "craft/ctrl_mod.json"
+  },
+  {
+    "name": "ctrl_pack",
+    "type": "crafting",
+    "data": "craft/ctrl_pack.json"
+  },
+  {
+    "name": "store_mod",
+    "type": "crafting",
+    "data": "craft/store_mod.json"
+  },
+  {
+    "name": "store_pack",
+    "type": "crafting",
+    "data": "craft/store_pack.json"
+  },
+  {
+    "name": "herc",
+    "type": "crafting",
+    "data": "craft/herc.json"
+  },
+  {
+    "name": "garg",
+    "type": "crafting",
+    "data": "craft/garg.json"
+  },
+  {
+    "name": "conf",
+    "type": "crafting",
+    "data": "craft/conf.json"
+  },
+  {
+    "name": "craft_note",
+    "type": "text",
+    "data": "craft/craft_note.json"
+  }
+]

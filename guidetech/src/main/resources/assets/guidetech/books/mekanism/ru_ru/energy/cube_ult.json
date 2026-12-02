@@ -1,0 +1,47 @@
+{
+  "title": "Совершенный энергокуб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "mekanism:energycube"
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:energycube"
+  },
+  "description": [
+    {
+      "text": "Хранит 51.2 млн RF, отдаёт 20480 RF/т. Алмаз в центре."
+    }
+  ]
+}

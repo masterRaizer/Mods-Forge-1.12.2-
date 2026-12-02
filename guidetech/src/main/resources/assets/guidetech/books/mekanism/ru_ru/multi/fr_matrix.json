@@ -1,0 +1,49 @@
+{
+  "title": "Матрица лазерного фокуса",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:reactorglass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:reactorglass"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "mekanismgenerators:reactorglass"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:reactorglass"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:reactorglass",
+    "damage": 1,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "В неё бьёт лазер. Рецепт даёт 2 штуки."
+    }
+  ]
+}

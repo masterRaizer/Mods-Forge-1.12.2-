@@ -1,0 +1,49 @@
+{
+  "title": "Продвинутый энергокуб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:energycube"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:energycube"
+  },
+  "description": [
+    {
+      "text": "Хранит 3.2 млн RF, отдаёт 1280 RF/т. Улучшается из основного куба."
+    }
+  ]
+}

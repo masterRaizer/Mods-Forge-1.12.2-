@@ -1,0 +1,27 @@
+{
+  "title": "Первый осмиевый слиток",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:oreblock"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Добудь осмиевую руду железной киркой и переплавь в печи. Позже руду умножит Камера обогащения.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "minecraft:furnace"
+  }
+}

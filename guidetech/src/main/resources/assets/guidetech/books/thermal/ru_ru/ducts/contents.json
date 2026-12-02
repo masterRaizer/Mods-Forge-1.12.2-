@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что такое трубы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.overview",
+      "paragraph": true
+    },
+    {
+      "text": "» Свинцовая энерготруба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.duct_lead",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетические трубы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.energy_ducts",
+      "paragraph": true
+    },
+    {
+      "text": "» Усиленная энерготруба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.duct_reinforced",
+      "paragraph": true
+    },
+    {
+      "text": "» Жидкостная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.duct_fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Предметная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.duct_item",
+      "paragraph": true
+    },
+    {
+      "text": "» Насадки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.attach",
+      "paragraph": true
+    },
+    {
+      "text": "» Серво",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.servo",
+      "paragraph": true
+    },
+    {
+      "text": "» Поисковик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.retriever",
+      "paragraph": true
+    },
+    {
+      "text": "» Фильтр",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.filter",
+      "paragraph": true
+    },
+    {
+      "text": "» Настройка фильтра",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ducts.routing",
+      "paragraph": true
+    }
+  ]
+}

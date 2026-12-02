@@ -1,0 +1,68 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Беспроводной доступ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.wireless",
+      "paragraph": true
+    },
+    {
+      "text": "» Беспроводная точка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.wap",
+      "paragraph": true
+    },
+    {
+      "text": "» Беспроводной терминал",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.wterm",
+      "paragraph": true
+    },
+    {
+      "text": "» Пространственное хранилище",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.spatial",
+      "paragraph": true
+    },
+    {
+      "text": "» Пространственный пилон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.pylon",
+      "paragraph": true
+    },
+    {
+      "text": "» Пространственный порт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.sport",
+      "paragraph": true
+    },
+    {
+      "text": "» Пространственная ячейка 2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.scell2",
+      "paragraph": true
+    },
+    {
+      "text": "» Квантовый мост",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.quantum",
+      "paragraph": true
+    },
+    {
+      "text": "» Камера квантовой связи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:advanced.qlink",
+      "paragraph": true
+    }
+  ]
+}

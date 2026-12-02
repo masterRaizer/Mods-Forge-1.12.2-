@@ -1,0 +1,52 @@
+{
+  "title": "Магмовый генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 290
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Инвар вместо железа."
+    }
+  ]
+}

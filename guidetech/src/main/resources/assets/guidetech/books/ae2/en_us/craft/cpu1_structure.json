@@ -1,0 +1,37 @@
+{
+  "size": [
+    3,
+    1,
+    2
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        2,
+        0,
+        1
+      ],
+      "block": "appliedenergistics2:crafting_unit",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        0,
+        0
+      ],
+      "block": "appliedenergistics2:crafting_storage_1k",
+      "meta": 0
+    }
+  ]
+}

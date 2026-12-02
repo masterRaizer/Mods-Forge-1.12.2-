@@ -1,0 +1,75 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что такое телепортеры",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Телепортер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.disl",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшенный телепортер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.disl_adv",
+      "paragraph": true
+    },
+    {
+      "text": "» Телепортер: точка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.disl_b1",
+      "paragraph": true
+    },
+    {
+      "text": "» Телепортер: игрок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.disl_b2",
+      "paragraph": true
+    },
+    {
+      "text": "» Пьедестал телепортации",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.pedestal",
+      "paragraph": true
+    },
+    {
+      "text": "» Приёмник телепортации",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.receptacle",
+      "paragraph": true
+    },
+    {
+      "text": "» Портал из обсидиана",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.portal",
+      "paragraph": true
+    },
+    {
+      "text": "» Телепортационный магнит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.magnet",
+      "paragraph": true
+    },
+    {
+      "text": "» Пробуждённый магнит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tele.magnet2",
+      "paragraph": true
+    }
+  ]
+}

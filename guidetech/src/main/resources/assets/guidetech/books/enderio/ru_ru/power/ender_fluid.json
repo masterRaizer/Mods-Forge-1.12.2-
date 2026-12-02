@@ -1,0 +1,37 @@
+{
+  "title": "Роса пустоты",
+  "inputs": [
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 36
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 37
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Вход: Питательный дистиллят, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Выход: Роса пустоты, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Топливо генератора Края.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_vat"
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "storage/contents.json"
+  },
+  {
+    "name": "cell",
+    "type": "text",
+    "data": "storage/cell.json"
+  },
+  {
+    "name": "cell_2",
+    "type": "text",
+    "data": "storage/cell_2.json"
+  },
+  {
+    "name": "cell_frame",
+    "type": "crafting",
+    "data": "storage/cell_frame.json"
+  },
+  {
+    "name": "cell_craft",
+    "type": "crafting",
+    "data": "storage/cell_craft.json"
+  },
+  {
+    "name": "capacitor",
+    "type": "text",
+    "data": "storage/capacitor.json"
+  },
+  {
+    "name": "capacitor_2",
+    "type": "text",
+    "data": "storage/capacitor_2.json"
+  },
+  {
+    "name": "charger",
+    "type": "text",
+    "data": "storage/charger.json"
+  },
+  {
+    "name": "charger_craft",
+    "type": "crafting",
+    "data": "storage/charger_craft.json"
+  }
+]

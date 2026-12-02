@@ -1,0 +1,52 @@
+{
+  "title": "Простой завод сплавов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "enderio:item_material"
+      },
+      {
+        "id": "minecraft:furnace"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_simple_alloy_smelter"
+  },
+  "description": [
+    {
+      "text": "Первая машина. Не нуждается в конденсаторе."
+    }
+  ]
+}

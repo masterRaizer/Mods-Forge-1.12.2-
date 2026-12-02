@@ -16,7 +16,7 @@
   },
   {
     "name": "build",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "coke/build.json"
   },
   {

@@ -1,0 +1,14 @@
+{
+  "title": "Пыль в слиток",
+  "input": {
+    "id": "draconicevolution:draconium_dust"
+  },
+  "result": {
+    "id": "draconicevolution:draconium_ingot"
+  },
+  "description": [
+    {
+      "text": "Одна пыль даёт один слиток."
+    }
+  ]
+}

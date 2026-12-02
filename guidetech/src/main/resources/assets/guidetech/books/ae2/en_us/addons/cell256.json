@@ -1,0 +1,32 @@
+{
+  "title": "Ячейка 256k",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 39
+      },
+      {
+        "id": "nae2:material",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "nae2:storage_cell_256k"
+  },
+  "description": [
+    {
+      "text": "Первая большая ячейка."
+    }
+  ]
+}

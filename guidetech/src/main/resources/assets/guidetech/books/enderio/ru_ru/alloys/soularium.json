@@ -1,0 +1,32 @@
+{
+  "title": "Соулариум",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:soul_sand"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен для связывателя душ и фермерской станции.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

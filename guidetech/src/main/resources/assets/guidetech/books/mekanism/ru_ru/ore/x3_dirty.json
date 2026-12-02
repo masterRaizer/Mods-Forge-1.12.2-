@@ -1,0 +1,29 @@
+{
+  "title": "x3: комок в пыль",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:clump",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:dirtydust",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Дробитель делает из комка грязную пыль.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 3
+  }
+}

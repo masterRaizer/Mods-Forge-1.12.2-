@@ -1,0 +1,52 @@
+{
+  "title": "МЭ Контроллер",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:smooth_sky_stone_block"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      },
+      {
+        "id": "appliedenergistics2:smooth_sky_stone_block"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 24
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:smooth_sky_stone_block"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 12
+      },
+      {
+        "id": "appliedenergistics2:smooth_sky_stone_block"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:controller"
+  },
+  "description": [
+    {
+      "text": "Небесные блоки, чистые кристаллы, процессор."
+    }
+  ]
+}

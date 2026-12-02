@@ -1,0 +1,33 @@
+{
+  "title": "Вибрирующий сплав",
+  "inputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:ender_pearl"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Высший сплав. Нужны энергетический сплав и жемчуг Края.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

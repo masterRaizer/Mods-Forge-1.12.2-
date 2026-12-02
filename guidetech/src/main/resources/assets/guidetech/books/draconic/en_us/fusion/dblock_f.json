@@ -1,0 +1,60 @@
+{
+  "title": "Пробуждённый блок",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:draconium_block",
+        "amount": 4
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:dragon_heart"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:draconic_block",
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужно Сердце Дракона.",
+      "paragraph": true
+    }
+  ]
+}

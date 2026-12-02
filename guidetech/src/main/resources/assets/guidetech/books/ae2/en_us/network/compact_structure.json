@@ -1,0 +1,65 @@
+{
+  "size": [
+    3,
+    2,
+    3
+  ],
+  "structure": [
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "endPos": [
+        1,
+        0,
+        1
+      ],
+      "block": "appliedenergistics2:controller",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        0,
+        1
+      ],
+      "endPos": [
+        0,
+        0,
+        1
+      ],
+      "block": "appliedenergistics2:drive",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        0,
+        1
+      ],
+      "endPos": [
+        2,
+        0,
+        1
+      ],
+      "block": "appliedenergistics2:energy_acceptor",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "endPos": [
+        1,
+        1,
+        1
+      ],
+      "block": "appliedenergistics2:energy_cell",
+      "meta": 0
+    }
+  ]
+}

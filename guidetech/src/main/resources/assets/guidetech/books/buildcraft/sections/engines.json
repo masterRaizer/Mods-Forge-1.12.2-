@@ -1,0 +1,67 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "engines/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "engines/what.json"
+  },
+  {
+    "name": "engine_redstone",
+    "type": "crafting",
+    "data": "engines/engine_redstone.json"
+  },
+  {
+    "name": "engine_stirling",
+    "type": "crafting",
+    "data": "engines/engine_stirling.json"
+  },
+  {
+    "name": "engine_combustion",
+    "type": "crafting",
+    "data": "engines/engine_combustion.json"
+  },
+  {
+    "name": "table",
+    "type": "text",
+    "data": "engines/table.json"
+  },
+  {
+    "name": "table_2",
+    "type": "text",
+    "data": "engines/table_2.json"
+  },
+  {
+    "name": "heat",
+    "type": "text",
+    "data": "engines/heat.json"
+  },
+  {
+    "name": "heat_2",
+    "type": "text",
+    "data": "engines/heat_2.json"
+  },
+  {
+    "name": "cooling",
+    "type": "text",
+    "data": "engines/cooling.json"
+  },
+  {
+    "name": "cooling_2",
+    "type": "text",
+    "data": "engines/cooling_2.json"
+  },
+  {
+    "name": "place",
+    "type": "text",
+    "data": "engines/place.json"
+  },
+  {
+    "name": "place_2",
+    "type": "text",
+    "data": "engines/place_2.json"
+  }
+]

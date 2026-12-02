@@ -1,0 +1,52 @@
+{
+  "title": "Основной блок конденсаторов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_basic_capacitor"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_basic_capacitor"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "enderio:item_basic_capacitor"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_basic_capacitor"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_cap_bank",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Четыре конденсатора в углах."
+    }
+  ]
+}

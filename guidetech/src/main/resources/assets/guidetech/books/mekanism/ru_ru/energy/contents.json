@@ -1,0 +1,131 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Откуда взять энергию",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.en_intro",
+      "paragraph": true
+    },
+    {
+      "text": "» Солнечная панель (деталь)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.solar_panel",
+      "paragraph": true
+    },
+    {
+      "text": "» Солнечный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.solar",
+      "paragraph": true
+    },
+    {
+      "text": "» Продвинутый солнечный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.adv_solar",
+      "paragraph": true
+    },
+    {
+      "text": "» Тепловой генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.heat_gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Биогенератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.bio_gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Биотопливо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.biofuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Ветряной генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.wind",
+      "paragraph": true
+    },
+    {
+      "text": "» Газовый генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.gas_gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Выработка генераторов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.gens_table",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический планшет",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.tablet",
+      "paragraph": true
+    },
+    {
+      "text": "» Основной энергокуб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.cube_basic",
+      "paragraph": true
+    },
+    {
+      "text": "» Продвинутый энергокуб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.cube_adv",
+      "paragraph": true
+    },
+    {
+      "text": "» Элитный энергокуб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.cube_elite",
+      "paragraph": true
+    },
+    {
+      "text": "» Совершенный энергокуб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.cube_ult",
+      "paragraph": true
+    },
+    {
+      "text": "» Универсальный провод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.cable",
+      "paragraph": true
+    },
+    {
+      "text": "» Уровни проводов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.cable_tiers",
+      "paragraph": true
+    },
+    {
+      "text": "» Зарядная площадка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:energy.charger",
+      "paragraph": true
+    }
+  ]
+}

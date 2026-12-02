@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "guard/contents.json"
+  },
+  {
+    "name": "heart",
+    "type": "text",
+    "data": "guard/heart.json"
+  },
+  {
+    "name": "summon1",
+    "type": "guidetech:machine",
+    "data": "guard/summon1.json"
+  },
+  {
+    "name": "summon2",
+    "type": "guidetech:machine",
+    "data": "guard/summon2.json"
+  },
+  {
+    "name": "guardian",
+    "type": "text",
+    "data": "guard/guardian.json"
+  },
+  {
+    "name": "shard",
+    "type": "text",
+    "data": "guard/shard.json"
+  },
+  {
+    "name": "packs",
+    "type": "text",
+    "data": "guard/packs.json"
+  },
+  {
+    "name": "packs_2",
+    "type": "text",
+    "data": "guard/packs_2.json"
+  }
+]

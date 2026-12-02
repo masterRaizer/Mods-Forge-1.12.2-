@@ -1,0 +1,50 @@
+{
+  "title": "Солнечная панель (деталь)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": "minecraft:glass_pane"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:solarpanel"
+  },
+  "description": [
+    {
+      "text": "Деталь для солнечного генератора. Сама ничего не вырабатывает."
+    }
+  ]
+}

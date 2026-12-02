@@ -1,0 +1,47 @@
+{
+  "title": "Рудопромывочная машина",
+  "inputs": [
+    [
+      {
+        "id": "ic2:crushed",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:purified",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "ic2:dust",
+        "damage": 21,
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "ic2:dust",
+        "damage": 15
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Расход: 16 EU/t, 500 тиков",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Нужна вода (бак 8000 мБ). Дополнительно даёт 2 кучки пыли.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 56
+  }
+}

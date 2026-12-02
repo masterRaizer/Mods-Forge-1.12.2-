@@ -1,0 +1,35 @@
+{
+  "title": "Стеклянный кабель",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 140
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 16,
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Кварцевое волокно и изменчивые кристаллы."
+    }
+  ]
+}

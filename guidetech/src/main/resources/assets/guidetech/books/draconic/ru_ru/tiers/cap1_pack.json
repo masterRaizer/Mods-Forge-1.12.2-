@@ -1,0 +1,48 @@
+{
+  "title": "Конденсатор Дракона (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "contenttweaker:drac_capacitor_frame"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "jaopca:item_platedraconiumawakened"
+      },
+      {
+        "id": "draconicevolution:draconium_capacitor"
+      },
+      {
+        "id": "jaopca:item_platedraconiumawakened"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "jaopca:item_platedraconiumawakened"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconium_capacitor",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Рецепт сборки: через каркас конденсатора и пробуждённые пластины."
+    }
+  ]
+}

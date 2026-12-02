@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "silicon/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "silicon/what.json"
+  },
+  {
+    "name": "laser",
+    "type": "crafting",
+    "data": "silicon/laser.json"
+  },
+  {
+    "name": "assembly",
+    "type": "crafting",
+    "data": "silicon/assembly.json"
+  },
+  {
+    "name": "advanced",
+    "type": "crafting",
+    "data": "silicon/advanced.json"
+  },
+  {
+    "name": "integration",
+    "type": "crafting",
+    "data": "silicon/integration.json"
+  },
+  {
+    "name": "chips",
+    "type": "text",
+    "data": "silicon/chips.json"
+  },
+  {
+    "name": "laser_build",
+    "type": "guidetech:structure",
+    "data": "silicon/laser_build.json"
+  }
+]

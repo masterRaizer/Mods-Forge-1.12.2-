@@ -1,0 +1,53 @@
+{
+  "title": "Генератор жидкой материи",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glowstone_dust"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:glowstone_dust"
+      }
+    ],
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 13
+      },
+      {
+        "id": "ic2:lapotron_crystal",
+        "damage": 26
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 13
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glowstone_dust"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:glowstone_dust"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 61
+  },
+  "description": [
+    {
+      "text": "Делает UU из энергии. Нужен лапотронный кристалл."
+    }
+  ]
+}

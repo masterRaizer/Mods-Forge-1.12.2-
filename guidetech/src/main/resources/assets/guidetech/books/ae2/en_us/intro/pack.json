@@ -1,0 +1,17 @@
+{
+  "title": "Особенности сборки",
+  "text": [
+    {
+      "text": "Версия мода: AE2 Unofficial Extended Life 0.56.7.",
+      "paragraph": true
+    },
+    {
+      "text": "Для многих блоков в сборке два рецепта: из мода и дороже, из скрипта. Какой из них нужен, смотри в JEI. В книге показан один из них.",
+      "paragraph": true
+    },
+    {
+      "text": "Есть дополнения: ae2fc (жидкости в сети), ae2stuff, nae2 (ячейки до 16384k), threng, ExtendedAE и мост труб Ender IO. Мода ExtraCells в сборке нет.",
+      "paragraph": true
+    }
+  ]
+}

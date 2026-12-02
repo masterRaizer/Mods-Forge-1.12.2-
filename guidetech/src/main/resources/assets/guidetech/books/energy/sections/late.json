@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "late/contents.json"
+  },
+  {
+    "name": "mid",
+    "type": "text",
+    "data": "late/mid.json"
+  },
+  {
+    "name": "mid_2",
+    "type": "text",
+    "data": "late/mid_2.json"
+  },
+  {
+    "name": "end",
+    "type": "text",
+    "data": "late/end.json"
+  },
+  {
+    "name": "end_2",
+    "type": "text",
+    "data": "late/end_2.json"
+  },
+  {
+    "name": "mistakes",
+    "type": "text",
+    "data": "late/mistakes.json"
+  },
+  {
+    "name": "mistakes_2",
+    "type": "text",
+    "data": "late/mistakes_2.json"
+  }
+]

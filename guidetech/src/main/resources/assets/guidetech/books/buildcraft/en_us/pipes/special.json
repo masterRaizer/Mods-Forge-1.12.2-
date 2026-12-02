@@ -1,0 +1,31 @@
+{
+  "title": "Особые трубы",
+  "text": [
+    {
+      "text": "Железная",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Направляет поток в выбранную сторону.",
+      "paragraph": true
+    },
+    {
+      "text": "Алмазная",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Сортирует: в её окне есть фильтры для каждой стороны.",
+      "paragraph": true
+    },
+    {
+      "text": "Обсидиановая",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Вычислительный процессор",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 16
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 20
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен для ячеек, крафта, терминала.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

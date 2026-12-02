@@ -1,0 +1,47 @@
+{
+  "title": "Геркулесово хранилище",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxstorage"
+      },
+      {
+        "id": "fluxnetworks:fluxstorage"
+      },
+      {
+        "id": "fluxnetworks:fluxstorage"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass_pane"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxstorage"
+      },
+      {
+        "id": "fluxnetworks:fluxstorage"
+      },
+      {
+        "id": "fluxnetworks:fluxstorage"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:herculeanfluxstorage"
+  },
+  "description": [
+    {
+      "text": "Базовые хранилища и стеклянные панели."
+    }
+  ]
+}

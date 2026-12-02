@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Души",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Связыватель душ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.binder",
+      "paragraph": true
+    },
+    {
+      "text": "» Привлекающий кристалл",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.attractor",
+      "paragraph": true
+    },
+    {
+      "text": "» Кристалл Края",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.ender_crystal",
+      "paragraph": true
+    },
+    {
+      "text": "» Электрический спаунер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.spawner",
+      "paragraph": true
+    },
+    {
+      "text": "» Спаунер в этой сборке",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.spawner_cfg",
+      "paragraph": true
+    },
+    {
+      "text": "» Фермерская станция",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.farm",
+      "paragraph": true
+    },
+    {
+      "text": "» Как работает ферма",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:souls.farm_use",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Кусочек дракония",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:nugget",
+    "amount": 9
+  },
+  "description": [
+    {
+      "text": "Из слитка выходит девять кусочков."
+    }
+  ]
+}

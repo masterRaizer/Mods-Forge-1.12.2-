@@ -1,0 +1,52 @@
+{
+  "title": "Электрический насос",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 12
+  },
+  "description": [
+    {
+      "text": "Качает воду и лаву из мира. В этой сборке насос не убирает источник воды, поэтому вода бесконечна."
+    }
+  ]
+}

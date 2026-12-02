@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем шестерни",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gears.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Деревянная шестерня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gears.gear_wood",
+      "paragraph": true
+    },
+    {
+      "text": "» Каменная шестерня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gears.gear_stone",
+      "paragraph": true
+    },
+    {
+      "text": "» Алмазная шестерня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gears.gear_diamond",
+      "paragraph": true
+    },
+    {
+      "text": "» Гаечный ключ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gears.wrench",
+      "paragraph": true
+    },
+    {
+      "text": "» Что умеет ключ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gears.wrench_use",
+      "paragraph": true
+    }
+  ]
+}

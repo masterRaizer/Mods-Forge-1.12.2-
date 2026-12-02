@@ -1,0 +1,26 @@
+{
+  "title": "Пары реагентного",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:sugar"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Вход: Дестабилизированный красный камень, 100 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Ещё пары: слеза гаста или огненный порошок со светящимся камнем. Весь список в JEI.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 3
+  }
+}

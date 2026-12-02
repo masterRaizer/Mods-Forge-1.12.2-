@@ -1,0 +1,29 @@
+{
+  "title": "Тиры напряжения",
+  "text": [
+    {
+      "text": "Мощность тира: 8 x 4 в степени тира EU/t.",
+      "paragraph": true
+    },
+    {
+      "text": "Тир 1: 32 EU/t",
+      "paragraph": true
+    },
+    {
+      "text": "Тир 2: 128 EU/t",
+      "paragraph": true
+    },
+    {
+      "text": "Тир 3: 512 EU/t",
+      "paragraph": true
+    },
+    {
+      "text": "Тир 4: 2048 EU/t",
+      "paragraph": true
+    },
+    {
+      "text": "Тир 5: 8192 EU/t",
+      "paragraph": true
+    }
+  ]
+}

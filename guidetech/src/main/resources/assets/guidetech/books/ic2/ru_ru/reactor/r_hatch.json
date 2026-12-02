@@ -1,0 +1,56 @@
+{
+  "title": "Люк реактора",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "minecraft:trapdoor"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 23
+  },
+  "description": [
+    {
+      "text": "Ставится на стенку реактора: даёт доступ к слотам."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "layout/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "layout/why.json"
+  },
+  {
+    "name": "line",
+    "type": "guidetech:structure",
+    "data": "layout/line.json"
+  }
+]

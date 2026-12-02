@@ -1,0 +1,52 @@
+{
+  "title": "Ветряной генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:energytablet"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 6
+  },
+  "description": [
+    {
+      "text": "Выработка от 24 до 192 RF/т: чем выше (Y от 24 до 255), тем больше. Ставь на холме, ничего не должно быть рядом."
+    }
+  ]
+}

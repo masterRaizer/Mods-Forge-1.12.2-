@@ -1,0 +1,49 @@
+{
+  "title": "Молекулярный сборщик",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 44
+      },
+      {
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 43
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:molecular_assembler"
+  },
+  "description": [
+    {
+      "text": "Крафтит по шаблону. Работает от энергии."
+    }
+  ]
+}

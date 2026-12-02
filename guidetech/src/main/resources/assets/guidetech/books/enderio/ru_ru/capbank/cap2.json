@@ -1,0 +1,51 @@
+{
+  "title": "Двухслойный конденсатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_basic_capacitor"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      },
+      {
+        "id": "enderio:item_basic_capacitor"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_basic_capacitor",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Второй уровень."
+    }
+  ]
+}

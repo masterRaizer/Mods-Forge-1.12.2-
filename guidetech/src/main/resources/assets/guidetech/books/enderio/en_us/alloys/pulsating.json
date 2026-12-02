@@ -1,0 +1,32 @@
+{
+  "title": "Пульсирующее железо",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:ender_pearl"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 5
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Для пульсирующего кристалла и якоря путешествия.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

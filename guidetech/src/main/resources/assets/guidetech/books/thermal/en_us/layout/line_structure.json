@@ -1,0 +1,51 @@
+{
+  "size": [
+    3,
+    1,
+    1
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        0,
+        0,
+        0
+      ],
+      "block": "thermalexpansion:dynamo",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        0,
+        0
+      ],
+      "block": "thermalexpansion:cell",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "endPos": [
+        2,
+        0,
+        0
+      ],
+      "block": "thermalexpansion:machine",
+      "meta": 1
+    }
+  ]
+}

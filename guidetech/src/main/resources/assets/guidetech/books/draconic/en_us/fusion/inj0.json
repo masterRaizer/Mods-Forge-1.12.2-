@@ -1,0 +1,47 @@
+{
+  "title": "Базовый инжектор слияния",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "minecraft:iron_block"
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:crafting_injector"
+  },
+  "description": [
+    {
+      "text": "Нужны несколько штук: по одному на каждый ингредиент рецепта."
+    }
+  ]
+}

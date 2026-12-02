@@ -1,0 +1,28 @@
+{
+  "title": "Обсидиановый слиток",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:otherdust",
+        "damage": 5
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:ingot"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Осмиевый компрессор. Ему нужен газ: осмий. Подробнее на странице про газы.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 1
+  }
+}

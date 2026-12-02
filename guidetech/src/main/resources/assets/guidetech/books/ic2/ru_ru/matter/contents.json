@@ -1,0 +1,54 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что такое UU",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор жидкой материи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu_gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Сканер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu_scan",
+      "paragraph": true
+    },
+    {
+      "text": "» Репликатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu_repl",
+      "paragraph": true
+    },
+    {
+      "text": "» Хранилище шаблонов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu_store",
+      "paragraph": true
+    },
+    {
+      "text": "» Иридиевая руда",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu_iron",
+      "paragraph": true
+    },
+    {
+      "text": "» Массовый фабрикатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:matter.uu_fab",
+      "paragraph": true
+    }
+  ]
+}

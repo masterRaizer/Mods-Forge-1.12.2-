@@ -1,0 +1,47 @@
+{
+  "title": "Флаксовый блок (мод)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxblock"
+  },
+  "description": [
+    {
+      "text": "Флакс и флаксовые ядра."
+    }
+  ]
+}

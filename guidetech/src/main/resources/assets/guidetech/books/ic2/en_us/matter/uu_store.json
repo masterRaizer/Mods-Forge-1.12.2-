@@ -1,0 +1,55 @@
+{
+  "title": "Хранилище шаблонов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 11
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 11
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 11
+      }
+    ],
+    [
+      {
+        "id": "ic2:crystal_memory"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 13
+      },
+      {
+        "id": "ic2:crystal_memory"
+      }
+    ],
+    [
+      {
+        "id": "ic2:mining_laser",
+        "damage": 26
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "ic2:mining_laser",
+        "damage": 26
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 62
+  },
+  "description": [
+    {
+      "text": "Хранит записанные шаблоны."
+    }
+  ]
+}

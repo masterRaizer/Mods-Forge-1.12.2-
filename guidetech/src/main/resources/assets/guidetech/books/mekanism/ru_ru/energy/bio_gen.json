@@ -1,0 +1,49 @@
+{
+  "title": "Биогенератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:biofuel"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:biofuel"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Жжёт биотопливо: 140 RF/т (350 Дж/т)."
+    }
+  ]
+}

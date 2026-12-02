@@ -1,0 +1,117 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Как работает автокрафт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.idea",
+      "paragraph": true
+    },
+    {
+      "text": "» Пустой шаблон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.blank",
+      "paragraph": true
+    },
+    {
+      "text": "» Терминал шаблонов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.pattern_term",
+      "paragraph": true
+    },
+    {
+      "text": "» Шаблон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.pattern",
+      "paragraph": true
+    },
+    {
+      "text": "» Молекулярный сборщик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.assembler",
+      "paragraph": true
+    },
+    {
+      "text": "» Сборщик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.assembler_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Процессор крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.cpu_why",
+      "paragraph": true
+    },
+    {
+      "text": "» Блок крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.unit",
+      "paragraph": true
+    },
+    {
+      "text": "» Хранилище крафта 1k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.storage1",
+      "paragraph": true
+    },
+    {
+      "text": "» Блок обработки крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.accel",
+      "paragraph": true
+    },
+    {
+      "text": "» Монитор крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.monitor",
+      "paragraph": true
+    },
+    {
+      "text": "» CPU: шаг 1",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.cpu1",
+      "paragraph": true
+    },
+    {
+      "text": "» CPU: шаг 2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.cpu2",
+      "paragraph": true
+    },
+    {
+      "text": "» CPU: шаг 3",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.cpu3",
+      "paragraph": true
+    },
+    {
+      "text": "» Как заказать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.order",
+      "paragraph": true
+    },
+    {
+      "text": "» Дерево крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.tree",
+      "paragraph": true
+    }
+  ]
+}

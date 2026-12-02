@@ -1,0 +1,52 @@
+{
+  "title": "Нумизматический генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 292
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 164
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 164
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 5
+  },
+  "description": [
+    {
+      "text": "Работает от монет. Монеты чеканят в компакторе."
+    }
+  ]
+}

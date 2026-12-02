@@ -1,0 +1,55 @@
+{
+  "title": "Реакторный теплоотвод",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "ic2:heat_vent"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:reactor_heat_vent"
+  },
+  "description": [
+    {
+      "text": "Тянет тепло ещё и из реактора. Основа безопасной схемы."
+    }
+  ]
+}

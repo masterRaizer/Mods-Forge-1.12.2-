@@ -1,0 +1,41 @@
+{
+  "title": "Центрифуга: уран",
+  "inputs": [
+    [
+      {
+        "id": "ic2:purified",
+        "damage": 6
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:nuclear",
+        "damage": 5
+      }
+    ],
+    [
+      {
+        "id": "ic2:nuclear",
+        "damage": 2,
+        "amount": 6
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Расход: 48 EU/t, 500 тиков",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Очищенный уран даёт кусочек U-235 и 6 штук U-238.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 52
+  }
+}

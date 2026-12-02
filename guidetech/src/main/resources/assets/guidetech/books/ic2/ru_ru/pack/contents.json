@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Связь с FE",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.fe",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергомост",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.conv_bridge",
+      "paragraph": true
+    },
+    {
+      "text": "» Производитель FE",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.conv_fe",
+      "paragraph": true
+    },
+    {
+      "text": "» Производитель EU (тир 1)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.conv_eu",
+      "paragraph": true
+    },
+    {
+      "text": "» Что отключено",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.disabled",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pack.pitfalls",
+      "paragraph": true
+    }
+  ]
+}

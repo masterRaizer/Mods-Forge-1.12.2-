@@ -1,0 +1,55 @@
+{
+  "title": "Плавильня: руда и песок",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:sand"
+      },
+      {
+        "id": "minecraft:sand",
+        "damage": 1
+      },
+      {
+        "id": "biomesoplenty:white_sand"
+      },
+      {
+        "id": "atum:sand"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "id": "atum:iron_ore"
+      },
+      {
+        "id": "modernbackports:deepslate_iron_ore"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot",
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 865
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Руда и песок дают 2 слитка и обогащённый шлак. Так же работают и другие руды.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

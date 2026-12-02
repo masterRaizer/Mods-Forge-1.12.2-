@@ -1,0 +1,53 @@
+{
+  "title": "МФЭ",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:cable",
+        "damage": 2
+      },
+      {
+        "id": "contenttweaker:modelbatcrystal"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "contenttweaker:modelbatcrystal"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": "contenttweaker:modelbatcrystal"
+      }
+    ],
+    [
+      {
+        "id": "ic2:cable",
+        "damage": 2
+      },
+      {
+        "id": "contenttweaker:modelbatcrystal"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 74
+  },
+  "description": [
+    {
+      "text": "Тир 3. Нужен золотой провод и кристалл из мода сборки."
+    }
+  ]
+}

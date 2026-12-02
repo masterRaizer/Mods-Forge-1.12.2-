@@ -1,0 +1,89 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Как пользоваться сетью",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.why",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭ Терминал",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.terminal",
+      "paragraph": true
+    },
+    {
+      "text": "» Терминал крафта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.craft_terminal",
+      "paragraph": true
+    },
+    {
+      "text": "» Шина импорта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.import",
+      "paragraph": true
+    },
+    {
+      "text": "» Шина экспорта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.export",
+      "paragraph": true
+    },
+    {
+      "text": "» Шина хранения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.storage_bus",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭ Интерфейс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.interface",
+      "paragraph": true
+    },
+    {
+      "text": "» Карты улучшений",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.cards",
+      "paragraph": true
+    },
+    {
+      "text": "» Базовая карта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.card",
+      "paragraph": true
+    },
+    {
+      "text": "» Карта ускорения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.speed",
+      "paragraph": true
+    },
+    {
+      "text": "» Порт ввода-вывода",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.io_port",
+      "paragraph": true
+    },
+    {
+      "text": "» Пример: автосклад",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:terminals.example",
+      "paragraph": true
+    }
+  ]
+}

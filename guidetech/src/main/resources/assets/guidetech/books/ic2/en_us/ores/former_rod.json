@@ -1,0 +1,37 @@
+{
+  "title": "Пустой топливный стержень",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "ic2:plate",
+        "damage": 3
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 39
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 9
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Экструзия железной пластины. Нужен для ядерного топлива.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 55
+  }
+}

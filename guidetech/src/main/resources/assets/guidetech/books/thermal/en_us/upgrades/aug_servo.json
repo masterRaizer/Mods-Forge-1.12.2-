@@ -1,0 +1,53 @@
+{
+  "title": "Вспомогательное сито",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 512
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:augment",
+    "damage": 129
+  },
+  "description": [
+    {
+      "text": "Бронзовые слитки вокруг красного сервомотора."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Генератор Края",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 8
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 8
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 8
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_fused_quartz"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 43
+      },
+      {
+        "id": "enderio:block_fused_quartz"
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_fused_quartz"
+      },
+      {
+        "id": "enderio:block_fused_quartz"
+      },
+      {
+        "id": "enderio:block_fused_quartz"
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_ender_generator"
+  },
+  "description": [
+    {
+      "text": "Работает на росе пустоты."
+    }
+  ]
+}

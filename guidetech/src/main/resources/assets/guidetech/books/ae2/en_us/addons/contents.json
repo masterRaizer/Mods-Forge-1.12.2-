@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что добавлено",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.list",
+      "paragraph": true
+    },
+    {
+      "text": "» Двойной интерфейс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.dual",
+      "paragraph": true
+    },
+    {
+      "text": "» Камера выращивания",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.grower",
+      "paragraph": true
+    },
+    {
+      "text": "» Беспроводной соединитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.wireless_link",
+      "paragraph": true
+    },
+    {
+      "text": "» Ячейка 256k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.cell256",
+      "paragraph": true
+    },
+    {
+      "text": "» Жидкости в сети",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:addons.fluids",
+      "paragraph": true
+    }
+  ]
+}

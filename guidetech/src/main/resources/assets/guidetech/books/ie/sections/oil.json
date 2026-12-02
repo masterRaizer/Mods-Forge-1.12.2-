@@ -21,7 +21,7 @@
   },
   {
     "name": "squeezer_build",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "oil/squeezer_build.json"
   },
   {
@@ -31,17 +31,17 @@
   },
   {
     "name": "fermenter_build",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "oil/fermenter_build.json"
   },
   {
     "name": "refinery",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "oil/refinery.json"
   },
   {
     "name": "diesel",
-    "type": "structure",
+    "type": "guidetech:structure",
     "data": "oil/diesel.json"
   },
   {

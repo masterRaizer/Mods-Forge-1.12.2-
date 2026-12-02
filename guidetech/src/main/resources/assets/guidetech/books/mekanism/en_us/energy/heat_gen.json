@@ -1,0 +1,50 @@
+{
+  "title": "Тепловой генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator"
+  },
+  "description": [
+    {
+      "text": "Греется от лавы и огня: 60 RF/т (150 Дж/т). В Незере с лавы идёт больше."
+    }
+  ]
+}

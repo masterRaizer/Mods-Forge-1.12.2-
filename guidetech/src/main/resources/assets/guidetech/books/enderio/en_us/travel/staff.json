@@ -1,0 +1,50 @@
+{
+  "title": "Посох путешествия",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 16
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 71
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 71
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_travel_staff"
+  },
+  "description": [
+    {
+      "text": "Переносит между якорями."
+    }
+  ]
+}

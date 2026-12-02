@@ -1,0 +1,30 @@
+{
+  "title": "Потребитель RF",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "energyconverters:energy_producer_rf"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "energyconverters:energy_consumer_rf"
+  },
+  "description": [
+    {
+      "text": "Положи производителя одного в сетку - получишь потребителя. И обратно."
+    }
+  ]
+}

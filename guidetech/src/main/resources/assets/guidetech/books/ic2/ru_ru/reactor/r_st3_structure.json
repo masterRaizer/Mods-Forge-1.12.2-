@@ -1,0 +1,121 @@
+{
+  "size": [
+    3,
+    3,
+    3
+  ],
+  "structure": [
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "endPos": [
+        1,
+        1,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "nuclear_reactor"
+      }
+    },
+    {
+      "pos": [
+        0,
+        1,
+        1
+      ],
+      "endPos": [
+        0,
+        1,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    },
+    {
+      "pos": [
+        2,
+        1,
+        1
+      ],
+      "endPos": [
+        2,
+        1,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "endPos": [
+        1,
+        0,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    },
+    {
+      "pos": [
+        1,
+        2,
+        1
+      ],
+      "endPos": [
+        1,
+        2,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    },
+    {
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "endPos": [
+        1,
+        1,
+        0
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    },
+    {
+      "pos": [
+        1,
+        1,
+        2
+      ],
+      "endPos": [
+        1,
+        1,
+        2
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    }
+  ]
+}

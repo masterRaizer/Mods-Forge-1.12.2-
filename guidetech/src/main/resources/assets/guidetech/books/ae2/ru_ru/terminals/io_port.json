@@ -1,0 +1,49 @@
+{
+  "title": "Порт ввода-вывода",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:drive"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "appliedenergistics2:drive"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 22
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:io_port"
+  },
+  "description": [
+    {
+      "text": "Быстро перекладывает целые ячейки."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Вспомогательная отдающая катушка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 130
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 130
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 130
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 130
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:augment",
+    "damage": 512
+  },
+  "description": [
+    {
+      "text": "Серебро вокруг красной отдающей катушки."
+    }
+  ]
+}

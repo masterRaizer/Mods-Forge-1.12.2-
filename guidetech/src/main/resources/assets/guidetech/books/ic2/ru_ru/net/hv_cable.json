@@ -1,0 +1,29 @@
+{
+  "title": "Высоковольтный провод",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:cable",
+        "damage": 3,
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Экструзия железного слитка даёт 4 провода. Предел 2048 EU/t.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 55
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "conv/contents.json"
+  },
+  {
+    "name": "rates",
+    "type": "text",
+    "data": "conv/rates.json"
+  },
+  {
+    "name": "rates_2",
+    "type": "text",
+    "data": "conv/rates_2.json"
+  },
+  {
+    "name": "bridge",
+    "type": "text",
+    "data": "conv/bridge.json"
+  },
+  {
+    "name": "bridge_2",
+    "type": "text",
+    "data": "conv/bridge_2.json"
+  },
+  {
+    "name": "bridge_rf_eu",
+    "type": "guidetech:structure",
+    "data": "conv/bridge_rf_eu.json"
+  },
+  {
+    "name": "bridge_c",
+    "type": "crafting",
+    "data": "conv/bridge_c.json"
+  },
+  {
+    "name": "prod_rf",
+    "type": "crafting",
+    "data": "conv/prod_rf.json"
+  },
+  {
+    "name": "swap",
+    "type": "crafting",
+    "data": "conv/swap.json"
+  },
+  {
+    "name": "prod_eu",
+    "type": "crafting",
+    "data": "conv/prod_eu.json"
+  },
+  {
+    "name": "other",
+    "type": "text",
+    "data": "conv/other.json"
+  }
+]

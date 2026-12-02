@@ -1,0 +1,32 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "pack/contents.json"
+  },
+  {
+    "name": "pack_diff",
+    "type": "text",
+    "data": "pack/pack_diff.json"
+  },
+  {
+    "name": "pack_diff_2",
+    "type": "text",
+    "data": "pack/pack_diff_2.json"
+  },
+  {
+    "name": "pack_numbers",
+    "type": "text",
+    "data": "pack/pack_numbers.json"
+  },
+  {
+    "name": "pack_mistakes",
+    "type": "text",
+    "data": "pack/pack_mistakes.json"
+  },
+  {
+    "name": "pack_mistakes_2",
+    "type": "text",
+    "data": "pack/pack_mistakes_2.json"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "intro/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "intro/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "intro/what_2.json"
+  },
+  {
+    "name": "roles",
+    "type": "text",
+    "data": "intro/roles.json"
+  },
+  {
+    "name": "roles_2",
+    "type": "text",
+    "data": "intro/roles_2.json"
+  },
+  {
+    "name": "plan",
+    "type": "text",
+    "data": "intro/plan.json"
+  },
+  {
+    "name": "plan_2",
+    "type": "text",
+    "data": "intro/plan_2.json"
+  }
+]

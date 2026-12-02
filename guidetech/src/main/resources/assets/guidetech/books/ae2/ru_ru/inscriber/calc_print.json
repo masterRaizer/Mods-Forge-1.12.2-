@@ -1,0 +1,34 @@
+{
+  "title": "Вычислительный контур",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 13
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 10
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 16
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Вычислительный пресс и чистый кристалл кварца.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

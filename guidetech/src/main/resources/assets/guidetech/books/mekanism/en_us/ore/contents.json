@@ -1,0 +1,124 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Идея умножения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.ore_intro",
+      "paragraph": true
+    },
+    {
+      "text": "» x2: руда в пыль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x2_ore",
+      "paragraph": true
+    },
+    {
+      "text": "» x2: пыль в слиток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x2_smelt",
+      "paragraph": true
+    },
+    {
+      "text": "» Камера очистки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.purif",
+      "paragraph": true
+    },
+    {
+      "text": "» x3: руда в комки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x3_clump",
+      "paragraph": true
+    },
+    {
+      "text": "» x3: комок в пыль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x3_dirty",
+      "paragraph": true
+    },
+    {
+      "text": "» x3: чистая пыль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x3_dust",
+      "paragraph": true
+    },
+    {
+      "text": "» Химическая инъекционная камера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.inject",
+      "paragraph": true
+    },
+    {
+      "text": "» x4: руда в осколки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x4_shard",
+      "paragraph": true
+    },
+    {
+      "text": "» x4: осколок в комок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x4_clump",
+      "paragraph": true
+    },
+    {
+      "text": "» x5: растворение и кристаллы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x5",
+      "paragraph": true
+    },
+    {
+      "text": "» x5: кристалл в осколок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.x5_shard",
+      "paragraph": true
+    },
+    {
+      "text": "» Химическая камера растворения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.dissolve",
+      "paragraph": true
+    },
+    {
+      "text": "» Химический мойщик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.wash",
+      "paragraph": true
+    },
+    {
+      "text": "» Химический кристаллизатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.crystal",
+      "paragraph": true
+    },
+    {
+      "text": "» Объединитель: осмий",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.osm_combine",
+      "paragraph": true
+    },
+    {
+      "text": "» Советы по цепочкам",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.ore_tips",
+      "paragraph": true
+    }
+  ]
+}

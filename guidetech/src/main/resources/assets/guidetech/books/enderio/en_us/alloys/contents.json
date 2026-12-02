@@ -1,0 +1,117 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем нужны сплавы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Простые детали шасси",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.parts",
+      "paragraph": true
+    },
+    {
+      "text": "» Простое шасси",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.chassis0",
+      "paragraph": true
+    },
+    {
+      "text": "» Простой завод сплавов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.simple_alloy",
+      "paragraph": true
+    },
+    {
+      "text": "» Шасси машины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.chassis1",
+      "paragraph": true
+    },
+    {
+      "text": "» Завод сплавов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.alloy_smelter",
+      "paragraph": true
+    },
+    {
+      "text": "» Первые сплавы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.first_alloys",
+      "paragraph": true
+    },
+    {
+      "text": "» Наэлектризованная сталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.electrical",
+      "paragraph": true
+    },
+    {
+      "text": "» Проводящее железо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.conductive",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический сплав",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.energetic",
+      "paragraph": true
+    },
+    {
+      "text": "» Красный сплав",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.redstone_alloy",
+      "paragraph": true
+    },
+    {
+      "text": "» Тёмная сталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.dark",
+      "paragraph": true
+    },
+    {
+      "text": "» Соулариум",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.soularium",
+      "paragraph": true
+    },
+    {
+      "text": "» Пульсирующее железо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.pulsating",
+      "paragraph": true
+    },
+    {
+      "text": "» Вибрирующий сплав",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.vibrant",
+      "paragraph": true
+    },
+    {
+      "text": "» Сталь Края",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.end_steel",
+      "paragraph": true
+    }
+  ]
+}

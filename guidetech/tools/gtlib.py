@@ -400,7 +400,7 @@ class Section(object):
             elif isinstance(text, dict):
                 text = text['text']
             page['text'] = text
-        return self._add(pname, 'structure', page)
+        return self._add(pname, 'guidetech:structure', page)
 
     def block_interaction(self, pname, title, held, target, desc=None):
         page = {'title': title, 'input': item(held), 'block': item(target)}

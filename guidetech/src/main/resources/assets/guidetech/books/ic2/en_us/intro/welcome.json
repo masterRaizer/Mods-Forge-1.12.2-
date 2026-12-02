@@ -1,8 +1,19 @@
 {
-  "title": "Справочник: IndustrialCraft 2",
+  "title": "Об этой книге",
   "text": [
     {
-      "text": "Книга в работе."
+      "text": "IndustrialCraft 2 (IC2) - мод про машины на электричестве. Электричество называется EU.",
+      "paragraph": true
+    },
+    {
+      "text": "В сборке стоит IC2 HiTech. К нему подключены ядерный реактор htc_reactors, Advanced Solar Panels и преобразователи энергии.",
+      "paragraph": true
+    },
+    {
+      "text": "Рецепты взяты из этой сборки. Скрипты сборки сильно меняют рецепты: сверяйтесь с JEI.",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
     }
   ]
 }

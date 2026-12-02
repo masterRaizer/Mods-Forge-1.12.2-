@@ -1,0 +1,76 @@
+{
+  "title": "Инжектор Дракона",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:crafting_injector",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_block"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:crafting_injector",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из инжектора Виверны.",
+      "paragraph": true
+    }
+  ]
+}

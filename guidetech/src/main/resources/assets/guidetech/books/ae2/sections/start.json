@@ -1,0 +1,67 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "start/contents.json"
+  },
+  {
+    "name": "meteor",
+    "type": "text",
+    "data": "start/meteor.json"
+  },
+  {
+    "name": "meteor_2",
+    "type": "text",
+    "data": "start/meteor_2.json"
+  },
+  {
+    "name": "compass",
+    "type": "crafting",
+    "data": "start/compass.json"
+  },
+  {
+    "name": "quartz",
+    "type": "text",
+    "data": "start/quartz.json"
+  },
+  {
+    "name": "crank",
+    "type": "crafting",
+    "data": "start/crank.json"
+  },
+  {
+    "name": "grindstone",
+    "type": "crafting",
+    "data": "start/grindstone.json"
+  },
+  {
+    "name": "dust",
+    "type": "guidetech:machine",
+    "data": "start/dust.json"
+  },
+  {
+    "name": "silicon",
+    "type": "smelting",
+    "data": "start/silicon.json"
+  },
+  {
+    "name": "charger",
+    "type": "crafting",
+    "data": "start/charger.json"
+  },
+  {
+    "name": "fluix",
+    "type": "text",
+    "data": "start/fluix.json"
+  },
+  {
+    "name": "growth",
+    "type": "crafting",
+    "data": "start/growth.json"
+  },
+  {
+    "name": "seeds",
+    "type": "text",
+    "data": "start/seeds.json"
+  }
+]

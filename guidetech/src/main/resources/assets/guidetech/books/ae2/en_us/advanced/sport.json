@@ -1,0 +1,50 @@
+{
+  "title": "Пространственный порт",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "appliedenergistics2:io_port"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 24
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:spatial_io_port"
+  },
+  "description": [
+    {
+      "text": "Читает ячейку и переносит область."
+    }
+  ]
+}

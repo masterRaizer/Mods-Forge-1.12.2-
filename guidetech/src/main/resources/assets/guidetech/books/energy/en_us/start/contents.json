@@ -1,0 +1,40 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» С чего начать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.choose",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор IC2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.ic2gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Паровой генератор Thermal",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.steam",
+      "paragraph": true
+    },
+    {
+      "text": "» Тепловой генератор Mekanism",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.heatgen",
+      "paragraph": true
+    },
+    {
+      "text": "» Солнце: бесплатно, но слабо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.solar",
+      "paragraph": true
+    }
+  ]
+}

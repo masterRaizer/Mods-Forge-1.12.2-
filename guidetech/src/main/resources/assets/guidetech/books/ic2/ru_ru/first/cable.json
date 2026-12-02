@@ -1,0 +1,32 @@
+{
+  "title": "Провод из пластины",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "ic2:cutter"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:cable",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Медная пластина и кусачки дают 2 провода (оловянная даёт 3)."
+    }
+  ]
+}

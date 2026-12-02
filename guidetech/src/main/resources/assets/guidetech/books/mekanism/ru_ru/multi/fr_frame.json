@@ -1,0 +1,53 @@
+{
+  "title": "Каркас реактора",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:reactor",
+    "damage": 1,
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Рецепт даёт 4 штуки. Нужны сталь корпуса и атомный сплав."
+    }
+  ]
+}

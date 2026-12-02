@@ -1,0 +1,51 @@
+{
+  "title": "Простой дробитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "minecraft:flint"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_material"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_simple_sag_mill"
+  },
+  "description": [
+    {
+      "text": "Кремень и железо вокруг простого шасси."
+    }
+  ]
+}

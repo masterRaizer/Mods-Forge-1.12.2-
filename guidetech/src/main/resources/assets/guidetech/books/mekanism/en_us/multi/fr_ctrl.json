@@ -1,0 +1,54 @@
+{
+  "title": "Панель управления реактором",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 3
+      },
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:gastank"
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:reactor"
+  },
+  "description": [
+    {
+      "text": "Контроллер реактора. Нужны совершенные схемы."
+    }
+  ]
+}

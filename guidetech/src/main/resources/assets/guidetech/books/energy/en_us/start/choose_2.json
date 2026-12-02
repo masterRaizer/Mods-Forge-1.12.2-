@@ -1,0 +1,21 @@
+{
+  "title": "С чего начать (2)",
+  "text": [
+    {
+      "text": "Тепловой генератор Mekanism: 60 RF/т на топливе.",
+      "paragraph": true
+    },
+    {
+      "text": "Геотермальный генератор IC2 на лаве: 20 EU/т = 80 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Торфяной двигатель Forestry: 10-20 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Immersive Engineering: водяное колесо или мельница на кинетическом генераторе, совсем без топлива.",
+      "paragraph": true
+    }
+  ]
+}

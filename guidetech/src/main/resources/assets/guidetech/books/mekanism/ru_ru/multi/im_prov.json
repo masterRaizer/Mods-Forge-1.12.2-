@@ -1,0 +1,56 @@
+{
+  "title": "Индукционный поставщик (основной)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:energycube"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock2",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Скорость отдачи: основной 25600 RF/т, продвинутый 204800 RF/т."
+    }
+  ]
+}

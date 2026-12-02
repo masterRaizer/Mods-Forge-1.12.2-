@@ -1,0 +1,48 @@
+{
+  "title": "Поисковик",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_nugget"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:iron_nugget"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:ender_eye"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermaldynamics:retriever",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "2 штуки. Достаёт предметы из трубы в блок."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Химический кристаллизатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:gastank"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:gastank"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 8
+  },
+  "description": [
+    {
+      "text": "Из очищенной взвеси делает кристалл."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Восьмислойный конденсатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_basic_capacitor",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:glowstone"
+      },
+      {
+        "id": "enderio:item_basic_capacitor",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_basic_capacitor",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Третий уровень."
+    }
+  ]
+}

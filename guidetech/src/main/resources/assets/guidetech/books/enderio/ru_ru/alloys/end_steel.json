@@ -1,0 +1,57 @@
+{
+  "title": "Сталь Края",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:end_stone"
+      },
+      {
+        "id": "chisel:endstone"
+      },
+      {
+        "id": "chisel:endstone",
+        "damage": 1
+      },
+      {
+        "id": "chisel:endstone",
+        "damage": 2
+      },
+      {
+        "id": "chisel:endstone",
+        "damage": 3
+      },
+      {
+        "id": "chisel:endstone",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 8
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Для улучшенных машин. Нужны камень Края, тёмная сталь и обсидиан.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

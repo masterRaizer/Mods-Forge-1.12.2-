@@ -1,0 +1,53 @@
+{
+  "title": "Реактивный ранец",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "mekanism:gastank"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:jetpack"
+  },
+  "description": [
+    {
+      "text": "Работает на газе (водороде). Кнопка прыжка поднимает вверх."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Цифровой шахтёр",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:machineblock",
+        "damage": 15
+      },
+      {
+        "id": "mekanism:robit"
+      },
+      {
+        "id": "mekanism:machineblock",
+        "damage": 15
+      }
+    ],
+    [
+      {
+        "id": "mekanism:teleportationcore"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:teleportationcore"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Один из самых дорогих рецептов. Подготовь атомные сплавы, ядра телепортации и сортировщики."
+    }
+  ]
+}

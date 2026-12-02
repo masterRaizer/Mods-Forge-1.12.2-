@@ -1,0 +1,55 @@
+{
+  "title": "Теплоёмкая обшивка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "ic2:plating"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 320
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:heat_plating"
+  },
+  "description": [
+    {
+      "text": "Поднимает максимум тепла."
+    }
+  ]
+}

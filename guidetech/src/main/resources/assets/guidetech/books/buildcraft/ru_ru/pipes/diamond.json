@@ -1,0 +1,48 @@
+{
+  "title": "Алмазная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_diamond_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Сортировщик. В окне настраиваешь фильтры по сторонам."
+    }
+  ]
+}

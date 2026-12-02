@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Энергетическая ячейка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:storage.cell",
+      "paragraph": true
+    },
+    {
+      "text": "» Рама ячейки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:storage.cell_frame",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическая ячейка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:storage.cell_craft",
+      "paragraph": true
+    },
+    {
+      "text": "» Конденсатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:storage.capacitor",
+      "paragraph": true
+    },
+    {
+      "text": "» Зарядник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:storage.charger",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический зарядник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:storage.charger_craft",
+      "paragraph": true
+    }
+  ]
+}

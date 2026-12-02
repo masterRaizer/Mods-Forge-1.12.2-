@@ -1,0 +1,180 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Первый осмиевый слиток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.osm_smelt",
+      "paragraph": true
+    },
+    {
+      "text": "» Стальной корпус",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.casing",
+      "paragraph": true
+    },
+    {
+      "text": "» Откуда сталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.casing_note",
+      "paragraph": true
+    },
+    {
+      "text": "» Камера обогащения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.enrich",
+      "paragraph": true
+    },
+    {
+      "text": "» Руда в пыль x2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.enrich_osm",
+      "paragraph": true
+    },
+    {
+      "text": "» Металлургический наполнитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.infuser",
+      "paragraph": true
+    },
+    {
+      "text": "» Как работает наполнитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.infuser_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Обогащённый сплав",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.enriched_alloy",
+      "paragraph": true
+    },
+    {
+      "text": "» Укреплённый сплав",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.reinforced_alloy",
+      "paragraph": true
+    },
+    {
+      "text": "» Атомный сплав",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.atomic_alloy",
+      "paragraph": true
+    },
+    {
+      "text": "» Базовая схема управления",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.circuit0",
+      "paragraph": true
+    },
+    {
+      "text": "» Продвинутая схема",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.circuit1",
+      "paragraph": true
+    },
+    {
+      "text": "» Обсидиан Mekanism",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.refined_obsidian",
+      "paragraph": true
+    },
+    {
+      "text": "» Обсидиан в пыль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.crusher_obs",
+      "paragraph": true
+    },
+    {
+      "text": "» Очищенная обсидиановая пыль",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.obsidian_dust",
+      "paragraph": true
+    },
+    {
+      "text": "» Обсидиановый слиток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.obsidian_ingot",
+      "paragraph": true
+    },
+    {
+      "text": "» Дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.crusher",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическая плавильня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.smelter",
+      "paragraph": true
+    },
+    {
+      "text": "» Осмиевый компрессор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.compressor",
+      "paragraph": true
+    },
+    {
+      "text": "» Объединитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.combiner",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшение: Скорость",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.speed_upg",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшение: Энергия",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.energy_upg",
+      "paragraph": true
+    },
+    {
+      "text": "» Установщик уровня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.installer",
+      "paragraph": true
+    },
+    {
+      "text": "» Завод (основной)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.factory",
+      "paragraph": true
+    },
+    {
+      "text": "» Конфигуратор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.configurator",
+      "paragraph": true
+    }
+  ]
+}

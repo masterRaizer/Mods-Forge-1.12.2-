@@ -1,0 +1,11 @@
+{
+  "title": "Топливо для двигателя (2)",
+  "text": [
+    {
+      "text": "По коду мода Light Fuel даёт 6 МДж/т, Dense Fuel - 4, а сырая нефть - 3. В игре числа не сверялись.",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
+    }
+  ]
+}

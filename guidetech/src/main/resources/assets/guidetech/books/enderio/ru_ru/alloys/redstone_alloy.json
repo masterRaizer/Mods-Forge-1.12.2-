@@ -1,0 +1,37 @@
+{
+  "title": "Красный сплав",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 5
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 5
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 3
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Для красных труб и переключателей.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

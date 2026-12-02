@@ -1,0 +1,23 @@
+{
+  "size": [
+    2,
+    2,
+    2
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        1,
+        1
+      ],
+      "block": "enderio:block_cap_bank",
+      "meta": 1
+    }
+  ]
+}

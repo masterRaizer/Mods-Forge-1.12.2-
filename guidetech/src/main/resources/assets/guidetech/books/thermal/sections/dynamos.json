@@ -1,0 +1,82 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "dynamos/contents.json"
+  },
+  {
+    "name": "overview",
+    "type": "text",
+    "data": "dynamos/overview.json"
+  },
+  {
+    "name": "overview_2",
+    "type": "text",
+    "data": "dynamos/overview_2.json"
+  },
+  {
+    "name": "steam",
+    "type": "crafting",
+    "data": "dynamos/steam.json"
+  },
+  {
+    "name": "steam_use",
+    "type": "text",
+    "data": "dynamos/steam_use.json"
+  },
+  {
+    "name": "steam_use_2",
+    "type": "text",
+    "data": "dynamos/steam_use_2.json"
+  },
+  {
+    "name": "steam_fuel",
+    "type": "guidetech:machine",
+    "data": "dynamos/steam_fuel.json"
+  },
+  {
+    "name": "magmatic",
+    "type": "crafting",
+    "data": "dynamos/magmatic.json"
+  },
+  {
+    "name": "magma_fuel",
+    "type": "guidetech:machine",
+    "data": "dynamos/magma_fuel.json"
+  },
+  {
+    "name": "compression",
+    "type": "crafting",
+    "data": "dynamos/compression.json"
+  },
+  {
+    "name": "reactant",
+    "type": "crafting",
+    "data": "dynamos/reactant.json"
+  },
+  {
+    "name": "react_fuel",
+    "type": "guidetech:machine",
+    "data": "dynamos/react_fuel.json"
+  },
+  {
+    "name": "enervation",
+    "type": "crafting",
+    "data": "dynamos/enervation.json"
+  },
+  {
+    "name": "enerv_fuel",
+    "type": "guidetech:machine",
+    "data": "dynamos/enerv_fuel.json"
+  },
+  {
+    "name": "numismatic",
+    "type": "crafting",
+    "data": "dynamos/numismatic.json"
+  },
+  {
+    "name": "picks",
+    "type": "text",
+    "data": "dynamos/picks.json"
+  }
+]

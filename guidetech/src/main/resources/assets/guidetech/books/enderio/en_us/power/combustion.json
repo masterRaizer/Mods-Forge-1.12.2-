@@ -1,0 +1,52 @@
+{
+  "title": "Генератор внутреннего сгорания",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_tank"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 1
+      },
+      {
+        "id": "enderio:block_tank"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 73
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 73
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_combustion_generator"
+  },
+  "description": [
+    {
+      "text": "Два бака внутри: топливо и охладитель."
+    }
+  ]
+}

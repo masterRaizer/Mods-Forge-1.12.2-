@@ -1,0 +1,112 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "net/contents.json"
+  },
+  {
+    "name": "cable_tbl",
+    "type": "text",
+    "data": "net/cable_tbl.json"
+  },
+  {
+    "name": "cable_tbl_2",
+    "type": "text",
+    "data": "net/cable_tbl_2.json"
+  },
+  {
+    "name": "meltdown",
+    "type": "text",
+    "data": "net/meltdown.json"
+  },
+  {
+    "name": "meltdown_2",
+    "type": "text",
+    "data": "net/meltdown_2.json"
+  },
+  {
+    "name": "hv_cable",
+    "type": "guidetech:machine",
+    "data": "net/hv_cable.json"
+  },
+  {
+    "name": "trans",
+    "type": "text",
+    "data": "net/trans.json"
+  },
+  {
+    "name": "trans_2",
+    "type": "text",
+    "data": "net/trans_2.json"
+  },
+  {
+    "name": "t_lv",
+    "type": "crafting",
+    "data": "net/t_lv.json"
+  },
+  {
+    "name": "t_mv",
+    "type": "crafting",
+    "data": "net/t_mv.json"
+  },
+  {
+    "name": "t_hv",
+    "type": "crafting",
+    "data": "net/t_hv.json"
+  },
+  {
+    "name": "t_ev",
+    "type": "crafting",
+    "data": "net/t_ev.json"
+  },
+  {
+    "name": "storage",
+    "type": "text",
+    "data": "net/storage.json"
+  },
+  {
+    "name": "storage_2",
+    "type": "text",
+    "data": "net/storage_2.json"
+  },
+  {
+    "name": "storage_use",
+    "type": "text",
+    "data": "net/storage_use.json"
+  },
+  {
+    "name": "cesu",
+    "type": "crafting",
+    "data": "net/cesu.json"
+  },
+  {
+    "name": "mfe",
+    "type": "crafting",
+    "data": "net/mfe.json"
+  },
+  {
+    "name": "mfsu",
+    "type": "crafting",
+    "data": "net/mfsu.json"
+  },
+  {
+    "name": "hi_storage",
+    "type": "text",
+    "data": "net/hi_storage.json"
+  },
+  {
+    "name": "ivsu",
+    "type": "crafting",
+    "data": "net/ivsu.json"
+  },
+  {
+    "name": "pad",
+    "type": "crafting",
+    "data": "net/pad.json"
+  },
+  {
+    "name": "net_tip",
+    "type": "text",
+    "data": "net/net_tip.json"
+  }
+]

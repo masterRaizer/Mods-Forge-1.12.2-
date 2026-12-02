@@ -1,0 +1,54 @@
+{
+  "title": "Вентиль бойлера",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 7
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 7
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 7
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 7
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock2",
+    "damage": 8,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Окно для воды и пара. Рецепт даёт 2 штуки."
+    }
+  ]
+}

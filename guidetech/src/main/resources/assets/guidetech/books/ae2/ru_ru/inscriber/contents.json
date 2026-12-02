@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем нужен высекатель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Высекатель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.inscriber",
+      "paragraph": true
+    },
+    {
+      "text": "» Прессы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.presses",
+      "paragraph": true
+    },
+    {
+      "text": "» Отпечатанный кремний",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.silicon_print",
+      "paragraph": true
+    },
+    {
+      "text": "» Логический контур",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.logic_print",
+      "paragraph": true
+    },
+    {
+      "text": "» Вычислительный контур",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.calc_print",
+      "paragraph": true
+    },
+    {
+      "text": "» Инженерный контур",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.eng_print",
+      "paragraph": true
+    },
+    {
+      "text": "» Логический процессор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.logic",
+      "paragraph": true
+    },
+    {
+      "text": "» Вычислительный процессор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.calc",
+      "paragraph": true
+    },
+    {
+      "text": "» Инженерный процессор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.eng",
+      "paragraph": true
+    },
+    {
+      "text": "» Чистые кристаллы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:inscriber.purity",
+      "paragraph": true
+    }
+  ]
+}

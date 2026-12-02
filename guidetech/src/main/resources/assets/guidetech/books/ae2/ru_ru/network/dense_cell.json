@@ -1,0 +1,48 @@
+{
+  "title": "Плотная ячейка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:energy_cell"
+      },
+      {
+        "id": "appliedenergistics2:energy_cell"
+      },
+      {
+        "id": "appliedenergistics2:energy_cell"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:energy_cell"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "appliedenergistics2:energy_cell"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:energy_cell"
+      },
+      {
+        "id": "appliedenergistics2:energy_cell"
+      },
+      {
+        "id": "appliedenergistics2:energy_cell"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:dense_energy_cell"
+  },
+  "description": [
+    {
+      "text": "Восемь энергоячеек и процессор."
+    }
+  ]
+}

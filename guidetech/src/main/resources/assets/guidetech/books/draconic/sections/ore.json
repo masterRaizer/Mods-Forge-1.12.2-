@@ -1,0 +1,87 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "ore/contents.json"
+  },
+  {
+    "name": "ore",
+    "type": "text",
+    "data": "ore/ore.json"
+  },
+  {
+    "name": "ore_2",
+    "type": "text",
+    "data": "ore/ore_2.json"
+  },
+  {
+    "name": "ore_3",
+    "type": "text",
+    "data": "ore/ore_3.json"
+  },
+  {
+    "name": "smelt_ore",
+    "type": "guidetech:machine",
+    "data": "ore/smelt_ore.json"
+  },
+  {
+    "name": "smelt_dust",
+    "type": "smelting",
+    "data": "ore/smelt_dust.json"
+  },
+  {
+    "name": "dust",
+    "type": "text",
+    "data": "ore/dust.json"
+  },
+  {
+    "name": "block",
+    "type": "crafting",
+    "data": "ore/block.json"
+  },
+  {
+    "name": "unblock",
+    "type": "crafting",
+    "data": "ore/unblock.json"
+  },
+  {
+    "name": "nugget",
+    "type": "crafting",
+    "data": "ore/nugget.json"
+  },
+  {
+    "name": "charged",
+    "type": "text",
+    "data": "ore/charged.json"
+  },
+  {
+    "name": "charged_2",
+    "type": "text",
+    "data": "ore/charged_2.json"
+  },
+  {
+    "name": "dcore",
+    "type": "crafting",
+    "data": "ore/dcore.json"
+  },
+  {
+    "name": "dcore_pack",
+    "type": "crafting",
+    "data": "ore/dcore_pack.json"
+  },
+  {
+    "name": "wcore",
+    "type": "crafting",
+    "data": "ore/wcore.json"
+  },
+  {
+    "name": "ingot9",
+    "type": "crafting",
+    "data": "ore/ingot9.json"
+  },
+  {
+    "name": "dblock",
+    "type": "crafting",
+    "data": "ore/dblock.json"
+  }
+]

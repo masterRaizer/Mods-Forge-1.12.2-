@@ -1,0 +1,79 @@
+{
+  "size": [
+    7,
+    1,
+    1
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        0,
+        0,
+        0
+      ],
+      "block": "thermalexpansion:dynamo",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        0,
+        0
+      ],
+      "block": "fluxnetworks:fluxplug",
+      "meta": 0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        0
+      ],
+      "endPos": [
+        3,
+        0,
+        0
+      ],
+      "block": "fluxnetworks:fluxstorage",
+      "meta": 0
+    },
+    {
+      "pos": [
+        5,
+        0,
+        0
+      ],
+      "endPos": [
+        5,
+        0,
+        0
+      ],
+      "block": "fluxnetworks:fluxpoint",
+      "meta": 0
+    },
+    {
+      "pos": [
+        6,
+        0,
+        0
+      ],
+      "endPos": [
+        6,
+        0,
+        0
+      ],
+      "block": "thermalexpansion:machine",
+      "meta": 1
+    }
+  ]
+}

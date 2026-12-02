@@ -1,0 +1,47 @@
+{
+  "title": "Пробуждённый блок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconic_block"
+  },
+  "description": [
+    {
+      "text": "Девять пробуждённых слитков. Рецепт блока - через слияние."
+    }
+  ]
+}

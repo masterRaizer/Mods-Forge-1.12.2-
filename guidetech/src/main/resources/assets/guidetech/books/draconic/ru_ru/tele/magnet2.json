@@ -1,0 +1,48 @@
+{
+  "title": "Пробуждённый магнит",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:magnet"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:magnet",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Дальность 32 блока вместо обычной."
+    }
+  ]
+}

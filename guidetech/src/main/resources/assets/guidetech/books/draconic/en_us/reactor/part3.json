@@ -1,0 +1,52 @@
+{
+  "title": "Собранный ротор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:reactor_part",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Деталь для стабилизатора."
+    }
+  ]
+}

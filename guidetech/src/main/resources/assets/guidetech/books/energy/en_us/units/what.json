@@ -1,0 +1,25 @@
+{
+  "title": "Какие бывают единицы",
+  "text": [
+    {
+      "text": "RF (он же FE)",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Главная единица сборки. В RF работают Thermal, Ender IO, Immersive Engineering, Flux Networks, Draconic Evolution, двигатели Forestry. RF и FE - одно и то же.",
+      "paragraph": true
+    },
+    {
+      "text": "EU",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Энергия IndustrialCraft 2 (и IC2 HiTech). У EU есть напряжение: слишком сильный ток взрывает машины.",
+      "paragraph": true
+    }
+  ]
+}

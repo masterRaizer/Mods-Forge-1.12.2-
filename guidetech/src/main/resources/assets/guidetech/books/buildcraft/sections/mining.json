@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "mining/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "mining/why.json"
+  },
+  {
+    "name": "mining_well",
+    "type": "crafting",
+    "data": "mining/mining_well.json"
+  },
+  {
+    "name": "quarry",
+    "type": "crafting",
+    "data": "mining/quarry.json"
+  },
+  {
+    "name": "marker_text",
+    "type": "text",
+    "data": "mining/marker_text.json"
+  },
+  {
+    "name": "marker",
+    "type": "crafting",
+    "data": "mining/marker.json"
+  },
+  {
+    "name": "power_q",
+    "type": "text",
+    "data": "mining/power_q.json"
+  },
+  {
+    "name": "quarry_build",
+    "type": "guidetech:structure",
+    "data": "mining/quarry_build.json"
+  },
+  {
+    "name": "mistakes",
+    "type": "text",
+    "data": "mining/mistakes.json"
+  }
+]

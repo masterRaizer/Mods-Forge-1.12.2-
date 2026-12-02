@@ -1,0 +1,33 @@
+{
+  "title": "Терминал крафта",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 380
+      },
+      {
+        "id": "minecraft:crafting_table"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 360
+  },
+  "description": [
+    {
+      "text": "Терминал с верстаком."
+    }
+  ]
+}

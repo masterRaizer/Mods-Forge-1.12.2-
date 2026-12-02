@@ -1,0 +1,30 @@
+{
+  "title": "Каменная энергетическая труба",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "buildcrafttransport:pipe_stone_item"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_stone_power"
+  },
+  "description": [
+    {
+      "text": "Несёт энергию дальше."
+    }
+  ]
+}

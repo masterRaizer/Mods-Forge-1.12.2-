@@ -1,0 +1,59 @@
+{
+  "title": "Кремний из песка",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:clay"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_alloy_ball"
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:clay_ball",
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "minecraft:clay_ball"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 5,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Один из первых рецептов, которые нужны всегда.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_simple_sag_mill"
+  }
+}

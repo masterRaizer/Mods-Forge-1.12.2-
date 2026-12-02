@@ -1,0 +1,19 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Простейшая схема",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:layout.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор, ячейка, измельчитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:layout.line",
+      "paragraph": true
+    }
+  ]
+}

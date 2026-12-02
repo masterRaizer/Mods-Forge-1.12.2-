@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Приоритет",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:settings.priority",
+      "paragraph": true
+    },
+    {
+      "text": "» Режим всплеска",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:settings.surge",
+      "paragraph": true
+    },
+    {
+      "text": "» Предел передачи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:settings.limit",
+      "paragraph": true
+    },
+    {
+      "text": "» Хранилища: числа",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:settings.storage_num",
+      "paragraph": true
+    }
+  ]
+}

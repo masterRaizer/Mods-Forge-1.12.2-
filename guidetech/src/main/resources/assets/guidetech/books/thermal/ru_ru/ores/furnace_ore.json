@@ -1,0 +1,32 @@
+{
+  "title": "Редстоуновая печь",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "id": "atum:iron_ore"
+      },
+      {
+        "id": "modernbackports:deepslate_iron_ore"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Обычная плавка: 1 руда, 1 слиток. Быстрее обычной печи.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine"
+  }
+}

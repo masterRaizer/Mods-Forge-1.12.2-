@@ -1,0 +1,48 @@
+{
+  "title": "Помпа",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 24
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "buildcraftfactory:tank"
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "buildcraftfactory:tank"
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftfactory:pump"
+  },
+  "description": [
+    {
+      "text": "Железо, красный камень, шестерня, цистерна и ведро."
+    }
+  ]
+}

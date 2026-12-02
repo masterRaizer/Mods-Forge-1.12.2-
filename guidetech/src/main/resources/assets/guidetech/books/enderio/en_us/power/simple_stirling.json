@@ -1,0 +1,49 @@
+{
+  "title": "Простой генератор Стирлинга",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stonebrick"
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "minecraft:stonebrick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stonebrick"
+      },
+      {
+        "id": "enderio:item_material"
+      },
+      {
+        "id": "minecraft:stonebrick"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 11
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 11
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_simple_stirling_generator"
+  },
+  "description": [
+    {
+      "text": "Первая энергия: кирпичи, печь, шасси."
+    }
+  ]
+}

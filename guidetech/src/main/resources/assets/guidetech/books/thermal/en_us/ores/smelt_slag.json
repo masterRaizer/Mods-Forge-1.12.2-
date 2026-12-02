@@ -1,0 +1,60 @@
+{
+  "title": "Плавильня: руда и шлак",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 865
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:ore"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:oreblock",
+        "damage": 1
+      },
+      {
+        "id": "immersiveengineering:ore"
+      },
+      {
+        "id": "forestry:resources",
+        "damage": 1
+      },
+      {
+        "id": "projectred-exploration:ore",
+        "damage": 3
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128,
+        "amount": 3
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 864
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Медная руда и обогащённый шлак дают 3 слитка и обычный шлак. Шлак получается в предыдущем шаге.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

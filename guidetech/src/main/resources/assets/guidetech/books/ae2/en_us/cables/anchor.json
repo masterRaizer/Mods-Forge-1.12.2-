@@ -1,0 +1,33 @@
+{
+  "title": "Кабельный якорь",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "appliedenergistics2:certus_quartz_cutting_knife"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 120,
+    "amount": 3
+  },
+  "description": [
+    {
+      "text": "Нужен, чтобы закрепить кабель."
+    }
+  ]
+}

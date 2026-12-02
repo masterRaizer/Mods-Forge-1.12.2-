@@ -1,0 +1,50 @@
+{
+  "title": "Двигатель внутреннего сгорания",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 24
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 24
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:engine",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Пьёт жидкое топливо. Нужна вода для охлаждения."
+    }
+  ]
+}

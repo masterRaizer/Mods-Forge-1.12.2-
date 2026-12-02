@@ -1,0 +1,50 @@
+{
+  "title": "Двигатель Стирлинга",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:engine",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Горит твёрдое топливо: уголь, дерево и так далее."
+    }
+  ]
+}

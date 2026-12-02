@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "pylon/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "pylon/what.json"
+  },
+  {
+    "name": "pylon",
+    "type": "crafting",
+    "data": "pylon/pylon.json"
+  },
+  {
+    "name": "setup",
+    "type": "text",
+    "data": "pylon/setup.json"
+  },
+  {
+    "name": "setup_2",
+    "type": "text",
+    "data": "pylon/setup_2.json"
+  },
+  {
+    "name": "build",
+    "type": "guidetech:structure",
+    "data": "pylon/build.json"
+  },
+  {
+    "name": "infuser",
+    "type": "crafting",
+    "data": "pylon/infuser.json"
+  },
+  {
+    "name": "infuser_pack",
+    "type": "crafting",
+    "data": "pylon/infuser_pack.json"
+  },
+  {
+    "name": "infuser_info",
+    "type": "text",
+    "data": "pylon/infuser_info.json"
+  },
+  {
+    "name": "gate",
+    "type": "crafting",
+    "data": "pylon/gate.json"
+  },
+  {
+    "name": "obsidian",
+    "type": "crafting",
+    "data": "pylon/obsidian.json"
+  }
+]

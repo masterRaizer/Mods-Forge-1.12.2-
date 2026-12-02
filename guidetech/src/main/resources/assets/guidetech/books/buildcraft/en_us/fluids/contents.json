@@ -1,0 +1,54 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Помпа",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.pump_text",
+      "paragraph": true
+    },
+    {
+      "text": "» Помпа",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.pump",
+      "paragraph": true
+    },
+    {
+      "text": "» Цистерна",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.tank",
+      "paragraph": true
+    },
+    {
+      "text": "» Как пользоваться цистерной",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.tank_text",
+      "paragraph": true
+    },
+    {
+      "text": "» Шлюз",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.flood_gate",
+      "paragraph": true
+    },
+    {
+      "text": "» Жёлоб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.chute",
+      "paragraph": true
+    },
+    {
+      "text": "» Башня из цистерн",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fluids.tank_tower",
+      "paragraph": true
+    }
+  ]
+}

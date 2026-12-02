@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что делает дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Простой дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.simple_sag",
+      "paragraph": true
+    },
+    {
+      "text": "» Дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.sag",
+      "paragraph": true
+    },
+    {
+      "text": "» Кремний из песка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.silicon",
+      "paragraph": true
+    },
+    {
+      "text": "» Железная руда",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.iron",
+      "paragraph": true
+    },
+    {
+      "text": "» Шарики измельчения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.balls",
+      "paragraph": true
+    },
+    {
+      "text": "» Шарик из тёмной стали",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.ball",
+      "paragraph": true
+    },
+    {
+      "text": "» Обсидиан",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sag.obsidian",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем нужны сплавы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Инвар",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.invar",
+      "paragraph": true
+    },
+    {
+      "text": "» Электрум",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.electrum",
+      "paragraph": true
+    },
+    {
+      "text": "» Бронза",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.bronze",
+      "paragraph": true
+    },
+    {
+      "text": "» Константан",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.constantan",
+      "paragraph": true
+    },
+    {
+      "text": "» Осторожно: рецепты-утилизаторы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.careful",
+      "paragraph": true
+    },
+    {
+      "text": "» Медная шестерня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:alloys.gear_copper",
+      "paragraph": true
+    }
+  ]
+}

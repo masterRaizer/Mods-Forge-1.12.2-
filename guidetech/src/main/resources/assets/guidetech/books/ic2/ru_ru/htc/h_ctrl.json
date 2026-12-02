@@ -1,0 +1,53 @@
+{
+  "title": "Контроллер реактора",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "contenttweaker:uranium_gear"
+      },
+      {
+        "id": "htc_reactors:reactor_casing"
+      },
+      {
+        "id": "contenttweaker:uranium_gear"
+      }
+    ],
+    [
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      },
+      {
+        "id": "ic2:te",
+        "damage": 3
+      },
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      }
+    ]
+  ],
+  "result": {
+    "id": "htc_reactors:nuclear_reactor"
+  },
+  "description": [
+    {
+      "text": "Корень многоблока. Нужны урановые шестерни и генератор."
+    }
+  ]
+}

@@ -1,6 +1,57 @@
 [
   {
-    "name": "intro",
-    "data": "sections/intro.json"
+    "name": "units",
+    "data": "sections/units.json",
+    "icon": {
+      "item": {
+        "id": "minecraft:redstone"
+      }
+    }
+  },
+  {
+    "name": "conv",
+    "data": "sections/conv.json",
+    "icon": {
+      "item": {
+        "id": "energyconverters:energy_bridge"
+      }
+    }
+  },
+  {
+    "name": "start",
+    "data": "sections/start.json",
+    "icon": {
+      "item": {
+        "id": "ic2:te",
+        "damage": 3
+      }
+    }
+  },
+  {
+    "name": "store",
+    "data": "sections/store.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:cell"
+      }
+    }
+  },
+  {
+    "name": "cables",
+    "data": "sections/cables.json",
+    "icon": {
+      "item": {
+        "id": "ic2:cable"
+      }
+    }
+  },
+  {
+    "name": "late",
+    "data": "sections/late.json",
+    "icon": {
+      "item": {
+        "id": "mekanismgenerators:reactor"
+      }
+    }
   }
 ]

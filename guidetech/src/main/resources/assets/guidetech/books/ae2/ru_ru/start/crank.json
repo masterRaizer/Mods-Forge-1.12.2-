@@ -1,0 +1,47 @@
+{
+  "title": "Деревянная рукоятка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:crank"
+  },
+  "description": [
+    {
+      "text": "Крутится вручную: ПКМ по рукоятке."
+    }
+  ]
+}

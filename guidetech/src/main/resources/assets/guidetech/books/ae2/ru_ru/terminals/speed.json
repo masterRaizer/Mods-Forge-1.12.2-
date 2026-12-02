@@ -1,0 +1,33 @@
+{
+  "title": "Карта ускорения",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 28
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:material",
+    "damage": 30
+  },
+  "description": [
+    {
+      "text": "Чем больше карт, тем быстрее шина."
+    }
+  ]
+}

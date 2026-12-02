@@ -1,0 +1,54 @@
+{
+  "title": "Карьер",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 24
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 24
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 25
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 24
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 25
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 26
+      },
+      {
+        "id": "minecraft:diamond_pickaxe"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 26
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftbuilders:quarry"
+  },
+  "description": [
+    {
+      "text": "Для рецепта нужны шестерни: железная, золотая, алмазная."
+    }
+  ]
+}

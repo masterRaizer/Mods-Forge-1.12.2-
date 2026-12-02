@@ -1,0 +1,49 @@
+{
+  "title": "Квантовый запутыватель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 3
+      },
+      {
+        "id": "mekanism:ingot"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:teleportationcore"
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 3
+      },
+      {
+        "id": "mekanism:ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock3"
+  },
+  "description": [
+    {
+      "text": "Беспроводная связь: передаёт энергию и жидкость между двумя блоками на одной частоте."
+    }
+  ]
+}

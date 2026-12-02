@@ -1,0 +1,48 @@
+{
+  "title": "Основной энергокуб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:energycube"
+  },
+  "description": [
+    {
+      "text": "Хранит 800000 RF (2 млн Дж), отдаёт 320 RF/т. Рецепт: основной уровень."
+    }
+  ]
+}

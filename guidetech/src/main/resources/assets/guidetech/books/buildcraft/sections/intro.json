@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "intro/contents.json"
+  },
+  {
+    "name": "welcome",
+    "type": "text",
+    "data": "intro/welcome.json"
+  },
+  {
+    "name": "welcome_2",
+    "type": "text",
+    "data": "intro/welcome_2.json"
+  },
+  {
+    "name": "limits",
+    "type": "text",
+    "data": "intro/limits.json"
+  },
+  {
+    "name": "limits_2",
+    "type": "text",
+    "data": "intro/limits_2.json"
+  },
+  {
+    "name": "energy",
+    "type": "text",
+    "data": "intro/energy.json"
+  },
+  {
+    "name": "energy_2",
+    "type": "text",
+    "data": "intro/energy_2.json"
+  },
+  {
+    "name": "plan",
+    "type": "text",
+    "data": "intro/plan.json"
+  },
+  {
+    "name": "plan_2",
+    "type": "text",
+    "data": "intro/plan_2.json"
+  }
+]

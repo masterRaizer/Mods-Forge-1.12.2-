@@ -1,0 +1,54 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем нужны лазеры",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Лазер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.laser",
+      "paragraph": true
+    },
+    {
+      "text": "» Сборочный стол",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.assembly",
+      "paragraph": true
+    },
+    {
+      "text": "» Сборочный верстак",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.advanced",
+      "paragraph": true
+    },
+    {
+      "text": "» Стол интеграции",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.integration",
+      "paragraph": true
+    },
+    {
+      "text": "» Микросхемы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.chips",
+      "paragraph": true
+    },
+    {
+      "text": "» Лазер напротив стола",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:silicon.laser_build",
+      "paragraph": true
+    }
+  ]
+}

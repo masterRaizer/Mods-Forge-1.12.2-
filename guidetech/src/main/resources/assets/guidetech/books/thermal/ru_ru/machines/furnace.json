@@ -1,0 +1,50 @@
+{
+  "title": "Редстоуновая печь",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:brick_block"
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "minecraft:brick_block"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine"
+  },
+  "description": [
+    {
+      "text": "Первая машина. Плавит всё, что плавит печь, и делает это быстрее."
+    }
+  ]
+}

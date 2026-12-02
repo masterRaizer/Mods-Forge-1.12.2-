@@ -1,0 +1,47 @@
+{
+  "title": "Флаксовый контроллер (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxcontroller"
+  },
+  "description": [
+    {
+      "text": "Блоки и ядра по кругу, центр пустой."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Порт реактора",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 3
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:reactor",
+    "damage": 2,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Ввод и вывод газа и жидкости. Рецепт даёт 2 штуки."
+    }
+  ]
+}

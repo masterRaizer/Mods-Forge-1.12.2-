@@ -1,0 +1,28 @@
+{
+  "title": "x2: руда в пыль",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:oreblock"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 2,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Берёт ванильные руды и руды других модов. Начни с x2: газы тут не нужны.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock"
+  }
+}

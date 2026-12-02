@@ -1,0 +1,31 @@
+{
+  "title": "Руда в слиток",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:draconium_ore"
+      },
+      {
+        "id": "draconicevolution:draconium_ore",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:draconium_ore",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Только для руды, добытой с Шёлковым касанием: так выходит один слиток, это хуже, чем пыль.",
+      "paragraph": true
+    }
+  ]
+}

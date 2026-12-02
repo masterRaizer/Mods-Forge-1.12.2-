@@ -1,0 +1,39 @@
+{
+  "title": "Логический процессор",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 18
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 20
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 22
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Контур, красная пыль, отпечатанный кремний.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Алмазная шестерня",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 25
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:gear_diamond"
+  },
+  "description": [
+    {
+      "text": "Нужна золотая шестерня и четыре алмаза. Золотая шестерня Thermal тоже подходит."
+    }
+  ]
+}

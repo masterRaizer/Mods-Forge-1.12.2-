@@ -1,0 +1,35 @@
+{
+  "title": "Самогон в чане",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:potato"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:sugar"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Вход: Вода, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Выход: Самогон, 70 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Вместо картофеля годятся яблоки или зерно.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_vat"
+  }
+}

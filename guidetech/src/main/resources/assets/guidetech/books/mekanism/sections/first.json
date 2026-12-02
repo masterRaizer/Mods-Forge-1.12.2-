@@ -1,0 +1,132 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "first/contents.json"
+  },
+  {
+    "name": "osm_smelt",
+    "type": "guidetech:machine",
+    "data": "first/osm_smelt.json"
+  },
+  {
+    "name": "casing",
+    "type": "crafting",
+    "data": "first/casing.json"
+  },
+  {
+    "name": "casing_note",
+    "type": "text",
+    "data": "first/casing_note.json"
+  },
+  {
+    "name": "enrich",
+    "type": "crafting",
+    "data": "first/enrich.json"
+  },
+  {
+    "name": "enrich_osm",
+    "type": "guidetech:machine",
+    "data": "first/enrich_osm.json"
+  },
+  {
+    "name": "infuser",
+    "type": "crafting",
+    "data": "first/infuser.json"
+  },
+  {
+    "name": "infuser_use",
+    "type": "text",
+    "data": "first/infuser_use.json"
+  },
+  {
+    "name": "enriched_alloy",
+    "type": "guidetech:machine",
+    "data": "first/enriched_alloy.json"
+  },
+  {
+    "name": "reinforced_alloy",
+    "type": "guidetech:machine",
+    "data": "first/reinforced_alloy.json"
+  },
+  {
+    "name": "atomic_alloy",
+    "type": "guidetech:machine",
+    "data": "first/atomic_alloy.json"
+  },
+  {
+    "name": "circuit0",
+    "type": "guidetech:machine",
+    "data": "first/circuit0.json"
+  },
+  {
+    "name": "circuit1",
+    "type": "crafting",
+    "data": "first/circuit1.json"
+  },
+  {
+    "name": "refined_obsidian",
+    "type": "text",
+    "data": "first/refined_obsidian.json"
+  },
+  {
+    "name": "crusher_obs",
+    "type": "guidetech:machine",
+    "data": "first/crusher_obs.json"
+  },
+  {
+    "name": "obsidian_dust",
+    "type": "guidetech:machine",
+    "data": "first/obsidian_dust.json"
+  },
+  {
+    "name": "obsidian_ingot",
+    "type": "guidetech:machine",
+    "data": "first/obsidian_ingot.json"
+  },
+  {
+    "name": "crusher",
+    "type": "crafting",
+    "data": "first/crusher.json"
+  },
+  {
+    "name": "smelter",
+    "type": "crafting",
+    "data": "first/smelter.json"
+  },
+  {
+    "name": "compressor",
+    "type": "crafting",
+    "data": "first/compressor.json"
+  },
+  {
+    "name": "combiner",
+    "type": "crafting",
+    "data": "first/combiner.json"
+  },
+  {
+    "name": "speed_upg",
+    "type": "crafting",
+    "data": "first/speed_upg.json"
+  },
+  {
+    "name": "energy_upg",
+    "type": "crafting",
+    "data": "first/energy_upg.json"
+  },
+  {
+    "name": "installer",
+    "type": "crafting",
+    "data": "first/installer.json"
+  },
+  {
+    "name": "factory",
+    "type": "crafting",
+    "data": "first/factory.json"
+  },
+  {
+    "name": "configurator",
+    "type": "crafting",
+    "data": "first/configurator.json"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "title": "Мультиметр",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 515
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 25
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:meter"
+  },
+  "description": [
+    {
+      "text": "Прибор для проверки блоков. Что именно он показывает, смотри в подсказке предмета."
+    }
+  ]
+}

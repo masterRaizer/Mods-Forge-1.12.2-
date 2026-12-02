@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "travel/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "travel/what.json"
+  },
+  {
+    "name": "anchor",
+    "type": "crafting",
+    "data": "travel/anchor.json"
+  },
+  {
+    "name": "staff",
+    "type": "crafting",
+    "data": "travel/staff.json"
+  },
+  {
+    "name": "numbers",
+    "type": "text",
+    "data": "travel/numbers.json"
+  }
+]

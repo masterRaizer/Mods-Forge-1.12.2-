@@ -1,0 +1,30 @@
+{
+  "title": "Двойной интерфейс",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:interface"
+      },
+      {
+        "id": "appliedenergistics2:fluid_interface"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ae2fc:dual_interface"
+  },
+  "description": [
+    {
+      "text": "Принимает и предметы, и жидкости."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Реакционная камера",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 1,
+        "amount": 4
+      }
+    ],
+    [
+      {
+        "id": "mekanism:compressedcarbon"
+      },
+      {
+        "id": "minecraft:coal"
+      },
+      {
+        "id": "minecraft:coal_block"
+      },
+      {
+        "id": "minecraft:coal",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 3
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanismgenerators:hohlraum"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Золотая пыль и уголь. Лежит в контроллере и поджигает синтез.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 8
+  }
+}

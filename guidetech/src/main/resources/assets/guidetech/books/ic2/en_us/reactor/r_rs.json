@@ -1,0 +1,56 @@
+{
+  "title": "Порт красного камня",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 14
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 26
+  },
+  "description": [
+    {
+      "text": "Реактор запускают и гасят сигналом: удобно для защиты по температуре."
+    }
+  ]
+}

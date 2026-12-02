@@ -1,0 +1,48 @@
+{
+  "title": "Верстак для ячеек",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:wool"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:wool"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:chest"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:cell_workbench"
+  },
+  "description": [
+    {
+      "text": "Разметка ячеек и карт."
+    }
+  ]
+}

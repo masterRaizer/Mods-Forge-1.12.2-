@@ -1,0 +1,32 @@
+{
+  "title": "Проводящее железо",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Для энергетических труб первого уровня.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Производитель RF",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "minecraft:iron_block"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "energyconverters:energy_producer_rf"
+  }
+}

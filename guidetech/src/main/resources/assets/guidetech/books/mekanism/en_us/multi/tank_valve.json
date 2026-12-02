@@ -1,0 +1,54 @@
+{
+  "title": "Динамический вентиль",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 9
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock",
+        "damage": 9
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 9
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock",
+    "damage": 11,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Окно ввода и вывода жидкости. Ставится в стенку, но не в угол или ребро."
+    }
+  ]
+}

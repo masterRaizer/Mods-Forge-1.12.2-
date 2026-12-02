@@ -1,0 +1,72 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "core/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "core/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "core/what_2.json"
+  },
+  {
+    "name": "ecore",
+    "type": "crafting",
+    "data": "core/ecore.json"
+  },
+  {
+    "name": "stab",
+    "type": "crafting",
+    "data": "core/stab.json"
+  },
+  {
+    "name": "setup",
+    "type": "text",
+    "data": "core/setup.json"
+  },
+  {
+    "name": "setup_2",
+    "type": "text",
+    "data": "core/setup_2.json"
+  },
+  {
+    "name": "stabs",
+    "type": "text",
+    "data": "core/stabs.json"
+  },
+  {
+    "name": "t1",
+    "type": "guidetech:structure",
+    "data": "core/t1.json"
+  },
+  {
+    "name": "t2",
+    "type": "guidetech:structure",
+    "data": "core/t2.json"
+  },
+  {
+    "name": "t3",
+    "type": "guidetech:structure",
+    "data": "core/t3.json"
+  },
+  {
+    "name": "tiers",
+    "type": "text",
+    "data": "core/tiers.json"
+  },
+  {
+    "name": "tiers_2",
+    "type": "text",
+    "data": "core/tiers_2.json"
+  },
+  {
+    "name": "big",
+    "type": "text",
+    "data": "core/big.json"
+  }
+]

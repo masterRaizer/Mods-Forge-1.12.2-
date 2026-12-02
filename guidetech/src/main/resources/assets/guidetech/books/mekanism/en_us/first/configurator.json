@@ -1,0 +1,48 @@
+{
+  "title": "Конфигуратор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:dye",
+        "damage": 4
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:configurator"
+  },
+  "description": [
+    {
+      "text": "ПКМ по блоку меняет режим стороны, Shift+ПКМ по машине убирает её с сохранением ячеек."
+    }
+  ]
+}

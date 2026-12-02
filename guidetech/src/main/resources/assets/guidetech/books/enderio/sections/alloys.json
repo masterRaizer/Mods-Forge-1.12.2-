@@ -1,0 +1,97 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "alloys/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "alloys/why.json"
+  },
+  {
+    "name": "why_2",
+    "type": "text",
+    "data": "alloys/why_2.json"
+  },
+  {
+    "name": "parts",
+    "type": "crafting",
+    "data": "alloys/parts.json"
+  },
+  {
+    "name": "chassis0",
+    "type": "crafting",
+    "data": "alloys/chassis0.json"
+  },
+  {
+    "name": "simple_alloy",
+    "type": "crafting",
+    "data": "alloys/simple_alloy.json"
+  },
+  {
+    "name": "chassis1",
+    "type": "crafting",
+    "data": "alloys/chassis1.json"
+  },
+  {
+    "name": "alloy_smelter",
+    "type": "crafting",
+    "data": "alloys/alloy_smelter.json"
+  },
+  {
+    "name": "first_alloys",
+    "type": "text",
+    "data": "alloys/first_alloys.json"
+  },
+  {
+    "name": "first_alloys_2",
+    "type": "text",
+    "data": "alloys/first_alloys_2.json"
+  },
+  {
+    "name": "electrical",
+    "type": "guidetech:machine",
+    "data": "alloys/electrical.json"
+  },
+  {
+    "name": "conductive",
+    "type": "guidetech:machine",
+    "data": "alloys/conductive.json"
+  },
+  {
+    "name": "energetic",
+    "type": "guidetech:machine",
+    "data": "alloys/energetic.json"
+  },
+  {
+    "name": "redstone_alloy",
+    "type": "guidetech:machine",
+    "data": "alloys/redstone_alloy.json"
+  },
+  {
+    "name": "dark",
+    "type": "guidetech:machine",
+    "data": "alloys/dark.json"
+  },
+  {
+    "name": "soularium",
+    "type": "guidetech:machine",
+    "data": "alloys/soularium.json"
+  },
+  {
+    "name": "pulsating",
+    "type": "guidetech:machine",
+    "data": "alloys/pulsating.json"
+  },
+  {
+    "name": "vibrant",
+    "type": "guidetech:machine",
+    "data": "alloys/vibrant.json"
+  },
+  {
+    "name": "end_steel",
+    "type": "guidetech:machine",
+    "data": "alloys/end_steel.json"
+  }
+]

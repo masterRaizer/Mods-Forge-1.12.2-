@@ -1,0 +1,49 @@
+{
+  "title": "Ветряной генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:te",
+        "damage": 3
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 11
+  },
+  "description": [
+    {
+      "text": "Нужен простор вокруг и высота. Мощность в игре показана в окне."
+    }
+  ]
+}

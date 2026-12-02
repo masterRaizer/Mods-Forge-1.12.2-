@@ -1,0 +1,47 @@
+{
+  "title": "Ядро Дракона",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconic_core"
+  },
+  "description": [
+    {
+      "text": "Оригинальный рецепт: слитки дракония, золото и алмаз. Нужно очень много."
+    }
+  ]
+}

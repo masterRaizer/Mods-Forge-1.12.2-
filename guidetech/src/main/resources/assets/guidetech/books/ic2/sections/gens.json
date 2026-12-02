@@ -1,0 +1,82 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "gens/contents.json"
+  },
+  {
+    "name": "gens_over",
+    "type": "text",
+    "data": "gens/gens_over.json"
+  },
+  {
+    "name": "gens_over_2",
+    "type": "text",
+    "data": "gens/gens_over_2.json"
+  },
+  {
+    "name": "geo",
+    "type": "crafting",
+    "data": "gens/geo.json"
+  },
+  {
+    "name": "geo_use",
+    "type": "text",
+    "data": "gens/geo_use.json"
+  },
+  {
+    "name": "solar",
+    "type": "crafting",
+    "data": "gens/solar.json"
+  },
+  {
+    "name": "water",
+    "type": "crafting",
+    "data": "gens/water.json"
+  },
+  {
+    "name": "wind",
+    "type": "crafting",
+    "data": "gens/wind.json"
+  },
+  {
+    "name": "semi",
+    "type": "crafting",
+    "data": "gens/semi.json"
+  },
+  {
+    "name": "stirling",
+    "type": "crafting",
+    "data": "gens/stirling.json"
+  },
+  {
+    "name": "rtg",
+    "type": "text",
+    "data": "gens/rtg.json"
+  },
+  {
+    "name": "asp",
+    "type": "text",
+    "data": "gens/asp.json"
+  },
+  {
+    "name": "asp_2",
+    "type": "text",
+    "data": "gens/asp_2.json"
+  },
+  {
+    "name": "asp1",
+    "type": "crafting",
+    "data": "gens/asp1.json"
+  },
+  {
+    "name": "asp2",
+    "type": "crafting",
+    "data": "gens/asp2.json"
+  },
+  {
+    "name": "asp_q",
+    "type": "text",
+    "data": "gens/asp_q.json"
+  }
+]

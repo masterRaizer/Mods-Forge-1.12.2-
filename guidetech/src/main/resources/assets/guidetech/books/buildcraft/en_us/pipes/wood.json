@@ -1,0 +1,48 @@
+{
+  "title": "Деревянная транспортная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_wood_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Берёт предметы из сундука или машины. Рецепт даёт 8 штук."
+    }
+  ]
+}

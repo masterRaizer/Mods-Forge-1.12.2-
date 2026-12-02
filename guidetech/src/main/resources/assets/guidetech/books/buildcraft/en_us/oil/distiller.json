@@ -1,0 +1,48 @@
+{
+  "title": "Перегонный куб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone_torch"
+      },
+      {
+        "id": "buildcraftfactory:tank"
+      },
+      {
+        "id": "minecraft:redstone_torch"
+      }
+    ],
+    [
+      {
+        "id": "buildcraftfactory:tank"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 26
+      },
+      {
+        "id": "buildcraftfactory:tank"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftfactory:distiller"
+  },
+  "description": [
+    {
+      "text": "Разделяет нефть на топливо. Нужны две цистерны, факелы красного камня и алмазная шестерня."
+    }
+  ]
+}

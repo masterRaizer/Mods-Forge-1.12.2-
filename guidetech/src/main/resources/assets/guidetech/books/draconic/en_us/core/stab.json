@@ -1,0 +1,48 @@
+{
+  "title": "Стабилизатор ядра",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "draconicevolution:particle_generator"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:particle_generator",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Нужно четыре. Без них ядро не включится."
+    }
+  ]
+}

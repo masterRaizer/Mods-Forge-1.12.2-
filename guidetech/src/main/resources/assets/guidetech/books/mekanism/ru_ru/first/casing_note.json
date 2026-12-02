@@ -1,0 +1,17 @@
+{
+  "title": "Откуда сталь",
+  "text": [
+    {
+      "text": "Стальной слиток в рецептах бывает от Thermal Foundation, IC2 или Mekanism.",
+      "paragraph": true
+    },
+    {
+      "text": "Mekanism в этой сборке сталь в своих машинах не делает (в JEI рецепта нет). Бери сталь из Thermal, IC2 или IE.",
+      "paragraph": true
+    },
+    {
+      "text": "Стекло: подходит любое, в том числе цветное.",
+      "paragraph": true
+    }
+  ]
+}

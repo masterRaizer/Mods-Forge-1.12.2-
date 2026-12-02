@@ -1,0 +1,110 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Цифровой шахтёр",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.dm_intro",
+      "paragraph": true
+    },
+    {
+      "text": "» Робит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.robit",
+      "paragraph": true
+    },
+    {
+      "text": "» Логистический сортировщик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.sorter",
+      "paragraph": true
+    },
+    {
+      "text": "» Личный сундук",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.private_chest",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро телепортации",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tp_core",
+      "paragraph": true
+    },
+    {
+      "text": "» Цифровой шахтёр",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.miner",
+      "paragraph": true
+    },
+    {
+      "text": "» Советы по шахтёру",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.dm_tips",
+      "paragraph": true
+    },
+    {
+      "text": "» Каркас телепорта",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tp_frame",
+      "paragraph": true
+    },
+    {
+      "text": "» Телепорт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.teleporter",
+      "paragraph": true
+    },
+    {
+      "text": "» Как пользоваться телепортом",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tp_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Переносной телепорт",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.port_tp",
+      "paragraph": true
+    },
+    {
+      "text": "» Квантовый запутыватель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.quantum",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактивный ранец",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.jetpack",
+      "paragraph": true
+    },
+    {
+      "text": "» Противогаз",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.gasmask",
+      "paragraph": true
+    },
+    {
+      "text": "» Атомный разборщик",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.disassembler",
+      "paragraph": true
+    }
+  ]
+}

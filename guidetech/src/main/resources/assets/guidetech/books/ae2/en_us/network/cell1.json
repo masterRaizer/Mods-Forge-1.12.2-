@@ -1,0 +1,32 @@
+{
+  "title": "Ячейка 1k",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 39
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 35
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:storage_cell_1k"
+  },
+  "description": [
+    {
+      "text": "Положи корпус и компонент в верстак."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Шесть генераторов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.overview",
+      "paragraph": true
+    },
+    {
+      "text": "» Паровой генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.steam",
+      "paragraph": true
+    },
+    {
+      "text": "» Как запустить паровой",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.steam_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо парового",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.steam_fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Магмовый генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.magmatic",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо магмового",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.magma_fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Компрессионный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.compression",
+      "paragraph": true
+    },
+    {
+      "text": "» Реагентный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.reactant",
+      "paragraph": true
+    },
+    {
+      "text": "» Пары реагентного",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.react_fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Истощающий генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.enervation",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо истощающего",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.enerv_fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Нумизматический генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.numismatic",
+      "paragraph": true
+    },
+    {
+      "text": "» Какой генератор выбрать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dynamos.picks",
+      "paragraph": true
+    }
+  ]
+}

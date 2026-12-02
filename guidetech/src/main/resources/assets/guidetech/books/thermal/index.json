@@ -1,6 +1,105 @@
 [
   {
     "name": "intro",
-    "data": "sections/intro.json"
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:machine"
+      }
+    }
+  },
+  {
+    "name": "ores",
+    "data": "sections/ores.json",
+    "icon": {
+      "item": {
+        "id": "thermalfoundation:ore"
+      }
+    }
+  },
+  {
+    "name": "machines",
+    "data": "sections/machines.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:frame"
+      }
+    }
+  },
+  {
+    "name": "alloys",
+    "data": "sections/alloys.json",
+    "icon": {
+      "item": {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      }
+    }
+  },
+  {
+    "name": "upgrades",
+    "data": "sections/upgrades.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:augment",
+        "damage": 128
+      }
+    }
+  },
+  {
+    "name": "dynamos",
+    "data": "sections/dynamos.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:dynamo"
+      }
+    }
+  },
+  {
+    "name": "storage",
+    "data": "sections/storage.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:cell"
+      }
+    }
+  },
+  {
+    "name": "ducts",
+    "data": "sections/ducts.json",
+    "icon": {
+      "item": {
+        "id": "thermaldynamics:duct_0"
+      }
+    }
+  },
+  {
+    "name": "other",
+    "data": "sections/other.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:machine",
+        "damage": 4
+      }
+    }
+  },
+  {
+    "name": "layout",
+    "data": "sections/layout.json",
+    "icon": {
+      "item": {
+        "id": "thermalexpansion:machine",
+        "damage": 1
+      }
+    }
+  },
+  {
+    "name": "tips",
+    "data": "sections/tips.json",
+    "icon": {
+      "item": {
+        "id": "thermalfoundation:wrench"
+      }
+    }
   }
 ]

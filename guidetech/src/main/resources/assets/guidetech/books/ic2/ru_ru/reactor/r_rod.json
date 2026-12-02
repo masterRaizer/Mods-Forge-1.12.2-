@@ -1,0 +1,38 @@
+{
+  "title": "Стержень с ураном",
+  "inputs": [
+    [
+      {
+        "id": "ic2:nuclear"
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 9
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "htc_reactors:single_uranium_fuel_rod"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Расход: 2 EU/t, 200 тиков",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Топливо и пустой стержень. Двойной и счетверённый - из пустых x2 и x4.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 49
+  }
+}

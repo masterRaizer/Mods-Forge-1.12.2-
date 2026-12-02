@@ -1,0 +1,48 @@
+{
+  "title": "Флакс x2",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:flux",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Колонна: флакс, редстоуновый блок, обсидиан. Получаешь 2 флакса."
+    }
+  ]
+}

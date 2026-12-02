@@ -1,0 +1,31 @@
+{
+  "title": "Уплотнитель для труб",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:dye",
+        "damage": 2
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:waterproof"
+  },
+  "description": [
+    {
+      "text": "Нужен для жидкостных труб. Подойдёт зелёный краситель."
+    }
+  ]
+}

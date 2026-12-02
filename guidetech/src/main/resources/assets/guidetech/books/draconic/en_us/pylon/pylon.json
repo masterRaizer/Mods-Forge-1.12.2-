@@ -1,0 +1,48 @@
+{
+  "title": "Энергетический пилон",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "minecraft:ender_eye"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:emerald"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:emerald"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:energy_pylon",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Выходит сразу два."
+    }
+  ]
+}

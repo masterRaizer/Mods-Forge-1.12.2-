@@ -1,0 +1,51 @@
+{
+  "title": "Энергетическая ячейка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 8
+      },
+      {
+        "id": "appliedenergistics2:material"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 8
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 8
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 8
+      },
+      {
+        "id": "appliedenergistics2:material"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:energy_cell"
+  },
+  "description": [
+    {
+      "text": "Накапливает энергию сети."
+    }
+  ]
+}
