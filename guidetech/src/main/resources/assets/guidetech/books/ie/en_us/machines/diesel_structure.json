@@ -1,0 +1,541 @@
+{
+  "size": [
+    5,
+    3,
+    3
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        0,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:metal_device1",
+      "meta": 6
+    },
+    {
+      "pos": [
+        0,
+        0,
+        1
+      ],
+      "endPos": [
+        0,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 6
+    },
+    {
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "endPos": [
+        0,
+        0,
+        2
+      ],
+      "block": "immersiveengineering:metal_device1",
+      "meta": 6
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration1",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "endPos": [
+        1,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:metal_device1",
+      "meta": 6
+    },
+    {
+      "pos": [
+        1,
+        0,
+        2
+      ],
+      "endPos": [
+        1,
+        0,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration1",
+      "meta": 1
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "endPos": [
+        2,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration1",
+      "meta": 1
+    },
+    {
+      "pos": [
+        2,
+        0,
+        1
+      ],
+      "endPos": [
+        2,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:metal_device1",
+      "meta": 6
+    },
+    {
+      "pos": [
+        2,
+        0,
+        2
+      ],
+      "endPos": [
+        2,
+        0,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration1",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        0,
+        0
+      ],
+      "endPos": [
+        3,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration1",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        0,
+        1
+      ],
+      "endPos": [
+        3,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:metal_device1",
+      "meta": 6
+    },
+    {
+      "pos": [
+        3,
+        0,
+        2
+      ],
+      "endPos": [
+        3,
+        0,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration1",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        0,
+        0
+      ],
+      "endPos": [
+        4,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        4,
+        0,
+        1
+      ],
+      "endPos": [
+        4,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        4,
+        0,
+        2
+      ],
+      "endPos": [
+        4,
+        0,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "endPos": [
+        0,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 6
+    },
+    {
+      "pos": [
+        0,
+        1,
+        1
+      ],
+      "endPos": [
+        0,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 6
+    },
+    {
+      "pos": [
+        0,
+        1,
+        2
+      ],
+      "endPos": [
+        0,
+        1,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 6
+    },
+    {
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "endPos": [
+        1,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "endPos": [
+        1,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        1,
+        1,
+        2
+      ],
+      "endPos": [
+        1,
+        1,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        2,
+        1,
+        0
+      ],
+      "endPos": [
+        2,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        2,
+        1,
+        1
+      ],
+      "endPos": [
+        2,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "endPos": [
+        2,
+        1,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 3
+    },
+    {
+      "pos": [
+        3,
+        1,
+        0
+      ],
+      "endPos": [
+        3,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        3,
+        1,
+        1
+      ],
+      "endPos": [
+        3,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        3,
+        1,
+        2
+      ],
+      "endPos": [
+        3,
+        1,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        4,
+        1,
+        0
+      ],
+      "endPos": [
+        4,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        4,
+        1,
+        1
+      ],
+      "endPos": [
+        4,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        4,
+        1,
+        2
+      ],
+      "endPos": [
+        4,
+        1,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        1,
+        2,
+        1
+      ],
+      "endPos": [
+        1,
+        2,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "endPos": [
+        2,
+        2,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        2,
+        2,
+        1
+      ],
+      "endPos": [
+        2,
+        2,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        2,
+        2,
+        2
+      ],
+      "endPos": [
+        2,
+        2,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        3,
+        2,
+        1
+      ],
+      "endPos": [
+        3,
+        2,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": [
+        4,
+        2,
+        0
+      ],
+      "endPos": [
+        4,
+        2,
+        0
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        4,
+        2,
+        1
+      ],
+      "endPos": [
+        4,
+        2,
+        1
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    },
+    {
+      "pos": [
+        4,
+        2,
+        2
+      ],
+      "endPos": [
+        4,
+        2,
+        2
+      ],
+      "block": "immersiveengineering:metal_decoration0",
+      "meta": 7
+    }
+  ]
+}

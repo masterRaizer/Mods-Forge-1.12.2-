@@ -1,0 +1,62 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "wires/contents.json"
+  },
+  {
+    "name": "how",
+    "type": "text",
+    "data": "wires/how.json"
+  },
+  {
+    "name": "how_2",
+    "type": "text",
+    "data": "wires/how_2.json"
+  },
+  {
+    "name": "numbers",
+    "type": "text",
+    "data": "wires/numbers.json"
+  },
+  {
+    "name": "numbers_2",
+    "type": "text",
+    "data": "wires/numbers_2.json"
+  },
+  {
+    "name": "lv_coil",
+    "type": "crafting",
+    "data": "wires/lv_coil.json"
+  },
+  {
+    "name": "lv_conn",
+    "type": "crafting",
+    "data": "wires/lv_conn.json"
+  },
+  {
+    "name": "lv_relay",
+    "type": "crafting",
+    "data": "wires/lv_relay.json"
+  },
+  {
+    "name": "transformer",
+    "type": "crafting",
+    "data": "wires/transformer.json"
+  },
+  {
+    "name": "capacitors",
+    "type": "text",
+    "data": "wires/capacitors.json"
+  },
+  {
+    "name": "capacitors_2",
+    "type": "text",
+    "data": "wires/capacitors_2.json"
+  },
+  {
+    "name": "cap_lv",
+    "type": "crafting",
+    "data": "wires/cap_lv.json"
+  }
+]

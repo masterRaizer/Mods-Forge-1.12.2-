@@ -1,0 +1,31 @@
+{
+  "title": "Кусачки",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:tool",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Снимают провода с коннекторов (ПКМ по проводу)."
+    }
+  ]
+}

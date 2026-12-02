@@ -1,6 +1,48 @@
 [
   {
     "name": "intro",
-    "data": "sections/intro.json"
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:tool"
+      }
+    }
+  },
+  {
+    "name": "first",
+    "data": "sections/first.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:tool"
+      }
+    }
+  },
+  {
+    "name": "coke",
+    "data": "sections/coke.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:stone_decoration"
+      }
+    }
+  },
+  {
+    "name": "wires",
+    "data": "sections/wires.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:wirecoil"
+      }
+    }
+  },
+  {
+    "name": "machines",
+    "data": "sections/machines.json",
+    "icon": {
+      "item": {
+        "id": "immersiveengineering:metal_decoration0",
+        "damage": 5
+      }
+    }
   }
 ]

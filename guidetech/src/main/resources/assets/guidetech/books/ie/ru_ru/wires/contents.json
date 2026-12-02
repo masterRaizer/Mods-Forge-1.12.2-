@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Как устроена сеть",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.how",
+      "paragraph": true
+    },
+    {
+      "text": "» Цифры этой сборки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.numbers",
+      "paragraph": true
+    },
+    {
+      "text": "» Моток медного провода",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.lv_coil",
+      "paragraph": true
+    },
+    {
+      "text": "» Коннектор LV",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.lv_conn",
+      "paragraph": true
+    },
+    {
+      "text": "» Реле LV",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.lv_relay",
+      "paragraph": true
+    },
+    {
+      "text": "» Трансформатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.transformer",
+      "paragraph": true
+    },
+    {
+      "text": "» Конденсаторы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.capacitors",
+      "paragraph": true
+    },
+    {
+      "text": "» Конденсатор LV",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wires.cap_lv",
+      "paragraph": true
+    }
+  ]
+}

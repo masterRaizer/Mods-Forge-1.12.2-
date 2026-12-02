@@ -1,0 +1,29 @@
+{
+  "title": "Цифры этой сборки",
+  "text": [
+    {
+      "text": "Провод, RF/t и длина",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "LV медный: 2048 RF/t, до 16 блоков.",
+      "paragraph": true
+    },
+    {
+      "text": "MV электрумовый: 8192 RF/t, до 16 блоков.",
+      "paragraph": true
+    },
+    {
+      "text": "HV стальной: 32768 RF/t, до 32 блоков.",
+      "paragraph": true
+    },
+    {
+      "text": "Коннектор принимает, RF/t",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    }
+  ]
+}

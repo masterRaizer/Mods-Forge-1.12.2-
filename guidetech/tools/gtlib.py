@@ -169,6 +169,19 @@ def item(spec, amount=1):
     return d
 
 
+def bucket(fluid):
+    """a Forge universal bucket filled with `fluid` (crafting cells of forge:bucketfilled have no NBT in the dump)"""
+    if fluid not in FLUIDS:
+        raise SystemExit('unknown fluid: ' + fluid)
+    return {'id': 'forge:bucketfilled', 'nbt': {'FluidName': fluid, 'Amount': 1000}}
+
+
+def _cell(spec):
+    if spec == 'forge:bucketfilled@0':
+        raise SystemExit('a filled bucket needs subst={"forge:bucketfilled@0": g.bucket("fluid")}')
+    return item(spec)
+
+
 def t(text, **kw):
     d = {'text': text}
     d.update(kw)
@@ -216,8 +229,7 @@ def ie_multiblock(name):
     layers, cur, found = [], None, False
     with open(path, encoding='utf-8') as f:
         for line in f:
-            line = line.rstrip('
-')
+            line = line.rstrip('\n')
             if line.startswith('## '):
                 if found:
                     break
@@ -242,6 +254,23 @@ def ie_multiblock(name):
                 bid, meta = cell.split('@')
                 blocks.append(block((x, y, z), (x, y, z), bid, int(meta)))
     return blocks, (sx, len(layers), sz)
+
+
+def ie_materials(name):
+    """'27 x Кирпич коксовой печи, ...' - the 'total:' line of an IE multiblock in the dump"""
+    found = False
+    with open(os.path.join(DUMP, 'multiblocks_ie.txt'), encoding='utf-8') as f:
+        for line in f:
+            if line.startswith('## '):
+                found = line.split()[1] == name
+            elif found and line.startswith('total:'):
+                out = []
+                for part in line[6:].strip().split(' | '):
+                    m = re.match(r'(\S+?)(?: x(\d+))? \((.*)\)$', part.strip())
+                    if m:
+                        out.append('%s x %s' % (m.group(2) or '1', m.group(3)))
+                return ', '.join(out)
+    raise SystemExit('no IE multiblock ' + name)
 
 # --------------------------------------------------------------------------- pages and sections
 
@@ -283,10 +312,12 @@ class Section(object):
             self._add(n, 'text', {'title': tt, 'text': chunk})
         return self
 
-    def crafting(self, pname, output, title, desc=None, which=0, has=None, uid='minecraft.crafting'):
-        """a crafting-table recipe from the dump (JEI category minecraft.crafting)"""
+    def crafting(self, pname, output, title, desc=None, which=0, has=None, uid='minecraft.crafting', subst=None):
+        """a crafting-table recipe from the dump (JEI category minecraft.crafting);
+        subst = {'id@meta': item dict} replaces cells, e.g. {'forge:bucketfilled@0': g.bucket('creosote')}"""
         r = find(uid, output, which, has)
         ings = [s.first() or '-' for s in r.inputs]
+        subst = subst or {}
         if r.shape:
             w, hgt = r.shape
         else:
@@ -297,7 +328,7 @@ class Section(object):
         rows = [r_ + ['-'] * (size - len(r_)) for r_ in rows] + [['-'] * size] * (size - hgt)
         count = r.outputs[0].stacks[0][1]
         page = {'title': title, 'grid_size': 'small' if size == 2 else 'large',
-                'grid': [[item(c) for c in row] for row in rows],
+                'grid': [[subst[c] if c in subst else _cell(c) for c in row] for row in rows],
                 'result': item(r.outputs[0].first(), count)}
         if desc:
             # under a 3x3 grid only three lines fit above the page number

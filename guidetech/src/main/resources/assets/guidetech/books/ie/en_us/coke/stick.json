@@ -1,0 +1,26 @@
+{
+  "title": "Обработанная палка",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:material",
+    "amount": 4
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Прочная ткань",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 4
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:material",
+    "damage": 5
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "first/contents.json"
+  },
+  {
+    "name": "hammer",
+    "type": "crafting",
+    "data": "first/hammer.json"
+  },
+  {
+    "name": "hammer_use",
+    "type": "text",
+    "data": "first/hammer_use.json"
+  },
+  {
+    "name": "hammer_use_2",
+    "type": "text",
+    "data": "first/hammer_use_2.json"
+  },
+  {
+    "name": "plate",
+    "type": "crafting",
+    "data": "first/plate.json"
+  },
+  {
+    "name": "cutters",
+    "type": "crafting",
+    "data": "first/cutters.json"
+  },
+  {
+    "name": "hemp",
+    "type": "text",
+    "data": "first/hemp.json"
+  },
+  {
+    "name": "fabric",
+    "type": "crafting",
+    "data": "first/fabric.json"
+  }
+]

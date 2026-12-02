@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "machines/contents.json"
+  },
+  {
+    "name": "crusher",
+    "type": "structure",
+    "data": "machines/crusher.json"
+  },
+  {
+    "name": "crusher_text",
+    "type": "text",
+    "data": "machines/crusher_text.json"
+  },
+  {
+    "name": "diesel",
+    "type": "structure",
+    "data": "machines/diesel.json"
+  },
+  {
+    "name": "diesel_text",
+    "type": "text",
+    "data": "machines/diesel_text.json"
+  }
+]

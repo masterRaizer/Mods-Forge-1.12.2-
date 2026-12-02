@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "coke/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "coke/why.json"
+  },
+  {
+    "name": "brick",
+    "type": "crafting",
+    "data": "coke/brick.json"
+  },
+  {
+    "name": "build",
+    "type": "structure",
+    "data": "coke/build.json"
+  },
+  {
+    "name": "coke",
+    "type": "guidetech:machine",
+    "data": "coke/coke.json"
+  },
+  {
+    "name": "charcoal",
+    "type": "guidetech:machine",
+    "data": "coke/charcoal.json"
+  },
+  {
+    "name": "creosote",
+    "type": "text",
+    "data": "coke/creosote.json"
+  },
+  {
+    "name": "treated",
+    "type": "crafting",
+    "data": "coke/treated.json"
+  },
+  {
+    "name": "stick",
+    "type": "crafting",
+    "data": "coke/stick.json"
+  }
+]

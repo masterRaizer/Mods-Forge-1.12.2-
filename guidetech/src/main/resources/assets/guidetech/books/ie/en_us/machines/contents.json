@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.crusher",
+      "paragraph": true
+    },
+    {
+      "text": "» Дробитель: зачем",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.crusher_text",
+      "paragraph": true
+    },
+    {
+      "text": "» Дизельный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.diesel",
+      "paragraph": true
+    },
+    {
+      "text": "» Дизель: 4096 RF/t",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.diesel_text",
+      "paragraph": true
+    }
+  ]
+}

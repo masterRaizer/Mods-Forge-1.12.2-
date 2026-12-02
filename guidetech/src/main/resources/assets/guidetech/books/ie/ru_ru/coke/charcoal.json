@@ -1,0 +1,29 @@
+{
+  "title": "Древесный уголь",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:log"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:coal",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Выход: Креозот, 250 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Бревно даёт древесный уголь и немного креозота. Удобно, если угля мало.",
+      "paragraph": true
+    }
+  ]
+}
