@@ -15,6 +15,16 @@
     "data": "units/welcome_2.json"
   },
   {
+    "name": "books",
+    "type": "text",
+    "data": "units/books.json"
+  },
+  {
+    "name": "books_2",
+    "type": "text",
+    "data": "units/books_2.json"
+  },
+  {
     "name": "what",
     "type": "text",
     "data": "units/what.json"

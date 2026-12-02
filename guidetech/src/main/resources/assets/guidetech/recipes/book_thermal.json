@@ -1,0 +1,22 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "thermalfoundation"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "thermalfoundation:material",
+   "data": 512
+  }
+ ],
+ "result": {
+  "item": "guidetech:guide",
+  "data": 3
+ }
+}

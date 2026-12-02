@@ -1,0 +1,22 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "mekanism:ingot",
+   "data": 1
+  }
+ ],
+ "result": {
+  "item": "guidetech:guide",
+  "data": 2
+ }
+}

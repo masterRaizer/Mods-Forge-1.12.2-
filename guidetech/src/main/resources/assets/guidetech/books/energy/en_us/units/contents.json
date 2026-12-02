@@ -9,6 +9,13 @@
       "paragraph": true
     },
     {
+      "text": "» Как получить книги",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:units.books",
+      "paragraph": true
+    },
+    {
       "text": "» Какие бывают единицы",
       "color": "blue",
       "underlined": true,

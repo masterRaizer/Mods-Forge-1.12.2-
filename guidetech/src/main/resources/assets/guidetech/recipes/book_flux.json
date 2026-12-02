@@ -1,0 +1,22 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "fluxnetworks"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "fluxnetworks:flux",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "guidetech:guide",
+  "data": 10
+ }
+}
