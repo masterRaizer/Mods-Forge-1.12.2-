@@ -1,0 +1,24 @@
+{
+  "title": "Materialis (3)",
+  "text": [
+    {
+      "text": "Расплав красного золота",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное золото: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Крови: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 1 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

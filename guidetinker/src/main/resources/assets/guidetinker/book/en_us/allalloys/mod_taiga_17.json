@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (17)",
+  "text": [
+    {
+      "text": "Расплав нуклеума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав прокси: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав абиссума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав осрама: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 3 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

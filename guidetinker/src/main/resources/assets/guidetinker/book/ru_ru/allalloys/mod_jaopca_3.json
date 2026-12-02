@@ -1,0 +1,24 @@
+{
+  "title": "JAOPCA (3)",
+  "text": [
+    {
+      "text": "Расплав %s",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав %s: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав %s: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

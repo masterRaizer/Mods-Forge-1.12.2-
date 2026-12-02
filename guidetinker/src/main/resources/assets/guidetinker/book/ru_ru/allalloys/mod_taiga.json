@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA",
+  "text": [
+    {
+      "text": "Расплав адаманта",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав вибрания: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав соляриума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав иокса: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 3 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

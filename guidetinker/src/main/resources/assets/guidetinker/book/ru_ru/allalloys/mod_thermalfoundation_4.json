@@ -1,0 +1,24 @@
+{
+  "title": "Thermal Foundation (4)",
+  "text": [
+    {
+      "text": "Расплавленный константан",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный никель: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Ender IO (сплавы для Tinkers) (3)",
+  "text": [
+    {
+      "text": "Расплавленное пульсирующее железо",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное железо: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Резонирующий эндериум: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 72 мВ (½ сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

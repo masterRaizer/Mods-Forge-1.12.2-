@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (9)",
+  "text": [
+    {
+      "text": "Руда овиума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "• Верхний мир: одиночные блоки вместо диорита, высота 0-96, до 8 на чанк. (TAIGA.cfg Ovium=8)",
+      "paragraph": true
+    }
+  ]
+}

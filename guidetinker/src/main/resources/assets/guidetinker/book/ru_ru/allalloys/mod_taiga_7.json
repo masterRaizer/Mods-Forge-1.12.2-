@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (7)",
+  "text": [
+    {
+      "text": "Расплав имперомита",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав дуранита: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав прометия: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав абиссума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

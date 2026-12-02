@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (14)",
+  "text": [
+    {
+      "text": "Руда валирия",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Валирий",
+      "paragraph": true
+    },
+    {
+      "text": "• Ад, высота 0-128, в незераке: 10 жил на чанк по 2-3 блока. (TAIGA.cfg Valyrium=10)",
+      "paragraph": true
+    }
+  ]
+}

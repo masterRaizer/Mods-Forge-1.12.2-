@@ -1,0 +1,47 @@
+{
+  "title": "Все сплавы сборки (2)",
+  "text": [
+    {
+      "text": "» MoarTinkers (1)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_moartinkers",
+      "paragraph": true
+    },
+    {
+      "text": "» TAIGA (28)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_taiga",
+      "paragraph": true
+    },
+    {
+      "text": "» Thermal Foundation (15)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_thermalfoundation",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers Reforged (2)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_tinkers_reforged",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers' Backports (8)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_tinkersbackports",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers' Complement (1)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_tcomplement",
+      "paragraph": true
+    }
+  ]
+}

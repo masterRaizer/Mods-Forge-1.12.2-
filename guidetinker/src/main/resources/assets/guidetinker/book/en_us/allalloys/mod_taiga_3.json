@@ -1,0 +1,24 @@
+{
+  "title": "TAIGA (3)",
+  "text": [
+    {
+      "text": "Расплав виолия",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав аурориума: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный ардит: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

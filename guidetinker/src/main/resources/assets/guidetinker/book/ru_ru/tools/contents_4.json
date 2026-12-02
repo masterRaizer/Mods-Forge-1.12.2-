@@ -16,6 +16,27 @@
       "paragraph": true
     },
     {
+      "text": "» Дубина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkers_reforged_club",
+      "paragraph": true
+    },
+    {
+      "text": "» Двуручный меч",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkers_reforged_greatsword",
+      "paragraph": true
+    },
+    {
+      "text": "» Хопеш",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkers_reforged_khopesh",
+      "paragraph": true
+    },
+    {
       "text": "» Бумстик",
       "color": "blue",
       "underlined": true,
@@ -27,27 +48,6 @@
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:tools.tinkersarsenal_boomstick_shot",
-      "paragraph": true
-    },
-    {
-      "text": "» Ножницы Тинкерса",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersarsenal_toolshears",
-      "paragraph": true
-    },
-    {
-      "text": "» Кинжал",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_dagger",
-      "paragraph": true
-    },
-    {
-      "text": "» Абордажная сабля",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_cutlass",
       "paragraph": true
     }
   ]

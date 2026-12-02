@@ -127,5 +127,25 @@
       }
     },
     "data": "sections/addons.json"
+  },
+  {
+    "name": "allalloys",
+    "icon": {
+      "item": {
+        "id": "tconstruct:ingots",
+        "damage": 4
+      }
+    },
+    "data": "sections/allalloys.json"
+  },
+  {
+    "name": "allores",
+    "icon": {
+      "item": {
+        "id": "tconstruct:ore",
+        "damage": 1
+      }
+    },
+    "data": "sections/allores.json"
   }
 ]

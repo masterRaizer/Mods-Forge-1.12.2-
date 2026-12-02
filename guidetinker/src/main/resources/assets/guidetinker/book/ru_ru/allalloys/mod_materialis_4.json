@@ -1,0 +1,28 @@
+{
+  "title": "Materialis (4)",
+  "text": [
+    {
+      "text": "Расплав покефенния",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный кобальт: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное железо: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Крови: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

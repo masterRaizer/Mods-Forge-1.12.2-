@@ -1,0 +1,37 @@
+{
+  "title": "Все сплавы сборки",
+  "text": [
+    {
+      "text": "Все сплавы, которые плавильня знает прямо сейчас, по модам. Пропорции - за один раз: плавильня повторяет сплав, пока хватает жидкостей.",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers' Construct (11)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_tconstruct",
+      "paragraph": true
+    },
+    {
+      "text": "» Ender IO (сплавы для Tinkers) (5)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_enderiointegrationtic",
+      "paragraph": true
+    },
+    {
+      "text": "» JAOPCA (3)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_jaopca",
+      "paragraph": true
+    },
+    {
+      "text": "» Materialis (5)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.mod_materialis",
+      "paragraph": true
+    }
+  ]
+}

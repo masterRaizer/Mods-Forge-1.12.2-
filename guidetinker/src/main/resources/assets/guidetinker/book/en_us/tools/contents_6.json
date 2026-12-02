@@ -2,6 +2,27 @@
   "title": "Инструменты (6)",
   "text": [
     {
+      "text": "» Метательный топор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_throwing_axe",
+      "paragraph": true
+    },
+    {
+      "text": "» Удочка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_fishing_rod",
+      "paragraph": true
+    },
+    {
+      "text": "» Боевая кирка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_war_pick",
+      "paragraph": true
+    },
+    {
       "text": "» Топор минотавра",
       "color": "blue",
       "underlined": true,
@@ -27,27 +48,6 @@
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:tools.tinkersbackports_throwing_knife",
-      "paragraph": true
-    },
-    {
-      "text": "» Щит путешественника",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_travelers_shield",
-      "paragraph": true
-    },
-    {
-      "text": "» Латный щит",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_plate_shield",
-      "paragraph": true
-    },
-    {
-      "text": "» Долото",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_chisel",
       "paragraph": true
     }
   ]

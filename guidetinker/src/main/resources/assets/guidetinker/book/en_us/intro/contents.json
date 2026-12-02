@@ -21,6 +21,34 @@
       "underlined": true,
       "action": "go-to-page-rtn:intro.units",
       "paragraph": true
+    },
+    {
+      "text": "» Пюпитр для книги",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.lectern",
+      "paragraph": true
+    },
+    {
+      "text": "» Рецепт пюпитра",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.lectern_recipe",
+      "paragraph": true
+    },
+    {
+      "text": "» Все сплавы сборки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.contents",
+      "paragraph": true
+    },
+    {
+      "text": "» Все руды сборки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allores.contents",
+      "paragraph": true
     }
   ]
 }

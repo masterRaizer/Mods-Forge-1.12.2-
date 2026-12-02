@@ -1,0 +1,24 @@
+{
+  "title": "Tinkers' Backports",
+  "text": [
+    {
+      "text": "Расплавленная аметистовая бронза",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный аметист: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 1 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

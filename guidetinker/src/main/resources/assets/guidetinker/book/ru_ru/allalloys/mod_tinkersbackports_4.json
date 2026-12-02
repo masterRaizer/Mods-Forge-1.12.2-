@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Backports (4)",
+  "text": [
+    {
+      "text": "Расплавленная слизневая сталь",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное железо: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Жидкая синяя слизь: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Обожженный камень: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Thermal Foundation (15)",
+  "text": [
+    {
+      "text": "Расплавленный эндериум",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный свинец: 108 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленная платина: 36 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Резонирующий эндериум: 250 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (10)",
+  "text": [
+    {
+      "text": "Расплав ирдина",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав уру: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав валирия: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав осрама: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 3 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

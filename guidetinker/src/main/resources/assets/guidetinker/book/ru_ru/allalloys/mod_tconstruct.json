@@ -1,0 +1,24 @@
+{
+  "title": "Tinkers' Construct",
+  "text": [
+    {
+      "text": "Расплавленная алюминиевая латунь",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный алюминий: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 4 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

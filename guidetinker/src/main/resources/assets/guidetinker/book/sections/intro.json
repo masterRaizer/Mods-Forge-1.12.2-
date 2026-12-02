@@ -38,5 +38,20 @@
     "name": "units_2",
     "type": "text",
     "data": "intro/units_2.json"
+  },
+  {
+    "name": "lectern",
+    "type": "text",
+    "data": "intro/lectern.json"
+  },
+  {
+    "name": "lectern_2",
+    "type": "text",
+    "data": "intro/lectern_2.json"
+  },
+  {
+    "name": "lectern_recipe",
+    "type": "crafting",
+    "data": "intro/lectern_recipe.json"
   }
 ]

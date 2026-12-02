@@ -1,0 +1,87 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "allores/contents.json"
+  },
+  {
+    "name": "mod_tconstruct",
+    "type": "text",
+    "data": "allores/mod_tconstruct.json"
+  },
+  {
+    "name": "mod_taiga",
+    "type": "text",
+    "data": "allores/mod_taiga.json"
+  },
+  {
+    "name": "mod_taiga_2",
+    "type": "text",
+    "data": "allores/mod_taiga_2.json"
+  },
+  {
+    "name": "mod_taiga_3",
+    "type": "text",
+    "data": "allores/mod_taiga_3.json"
+  },
+  {
+    "name": "mod_taiga_4",
+    "type": "text",
+    "data": "allores/mod_taiga_4.json"
+  },
+  {
+    "name": "mod_taiga_5",
+    "type": "text",
+    "data": "allores/mod_taiga_5.json"
+  },
+  {
+    "name": "mod_taiga_6",
+    "type": "text",
+    "data": "allores/mod_taiga_6.json"
+  },
+  {
+    "name": "mod_taiga_7",
+    "type": "text",
+    "data": "allores/mod_taiga_7.json"
+  },
+  {
+    "name": "mod_taiga_8",
+    "type": "text",
+    "data": "allores/mod_taiga_8.json"
+  },
+  {
+    "name": "mod_taiga_9",
+    "type": "text",
+    "data": "allores/mod_taiga_9.json"
+  },
+  {
+    "name": "mod_taiga_10",
+    "type": "text",
+    "data": "allores/mod_taiga_10.json"
+  },
+  {
+    "name": "mod_taiga_11",
+    "type": "text",
+    "data": "allores/mod_taiga_11.json"
+  },
+  {
+    "name": "mod_taiga_12",
+    "type": "text",
+    "data": "allores/mod_taiga_12.json"
+  },
+  {
+    "name": "mod_taiga_13",
+    "type": "text",
+    "data": "allores/mod_taiga_13.json"
+  },
+  {
+    "name": "mod_taiga_14",
+    "type": "text",
+    "data": "allores/mod_taiga_14.json"
+  },
+  {
+    "name": "mod_taiga_15",
+    "type": "text",
+    "data": "allores/mod_taiga_15.json"
+  }
+]

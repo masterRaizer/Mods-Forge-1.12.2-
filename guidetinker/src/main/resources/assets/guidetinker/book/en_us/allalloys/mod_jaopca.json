@@ -1,0 +1,24 @@
+{
+  "title": "JAOPCA",
+  "text": [
+    {
+      "text": "Расплав %s",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав вибрания: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав %s: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

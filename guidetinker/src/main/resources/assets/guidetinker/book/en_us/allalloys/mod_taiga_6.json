@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (6)",
+  "text": [
+    {
+      "text": "Расплав игнитца",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный ардит: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав терракса: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав осрама: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

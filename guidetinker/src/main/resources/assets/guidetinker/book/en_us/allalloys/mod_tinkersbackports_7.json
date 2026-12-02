@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Backports (7)",
+  "text": [
+    {
+      "text": "Расплавленный никросил",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный никель: 144 мВ (1 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный изумруд: 333 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный кварц: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "= 288 мВ (2 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

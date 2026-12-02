@@ -1,0 +1,12 @@
+{
+  "tool": "chisel",
+  "text": [
+    {
+      "text": "Долото (Tinkers' Complement): меняет вид блоков (как Chisel)."
+    }
+  ],
+  "properties": [
+    "Рукоять",
+    "Головка долота"
+  ]
+}

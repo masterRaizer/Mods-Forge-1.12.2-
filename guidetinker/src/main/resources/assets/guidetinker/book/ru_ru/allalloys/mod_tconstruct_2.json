@@ -1,0 +1,24 @@
+{
+  "title": "Tinkers' Construct (2)",
+  "text": [
+    {
+      "text": "Расплавленная бронза",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное олово: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 4 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

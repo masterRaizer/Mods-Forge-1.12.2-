@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (11)",
+  "text": [
+    {
+      "text": "Руда прометия",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Дуранит",
+      "paragraph": true
+    },
+    {
+      "text": "• Ад, высота 0-32, в незераке: 18 жил на чанк по 2-3 блока. (TAIGA.cfg Prometheum=18)",
+      "paragraph": true
+    }
+  ]
+}

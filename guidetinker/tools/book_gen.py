@@ -514,7 +514,11 @@ TOOLS = {
     'tconstruct:bolt': ('Болты для арбалета.', ['2 сердечника болта, оперение']),
     'tconstruct:shuriken': ('Сюрикены: метательные звёздочки.', ['4 лезвия ножа']),
     'tinkers_reforged:gladius': ('Гладиус (Tinkers Reforged): быстрый короткий меч.', ['Рукоять, клинок, связка']),
-    'tinkers_reforged:lightsword': ('Световой меч (Tinkers Reforged).', ['Рукоять, световой клинок, широкая гарда']),
+    'tinkers_reforged:club': ('Дубина (Tinkers Reforged): тяжёлое дробящее оружие.', ['Прочная рукоять, голова дубины']),
+    'tinkers_reforged:greatsword': ('Двуручный меч (Tinkers Reforged): медленный, но мощный.', ['Рукоять, большой клинок, широкая гарда']),
+    'tinkers_reforged:khopesh': ('Хопеш (Tinkers Reforged): изогнутый меч.', ['Рукоять, изогнутый клинок, крестовая гарда']),
+    'tcomplement:chisel': ('Долото (Tinkers\' Complement): меняет вид блоков (как Chisel).', ['Рукоять, головка долота']),
+    'tinkers_reforged:lightsword':('Световой меч (Tinkers Reforged).', ['Рукоять, световой клинок, широкая гарда']),
     'tinkersarsenal:boomstick': ('Бумстик (Tinkers\' Arsenal): ружьё со штыком.', ['Приклад, ствол, штык', 'Стреляет зарядами бумстика']),
     'tinkersarsenal:boomstick_shot': ('Заряды для бумстика.', ['Пуля, гильза']),
     'tinkersarsenal:toolshears': ('Ножницы Тинкерса: стрижка, листва, паутина.', ['Связка, лезвие ножа']),
@@ -737,13 +741,21 @@ MOD_NAMES = {
     'thermalfoundation': 'Thermal Foundation', 'modernbackports': 'Modern Backports', 'enderio': 'Ender IO',
     'mekanism': 'Mekanism', 'immersiveengineering': 'Immersive Engineering', 'ic2': 'IndustrialCraft 2',
     'draconicevolution': 'Draconic Evolution', 'plustic': 'PlusTiC',
+    'enderiointegrationtic': 'Ender IO (сплавы для Tinkers)', 'jaopca': 'JAOPCA',
+}
+# fluids whose mods ship no Russian name (the pack's lang files have only English for them)
+FLUID_RU = {
+    'electrumflux': 'Расплав флюкс-электрума', 'amethyst': 'Расплавленный аметист', 'lavium': 'Расплав лавиума',
+    'qivium': 'Расплав кивиума', 'milk_chocolate': 'Молочный шоколад', 'dark_chocolate': 'Тёмный шоколад',
+    'chocolate_liquor': 'Какао-масса',
 }
 FLUIDS = DUMP.get('fluids', {})
 
 
 def fluid_name(fid):
     f = FLUIDS.get(fid, {})
-    return tr(f.get('unloc'), f.get('name') or fid)
+    name = tr(f.get('unloc'), f.get('name') or fid)
+    return FLUID_RU.get(fid, name) if not re.search('[А-Яа-яЁё]', name) else name
 
 
 def fluid_mod(fid):
@@ -780,7 +792,7 @@ if DUMP.get('alloys'):
                 parts.append(p('• %s: %s' % (fluid_name(i['fluid']), amount(i['amount']))))
             parts.append(p('= %s' % amount(a['result']['amount']), italic=True))
         key = 'mod_' + re.sub(r'[^a-z0-9_]', '_', mod)
-        S.append((key, 'text', text_page(mod_title(mod), *parts)))
+        S.append((key, 'text', dict(text_page(mod_title(mod), *parts), keep_blocks=True)))
         entries.append(('%s (%d)' % (mod_title(mod), len(groups[mod])), 'allalloys.' + key))
     toc(S, 'Все сплавы сборки', entries,
         'Все сплавы, которые плавильня знает прямо сейчас, по модам. Пропорции - за один раз: плавильня '
@@ -788,10 +800,57 @@ if DUMP.get('alloys'):
 
 # --------------------------------------------------------------------------- 16. Все руды (из дампа)
 LEVEL_RU = {0: 'Камень', 1: 'Железо', 2: 'Алмаз', 3: 'Обсидиан', 4: 'Кобальт'}
+# TAIGA registers its levels by lang key only (harvestlevel.<metal>, English text in the lang file)
+LEVEL_KEY_RU = {'harvestlevel.duranite': 'Дуранит', 'harvestlevel.valyrium': 'Валирий',
+                'harvestlevel.vibranium': 'Вибраний'}
 # Where TAIGA's ores generate: filled from TAIGA's own world generator (decompiled jar of the pack) and
 # config/TAIGA.cfg. key = ore name in the block id (taiga:<key>_ore); value = short Russian text.
-TAIGA_WHERE = {
+# Read from taiga-1.12.2-1.3.4-nocascade (world.WorldGen + util.Generator). {N} = the count from TAIGA.cfg
+# (category ore_gen, key in brackets); TAIGA itself falls back to its default when a value is outside 0..100.
+TAIGA_WHERE_SRC = {
+    'tiberium': ('Tiberium', 15, 'Ад, высота 32-128, в незераке: {N} жил на чанк по 10-34 блока.'),
+    'prometheum': ('Prometheum', 18, 'Ад, высота 0-32, в незераке: {N} жил на чанк по 2-3 блока.'),
+    'valyrium': ('Valyrium', 10, 'Ад, высота 0-128, в незераке: {N} жил на чанк по 2-3 блока.'),
+    'osram': ('Osram', 1, 'Ад: заменяет верхний блок лавы ниже высоты 64; {N} попыток на чанк, '
+                          'срабатывают в 15% чанков.'),
+    'duranite': ('Duranite', 1, 'Верхний мир: ядро метеоритов - шар из метеоритного камня радиусом 1-5, '
+                                'утоплен в землю или камень, высота 16-112; {N} попыток на чанк с шансом 6%.'),
+    'eezo': ('Eezo', 3, 'Верхний мир: верхний слой бедрока (высота 0-10), до {N} блоков на чанк.'),
+    'karmesine': ('Karmesine', 8, 'Верхний мир: одиночные блоки вместо андезита, высота 0-96, до {N} на чанк.'),
+    'ovium': ('Ovium', 8, 'Верхний мир: одиночные блоки вместо диорита, высота 0-96, до {N} на чанк.'),
+    'jauxum': ('Jauxum', 8, 'Верхний мир: одиночные блоки вместо гранита, высота 0-96, до {N} на чанк.'),
+    'vibranium': ('Vibranium', 8, 'Верхний мир, высота 0-64, в камне: {N} жил на чанк по 2-5 блоков, только в '
+                                  'биомах пустыня, холмы пустыни, горы, край гор, горы с лесом. Плюс в любом '
+                                  'биоме с шансом 15% одна жила 1-4 блока на высоте 0-128.'),
+    'dilithium': ('Dilithium', 12, 'Верхний мир, высота 0-64, в камне: {N} жил на чанк по 2-7 блоков, только в '
+                                   'биомах пустыня, холмы пустыни, пустыня M, океан, глубокий океан, '
+                                   'замёрзший океан, пляж.'),
+    'uru': ('Uru', 1, 'Энд: висящие в пустоте кубы обсидиорита (до 7x7x7) с ядром из уру, высота 0-96; '
+                      '{N} попыток на чанк с шансом 2%.'),
+    'aurorium': ('Aurorium', 10, 'Энд, высота 32-48, в эндерняке: {N} жил на чанк по 2-3 блока.'),
+    'palladium': ('Palladium', 10, 'Энд, высота 48-64, в эндерняке: {N} жил на чанк по 2-3 блока.'),
+    'abyssum': ('Abyssum', 4, 'Энд: низ островов (ниже высоты 64), 0-3 блока вглубь от нижней стороны; '
+                              'до {N} блоков на чанк.'),
 }
+
+
+def taiga_counts():
+    vals = {}
+    if TAIGA_CFG and os.path.exists(TAIGA_CFG):
+        for line in open(TAIGA_CFG, encoding='utf-8', errors='replace'):
+            m = re.match(r'\s*I:"?([A-Za-z ]+?)"?=(-?\d+)\s*$', line)
+            if m:
+                vals[m.group(1)] = int(m.group(2))
+    return vals
+
+
+_TC = taiga_counts()
+TAIGA_WHERE = {}
+for _k, (_cfg, _def, _text) in TAIGA_WHERE_SRC.items():
+    _n = _TC.get(_cfg, _def)
+    if not 0 <= _n <= 100:
+        _n = _def
+    TAIGA_WHERE[_k] = _text.replace('{N}', str(_n)) + ' (TAIGA.cfg %s=%d)' % (_cfg, _n)
 
 
 def level_name(n):
@@ -799,7 +858,8 @@ def level_name(n):
         return LEVEL_RU[n]
     lv = DUMP.get('harvest_levels') or []
     name = re.sub('§.', '', lv[n]) if n < len(lv) and lv[n] else ''
-    return name if name and not name.startswith('ui.') else 'уровень %d' % n
+    name = LEVEL_KEY_RU.get(name, name)
+    return name if name and not name.startswith('ui.') and not name.isdigit() else 'уровень %d' % n
 
 
 ORES = [o for o in DUMP.get('ores', []) if 'ore' in o['id'].split('@')[0].split(':')[1]]
@@ -826,7 +886,7 @@ if ORES:
             if mod == 'taiga':
                 parts.append(p('• ' + TAIGA_WHERE[key]))
         key = 'mod_' + re.sub(r'[^a-z0-9_]', '_', mod)
-        S.append((key, 'text', text_page(mod_title(mod), *parts)))
+        S.append((key, 'text', dict(text_page(mod_title(mod), *parts), keep_blocks=True)))
         entries.append(('%s (%d)' % (mod_title(mod), len(groups[mod])), 'allores.' + key))
     toc(S, 'Все руды сборки', entries,
         'Руды модов семейства Тинкерса: чем копать и (для TAIGA) где искать. Медь, олово и прочие '
@@ -913,13 +973,21 @@ def paginate(pname, ptype, content):
     """a text page longer than a book page becomes several pages: name, name_2, ..."""
     if ptype != 'text':
         return [(pname, ptype, content)]
-    chunks, cur, used = [], [], 0
+    # keep_blocks: a bold header and the lines under it (one alloy, one ore) stay on one page
+    keep = content.get('keep_blocks')
+    blocks = []
     for part in content['text']:
-        c = cost(part)
+        if keep and blocks and not part.get('bold'):
+            blocks[-1].append(part)
+        else:
+            blocks.append([part])
+    chunks, cur, used = [], [], 0
+    for block in blocks:
+        c = sum(cost(part) for part in block)
         if cur and used + c > LINES_PER_PAGE:
             chunks.append(cur)
             cur, used = [], 0
-        cur.append(part)
+        cur.extend(block)
         used += c
     chunks.append(cur)
     out = []

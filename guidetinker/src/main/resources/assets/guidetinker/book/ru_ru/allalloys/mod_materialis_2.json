@@ -1,0 +1,24 @@
+{
+  "title": "Materialis (2)",
+  "text": [
+    {
+      "text": "Расплав друллоя",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное золото: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленная глина: 4 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

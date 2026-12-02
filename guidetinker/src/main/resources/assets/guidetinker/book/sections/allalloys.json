@@ -1,0 +1,407 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "allalloys/contents.json"
+  },
+  {
+    "name": "contents_2",
+    "type": "text",
+    "data": "allalloys/contents_2.json"
+  },
+  {
+    "name": "mod_tconstruct",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct.json"
+  },
+  {
+    "name": "mod_tconstruct_2",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_2.json"
+  },
+  {
+    "name": "mod_tconstruct_3",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_3.json"
+  },
+  {
+    "name": "mod_tconstruct_4",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_4.json"
+  },
+  {
+    "name": "mod_tconstruct_5",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_5.json"
+  },
+  {
+    "name": "mod_tconstruct_6",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_6.json"
+  },
+  {
+    "name": "mod_tconstruct_7",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_7.json"
+  },
+  {
+    "name": "mod_tconstruct_8",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_8.json"
+  },
+  {
+    "name": "mod_tconstruct_9",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_9.json"
+  },
+  {
+    "name": "mod_tconstruct_10",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_10.json"
+  },
+  {
+    "name": "mod_tconstruct_11",
+    "type": "text",
+    "data": "allalloys/mod_tconstruct_11.json"
+  },
+  {
+    "name": "mod_enderiointegrationtic",
+    "type": "text",
+    "data": "allalloys/mod_enderiointegrationtic.json"
+  },
+  {
+    "name": "mod_enderiointegrationtic_2",
+    "type": "text",
+    "data": "allalloys/mod_enderiointegrationtic_2.json"
+  },
+  {
+    "name": "mod_enderiointegrationtic_3",
+    "type": "text",
+    "data": "allalloys/mod_enderiointegrationtic_3.json"
+  },
+  {
+    "name": "mod_enderiointegrationtic_4",
+    "type": "text",
+    "data": "allalloys/mod_enderiointegrationtic_4.json"
+  },
+  {
+    "name": "mod_enderiointegrationtic_5",
+    "type": "text",
+    "data": "allalloys/mod_enderiointegrationtic_5.json"
+  },
+  {
+    "name": "mod_jaopca",
+    "type": "text",
+    "data": "allalloys/mod_jaopca.json"
+  },
+  {
+    "name": "mod_jaopca_2",
+    "type": "text",
+    "data": "allalloys/mod_jaopca_2.json"
+  },
+  {
+    "name": "mod_jaopca_3",
+    "type": "text",
+    "data": "allalloys/mod_jaopca_3.json"
+  },
+  {
+    "name": "mod_materialis",
+    "type": "text",
+    "data": "allalloys/mod_materialis.json"
+  },
+  {
+    "name": "mod_materialis_2",
+    "type": "text",
+    "data": "allalloys/mod_materialis_2.json"
+  },
+  {
+    "name": "mod_materialis_3",
+    "type": "text",
+    "data": "allalloys/mod_materialis_3.json"
+  },
+  {
+    "name": "mod_materialis_4",
+    "type": "text",
+    "data": "allalloys/mod_materialis_4.json"
+  },
+  {
+    "name": "mod_materialis_5",
+    "type": "text",
+    "data": "allalloys/mod_materialis_5.json"
+  },
+  {
+    "name": "mod_moartinkers",
+    "type": "text",
+    "data": "allalloys/mod_moartinkers.json"
+  },
+  {
+    "name": "mod_taiga",
+    "type": "text",
+    "data": "allalloys/mod_taiga.json"
+  },
+  {
+    "name": "mod_taiga_2",
+    "type": "text",
+    "data": "allalloys/mod_taiga_2.json"
+  },
+  {
+    "name": "mod_taiga_3",
+    "type": "text",
+    "data": "allalloys/mod_taiga_3.json"
+  },
+  {
+    "name": "mod_taiga_4",
+    "type": "text",
+    "data": "allalloys/mod_taiga_4.json"
+  },
+  {
+    "name": "mod_taiga_5",
+    "type": "text",
+    "data": "allalloys/mod_taiga_5.json"
+  },
+  {
+    "name": "mod_taiga_6",
+    "type": "text",
+    "data": "allalloys/mod_taiga_6.json"
+  },
+  {
+    "name": "mod_taiga_7",
+    "type": "text",
+    "data": "allalloys/mod_taiga_7.json"
+  },
+  {
+    "name": "mod_taiga_8",
+    "type": "text",
+    "data": "allalloys/mod_taiga_8.json"
+  },
+  {
+    "name": "mod_taiga_9",
+    "type": "text",
+    "data": "allalloys/mod_taiga_9.json"
+  },
+  {
+    "name": "mod_taiga_10",
+    "type": "text",
+    "data": "allalloys/mod_taiga_10.json"
+  },
+  {
+    "name": "mod_taiga_11",
+    "type": "text",
+    "data": "allalloys/mod_taiga_11.json"
+  },
+  {
+    "name": "mod_taiga_12",
+    "type": "text",
+    "data": "allalloys/mod_taiga_12.json"
+  },
+  {
+    "name": "mod_taiga_13",
+    "type": "text",
+    "data": "allalloys/mod_taiga_13.json"
+  },
+  {
+    "name": "mod_taiga_14",
+    "type": "text",
+    "data": "allalloys/mod_taiga_14.json"
+  },
+  {
+    "name": "mod_taiga_15",
+    "type": "text",
+    "data": "allalloys/mod_taiga_15.json"
+  },
+  {
+    "name": "mod_taiga_16",
+    "type": "text",
+    "data": "allalloys/mod_taiga_16.json"
+  },
+  {
+    "name": "mod_taiga_17",
+    "type": "text",
+    "data": "allalloys/mod_taiga_17.json"
+  },
+  {
+    "name": "mod_taiga_18",
+    "type": "text",
+    "data": "allalloys/mod_taiga_18.json"
+  },
+  {
+    "name": "mod_taiga_19",
+    "type": "text",
+    "data": "allalloys/mod_taiga_19.json"
+  },
+  {
+    "name": "mod_taiga_20",
+    "type": "text",
+    "data": "allalloys/mod_taiga_20.json"
+  },
+  {
+    "name": "mod_taiga_21",
+    "type": "text",
+    "data": "allalloys/mod_taiga_21.json"
+  },
+  {
+    "name": "mod_taiga_22",
+    "type": "text",
+    "data": "allalloys/mod_taiga_22.json"
+  },
+  {
+    "name": "mod_taiga_23",
+    "type": "text",
+    "data": "allalloys/mod_taiga_23.json"
+  },
+  {
+    "name": "mod_taiga_24",
+    "type": "text",
+    "data": "allalloys/mod_taiga_24.json"
+  },
+  {
+    "name": "mod_taiga_25",
+    "type": "text",
+    "data": "allalloys/mod_taiga_25.json"
+  },
+  {
+    "name": "mod_taiga_26",
+    "type": "text",
+    "data": "allalloys/mod_taiga_26.json"
+  },
+  {
+    "name": "mod_taiga_27",
+    "type": "text",
+    "data": "allalloys/mod_taiga_27.json"
+  },
+  {
+    "name": "mod_taiga_28",
+    "type": "text",
+    "data": "allalloys/mod_taiga_28.json"
+  },
+  {
+    "name": "mod_thermalfoundation",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation.json"
+  },
+  {
+    "name": "mod_thermalfoundation_2",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_2.json"
+  },
+  {
+    "name": "mod_thermalfoundation_3",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_3.json"
+  },
+  {
+    "name": "mod_thermalfoundation_4",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_4.json"
+  },
+  {
+    "name": "mod_thermalfoundation_5",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_5.json"
+  },
+  {
+    "name": "mod_thermalfoundation_6",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_6.json"
+  },
+  {
+    "name": "mod_thermalfoundation_7",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_7.json"
+  },
+  {
+    "name": "mod_thermalfoundation_8",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_8.json"
+  },
+  {
+    "name": "mod_thermalfoundation_9",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_9.json"
+  },
+  {
+    "name": "mod_thermalfoundation_10",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_10.json"
+  },
+  {
+    "name": "mod_thermalfoundation_11",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_11.json"
+  },
+  {
+    "name": "mod_thermalfoundation_12",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_12.json"
+  },
+  {
+    "name": "mod_thermalfoundation_13",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_13.json"
+  },
+  {
+    "name": "mod_thermalfoundation_14",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_14.json"
+  },
+  {
+    "name": "mod_thermalfoundation_15",
+    "type": "text",
+    "data": "allalloys/mod_thermalfoundation_15.json"
+  },
+  {
+    "name": "mod_tinkers_reforged",
+    "type": "text",
+    "data": "allalloys/mod_tinkers_reforged.json"
+  },
+  {
+    "name": "mod_tinkers_reforged_2",
+    "type": "text",
+    "data": "allalloys/mod_tinkers_reforged_2.json"
+  },
+  {
+    "name": "mod_tinkersbackports",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports.json"
+  },
+  {
+    "name": "mod_tinkersbackports_2",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_2.json"
+  },
+  {
+    "name": "mod_tinkersbackports_3",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_3.json"
+  },
+  {
+    "name": "mod_tinkersbackports_4",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_4.json"
+  },
+  {
+    "name": "mod_tinkersbackports_5",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_5.json"
+  },
+  {
+    "name": "mod_tinkersbackports_6",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_6.json"
+  },
+  {
+    "name": "mod_tinkersbackports_7",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_7.json"
+  },
+  {
+    "name": "mod_tinkersbackports_8",
+    "type": "text",
+    "data": "allalloys/mod_tinkersbackports_8.json"
+  },
+  {
+    "name": "mod_tcomplement",
+    "type": "text",
+    "data": "allalloys/mod_tcomplement.json"
+  }
+]

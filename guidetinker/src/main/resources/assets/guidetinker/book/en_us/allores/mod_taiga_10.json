@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (10)",
+  "text": [
+    {
+      "text": "Руда палладия",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Дуранит",
+      "paragraph": true
+    },
+    {
+      "text": "• Энд, высота 48-64, в эндерняке: 10 жил на чанк по 2-3 блока. (TAIGA.cfg Palladium=10)",
+      "paragraph": true
+    }
+  ]
+}

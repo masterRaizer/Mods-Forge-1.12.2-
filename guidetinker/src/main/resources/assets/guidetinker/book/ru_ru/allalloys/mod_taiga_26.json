@@ -1,0 +1,24 @@
+{
+  "title": "TAIGA (26)",
+  "text": [
+    {
+      "text": "Расплав триберия",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав тиберия: 5 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав дилития: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 1 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

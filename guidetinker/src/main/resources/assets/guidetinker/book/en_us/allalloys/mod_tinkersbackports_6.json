@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Backports (6)",
+  "text": [
+    {
+      "text": "Расплавленный гепатизон",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 144 мВ (1 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный кобальт: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный кварц: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

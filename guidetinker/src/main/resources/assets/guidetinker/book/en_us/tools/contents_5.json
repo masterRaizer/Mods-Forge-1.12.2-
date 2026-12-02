@@ -2,6 +2,27 @@
   "title": "Инструменты (5)",
   "text": [
     {
+      "text": "» Ножницы Тинкерса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersarsenal_toolshears",
+      "paragraph": true
+    },
+    {
+      "text": "» Кинжал",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_dagger",
+      "paragraph": true
+    },
+    {
+      "text": "» Абордажная сабля",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_cutlass",
+      "paragraph": true
+    },
+    {
       "text": "» Кирка-тесло",
       "color": "blue",
       "underlined": true,
@@ -27,27 +48,6 @@
       "color": "blue",
       "underlined": true,
       "action": "go-to-page-rtn:tools.tinkersbackports_javelin",
-      "paragraph": true
-    },
-    {
-      "text": "» Метательный топор",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_throwing_axe",
-      "paragraph": true
-    },
-    {
-      "text": "» Удочка",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_fishing_rod",
-      "paragraph": true
-    },
-    {
-      "text": "» Боевая кирка",
-      "color": "blue",
-      "underlined": true,
-      "action": "go-to-page-rtn:tools.tinkersbackports_war_pick",
       "paragraph": true
     }
   ]

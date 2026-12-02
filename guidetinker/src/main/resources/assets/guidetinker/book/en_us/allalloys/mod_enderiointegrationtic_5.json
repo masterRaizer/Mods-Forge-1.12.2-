@@ -1,0 +1,28 @@
+{
+  "title": "Ender IO (сплавы для Tinkers) (5)",
+  "text": [
+    {
+      "text": "Расплавленный энергетический сплав",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Дестабилизированный красный камень: 50 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное золото: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Заряженный светящийся камень: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 72 мВ (½ сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

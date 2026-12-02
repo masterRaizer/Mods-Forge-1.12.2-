@@ -1,0 +1,24 @@
+{
+  "title": "MoarTinkers",
+  "text": [
+    {
+      "text": "Расплав флюкс-электрума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный электрум: 144 мВ (1 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Дестабилизированный красный камень: 500 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

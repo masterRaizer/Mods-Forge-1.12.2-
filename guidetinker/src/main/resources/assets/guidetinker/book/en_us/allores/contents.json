@@ -1,0 +1,23 @@
+{
+  "title": "Все руды сборки",
+  "text": [
+    {
+      "text": "Руды модов семейства Тинкерса: чем копать и (для TAIGA) где искать. Медь, олово и прочие обычные металлы - в разделе «Руды».",
+      "paragraph": true
+    },
+    {
+      "text": "» Tinkers' Construct (2)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allores.mod_tconstruct",
+      "paragraph": true
+    },
+    {
+      "text": "» TAIGA (15)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allores.mod_taiga",
+      "paragraph": true
+    }
+  ]
+}

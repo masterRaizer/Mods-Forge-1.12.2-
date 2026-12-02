@@ -1,0 +1,24 @@
+{
+  "title": "Tinkers' Complement",
+  "text": [
+    {
+      "text": "Молочный шоколад",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Какао-масса: 8 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Молоко: 20 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 16 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

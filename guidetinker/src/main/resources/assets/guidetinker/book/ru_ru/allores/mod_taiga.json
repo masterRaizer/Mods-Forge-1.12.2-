@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA",
+  "text": [
+    {
+      "text": "Руда абиссума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "• Энд: низ островов (ниже высоты 64), 0-3 блока вглубь от нижней стороны; до 4 блоков на чанк. (TAIGA.cfg Abyssum=4)",
+      "paragraph": true
+    }
+  ]
+}

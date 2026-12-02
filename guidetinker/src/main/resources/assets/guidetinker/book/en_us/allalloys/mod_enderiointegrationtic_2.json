@@ -1,0 +1,24 @@
+{
+  "title": "Ender IO (сплавы для Tinkers) (2)",
+  "text": [
+    {
+      "text": "Расплавленное проводящее железо",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Дестабилизированный красный камень: 25 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное железо: 36 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 36 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "TAIGA (8)",
+  "text": [
+    {
+      "text": "Расплав иокса",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав эзо: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав абиссума: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав осрама: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав обсидиорита: 9 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 1 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

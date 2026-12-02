@@ -1,0 +1,24 @@
+{
+  "title": "TAIGA (2)",
+  "text": [
+    {
+      "text": "Расплав астриума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав терракса: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав аурориума: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}
