@@ -127,7 +127,7 @@ public class BlockGuideLectern extends Block {
         TileGuideLectern lectern = (TileGuideLectern) te;
         ItemStack held = player.getHeldItem(hand);
         if (!lectern.hasBook()) {
-            if (held.getItem() != GuideTinker.book) {
+            if (!LecternBooks.accepts(held)) {
                 return false;
             }
             if (!world.isRemote) {

@@ -11,6 +11,7 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.SidedProxy;
+import net.minecraftforge.fml.common.event.FMLInterModComms;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLServerStartedEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
@@ -40,6 +41,16 @@ public final class GuideTinker {
         NET.registerMessage(PacketLecternPage.Handler.class, PacketLecternPage.class, 0, Side.SERVER);
         GameRegistry.registerTileEntity(TileGuideLectern.class, new net.minecraft.util.ResourceLocation(MODID, "lectern"));
         proxy.preInit();
+    }
+
+    /** IMC "lecternBook" = "modid:item": that item can lie on the lectern too (see LecternBooks). */
+    @Mod.EventHandler
+    public void imc(FMLInterModComms.IMCEvent event) {
+        for (FMLInterModComms.IMCMessage m : event.getMessages()) {
+            if ("lecternBook".equals(m.key) && m.isStringMessage()) {
+                LecternBooks.register(m.getStringValue());
+            }
+        }
     }
 
     @Mod.EventHandler

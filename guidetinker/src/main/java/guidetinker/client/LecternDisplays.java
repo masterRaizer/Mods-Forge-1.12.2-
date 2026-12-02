@@ -156,9 +156,7 @@ public final class LecternDisplays {
             mipmaps = GLContext.getCapabilities().OpenGL30;
         }
         if (d.view == null) {
-            ClientProxy.ensureFont();
-            ClientProxy.BOOK.load();
-            d.view = new LecternBookView(ClientProxy.BOOK, d.stack);
+            d.view = new LecternBookView(ClientProxy.prepare(ClientProxy.bookOf(d.stack)), d.stack);
             d.view.setWorldAndResolution(mc, W, H);
         }
         d.shownPage = d.wantedPage;
