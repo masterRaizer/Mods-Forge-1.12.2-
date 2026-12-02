@@ -4,17 +4,14 @@ import java.util.ArrayList;
 
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.NonNullList;
-import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 import slimeknights.mantle.client.book.data.BookData;
 import slimeknights.mantle.client.book.data.content.PageContent;
-import slimeknights.mantle.client.book.data.element.ImageData;
 import slimeknights.mantle.client.book.data.element.ItemStackData;
 import slimeknights.mantle.client.book.data.element.TextData;
 import slimeknights.mantle.client.gui.book.GuiBook;
 import slimeknights.mantle.client.gui.book.element.BookElement;
-import slimeknights.mantle.client.gui.book.element.ElementImage;
 import slimeknights.mantle.client.gui.book.element.ElementItem;
 import slimeknights.mantle.client.gui.book.element.ElementText;
 
@@ -27,11 +24,9 @@ import slimeknights.mantle.client.gui.book.element.ElementText;
 @SideOnly(Side.CLIENT)
 public class ContentMachine extends PageContent {
 
-    private static final ResourceLocation FURNACE = new ResourceLocation("textures/gui/container/furnace.png");
-    private static final ImageData SLOT = new ImageData(FURNACE, 55, 16, 18, 18, 256, 256);
-    private static final ImageData ARROW = new ImageData(FURNACE, 176, 14, 24, 17, 256, 256);
     private static final float SCALE = 1.5f;
-    private static final int CELL = 26;   // a slot at 1.5x is 27 px, cells overlap one pixel of border
+    private static final int SLOT = 28;   // 1.5x item is 24 px + 2 px border each side
+    private static final int CELL = 27;   // neighbouring slots share one pixel of border
 
     public String title;
     public ItemStackData machine;
@@ -57,7 +52,7 @@ public class ContentMachine extends PageContent {
 
         slots(list, inputs, 3, x0, top + (rowsH - inRows * CELL) / 2);
         int arrowX = x0 + Math.max(1, inCols) * CELL + 5;
-        list.add(new ElementImage(arrowX, top + rowsH / 2 - 8, 24, 17, ARROW));
+        list.add(new ElementArrow(arrowX + 1, top + rowsH / 2 - 8));
         slots(list, outputs, 2, arrowX + 29, top + (rowsH - outRows * CELL) / 2);
         y = top + rowsH + 2;
 
@@ -87,17 +82,22 @@ public class ContentMachine extends PageContent {
         for (int i = 0; i < slots.length; i++) {
             int x = x0 + (i % perRow) * CELL;
             int y = y0 + (i / perRow) * CELL;
-            list.add(new ElementImage(x, y, 27, 27, SLOT));
+            list.add(new ElementSlot(x, y, SLOT));
             NonNullList<ItemStack> stacks = NonNullList.create();
+            int amount = 1;
             if (slots[i] != null) {
                 for (ItemStackData d : slots[i]) {
                     if (d != null && d.id != null && !d.id.isEmpty()) {
                         stacks.addAll(d.getItems());
+                        amount = Math.max(amount, d.amount);
                     }
                 }
             }
             if (!stacks.isEmpty()) {
                 list.add(new ElementItem(x + 2, y + 2, SCALE, stacks));
+                if (amount > 1) {
+                    list.add(new ElementCount(x + SLOT - 1, y + SLOT - 1, amount));
+                }
             }
         }
     }

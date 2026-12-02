@@ -394,6 +394,11 @@ class Section(object):
         self.book.structures[path] = {'size': list(size), 'structure': blocks}
         page = {'title': title, 'data': path}
         if text:
+            # Mantle ContentStructure.text is a plain String (a TextData[] array breaks the page: ContentError)
+            if isinstance(text, (list, tuple)):
+                text = ' '.join(x['text'] if isinstance(x, dict) else str(x) for x in text)
+            elif isinstance(text, dict):
+                text = text['text']
             page['text'] = text
         return self._add(pname, 'structure', page)
 

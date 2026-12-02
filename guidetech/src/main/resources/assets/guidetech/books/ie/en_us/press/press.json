@@ -1,9 +1,5 @@
 {
   "title": "Пресс",
   "data": "press/press_structure.json",
-  "text": [
-    {
-      "text": "ПКМ молотом по поршню."
-    }
-  ]
+  "text": "ПКМ молотом по поршню."
 }
