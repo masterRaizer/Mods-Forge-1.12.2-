@@ -20,8 +20,9 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
  * separate mod inside the tinkersbackports jar; it touches nothing of that mod.
  */
 @Mod(modid = GuideTinker.MODID, name = "Guide Tinker", version = "1.1.0",
-        dependencies = "required-after:mantle;required-after:tconstruct;after:conarm;after:tcomplement;"
-                + "after:tinkers_reforged;after:tinkersarsenal;after:tinkersaddons;after:moartinkers;after:tinkersbackports")
+        // Only what is needed: the book's pages are built when it is first opened, so the addons' load order
+        // does not matter; extra "after:" entries reshuffled the load order of the whole pack.
+        dependencies = "required-after:mantle;required-after:tconstruct")
 @Mod.EventBusSubscriber(modid = GuideTinker.MODID)
 public final class GuideTinker {
 
