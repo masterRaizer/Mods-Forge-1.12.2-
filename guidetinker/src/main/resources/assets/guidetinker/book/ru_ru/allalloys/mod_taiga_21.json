@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (21)",
+  "text": [
+    {
+      "text": "Расплав прокси",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав прометия: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав палладия: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав эзо: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 3 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

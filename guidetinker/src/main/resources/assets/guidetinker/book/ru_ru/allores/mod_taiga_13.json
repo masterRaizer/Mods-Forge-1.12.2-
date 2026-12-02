@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (13)",
+  "text": [
+    {
+      "text": "Руда уру",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Валирий",
+      "paragraph": true
+    },
+    {
+      "text": "• Энд: висящие в пустоте кубы обсидиорита (до 7x7x7) с ядром из уру, высота 0-96; 1 попыток на чанк с шансом 2%. (TAIGA.cfg Uru=1)",
+      "paragraph": true
+    }
+  ]
+}

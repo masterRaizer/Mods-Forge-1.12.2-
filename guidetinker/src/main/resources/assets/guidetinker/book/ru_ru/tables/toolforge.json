@@ -15,25 +15,25 @@
     ],
     [
       {
-        "id": "minecraft:iron_block"
+        "id": "enderio:block_alloy"
       },
       {
         "id": "tconstruct:tooltables",
         "damage": 3
       },
       {
-        "id": "minecraft:iron_block"
+        "id": "enderio:block_alloy"
       }
     ],
     [
       {
-        "id": "minecraft:iron_block"
+        "id": "enderio:block_alloy"
       },
       {
         "id": ""
       },
       {
-        "id": "minecraft:iron_block"
+        "id": "enderio:block_alloy"
       }
     ]
   ],

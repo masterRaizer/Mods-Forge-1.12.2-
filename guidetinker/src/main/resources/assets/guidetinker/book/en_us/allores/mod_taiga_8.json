@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (8)",
+  "text": [
+    {
+      "text": "Руда осрама",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "• Ад: заменяет верхний блок лавы ниже высоты 64; 1 попыток на чанк, срабатывают в 15% чанков. (TAIGA.cfg Osram=1)",
+      "paragraph": true
+    }
+  ]
+}

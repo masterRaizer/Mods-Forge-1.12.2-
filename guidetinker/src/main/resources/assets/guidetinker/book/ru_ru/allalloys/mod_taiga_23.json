@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (23)",
+  "text": [
+    {
+      "text": "Расплав соляриума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав валирия: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав уру: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав нуклеума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

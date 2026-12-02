@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (5)",
+  "text": [
+    {
+      "text": "Руда эзо",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "• Верхний мир: верхний слой бедрока (высота 0-10), до 3 блоков на чанк. (TAIGA.cfg Eezo=3)",
+      "paragraph": true
+    }
+  ]
+}

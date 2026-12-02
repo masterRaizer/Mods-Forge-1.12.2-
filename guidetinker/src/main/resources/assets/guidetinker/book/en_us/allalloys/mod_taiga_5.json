@@ -1,0 +1,32 @@
+{
+  "title": "TAIGA (5)",
+  "text": [
+    {
+      "text": "Расплав дионита",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав тиберия: 12 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав фрактума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав сейсмума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав осрама: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 3 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

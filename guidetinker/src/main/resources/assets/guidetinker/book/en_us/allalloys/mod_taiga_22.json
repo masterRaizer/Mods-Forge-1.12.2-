@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (22)",
+  "text": [
+    {
+      "text": "Расплав сейсмума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный обсидиан: 4 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав триберия: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав эзо: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 4 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

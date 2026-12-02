@@ -1,0 +1,28 @@
+{
+  "title": "Thermal Foundation (13)",
+  "text": [
+    {
+      "text": "Расплавленный синал",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 54 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное серебро: 18 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Дестабилизированный красный камень: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 72 мВ (½ сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

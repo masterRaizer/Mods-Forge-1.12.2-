@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers Reforged",
+  "text": [
+    {
+      "text": "Расплав кивиума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Жидкое стекло: 1000 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный ардит: 288 мВ (2 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Жидкая фиолетовая слизь: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

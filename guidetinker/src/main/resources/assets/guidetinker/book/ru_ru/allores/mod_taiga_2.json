@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (2)",
+  "text": [
+    {
+      "text": "Руда аурориума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "• Энд, высота 32-48, в эндерняке: 10 жил на чанк по 2-3 блока. (TAIGA.cfg Aurorium=10)",
+      "paragraph": true
+    }
+  ]
+}

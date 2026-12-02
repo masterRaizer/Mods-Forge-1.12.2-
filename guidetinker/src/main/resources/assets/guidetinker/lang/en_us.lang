@@ -1,1 +1,6 @@
 item.guidetinker.guide.name=Tinkers' Guide
+tile.guidetinker.lectern.name=Guide Lectern
+tile.guidetinker.lectern.tip1=§7Right click with the guide to put it on
+tile.guidetinker.lectern.tip2=§7Right click the left / right page to turn pages
+tile.guidetinker.lectern.tip3=§7Right click the middle to open the book there
+tile.guidetinker.lectern.tip4=§7Sneak + right click with an empty hand to take it

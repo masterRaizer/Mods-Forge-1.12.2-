@@ -1,0 +1,28 @@
+{
+  "title": "Materialis (5)",
+  "text": [
+    {
+      "text": "Расплав фейского металла",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный ардит: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный обсидиан: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Крови: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

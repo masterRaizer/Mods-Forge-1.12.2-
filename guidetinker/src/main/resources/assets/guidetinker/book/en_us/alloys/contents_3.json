@@ -21,6 +21,13 @@
       "underlined": true,
       "action": "go-to-page-rtn:alloys.tips",
       "paragraph": true
+    },
+    {
+      "text": "» Все сплавы сборки (таблица)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allalloys.contents",
+      "paragraph": true
     }
   ]
 }

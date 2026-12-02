@@ -1,0 +1,24 @@
+{
+  "title": "TAIGA (27)",
+  "text": [
+    {
+      "text": "Расплав тритонита",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный кобальт: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав терракса: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

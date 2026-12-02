@@ -1,0 +1,24 @@
+{
+  "title": "Tinkers' Construct (9)",
+  "text": [
+    {
+      "text": "Расплавленный обсидиан",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Вода: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Лава: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 36 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Tinkers' Backports (5)",
+  "text": [
+    {
+      "text": "Расплавленное розовое золото",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленная медь: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное золото: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

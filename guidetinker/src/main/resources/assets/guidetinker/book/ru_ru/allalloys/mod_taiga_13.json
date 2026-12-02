@@ -1,0 +1,24 @@
+{
+  "title": "TAIGA (13)",
+  "text": [
+    {
+      "text": "Расплав люмикса",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав палладия: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав терракса: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 1 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

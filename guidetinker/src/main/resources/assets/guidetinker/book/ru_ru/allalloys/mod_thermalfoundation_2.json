@@ -1,0 +1,24 @@
+{
+  "title": "Thermal Foundation (2)",
+  "text": [
+    {
+      "text": "Расплавленный инвар",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное железо: 96 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный никель: 48 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

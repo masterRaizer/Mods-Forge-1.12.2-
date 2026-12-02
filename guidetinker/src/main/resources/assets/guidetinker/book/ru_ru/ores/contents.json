@@ -35,6 +35,13 @@
       "underlined": true,
       "action": "go-to-page-rtn:ores.misc",
       "paragraph": true
+    },
+    {
+      "text": "» Все руды сборки (таблица)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:allores.contents",
+      "paragraph": true
     }
   ]
 }

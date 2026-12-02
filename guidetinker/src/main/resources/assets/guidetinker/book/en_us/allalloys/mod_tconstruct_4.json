@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Construct (4)",
+  "text": [
+    {
+      "text": "Расплавленная глина",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Вода: 250 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Обожженный камень: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Жидкая грязь: 144 мВ (1 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

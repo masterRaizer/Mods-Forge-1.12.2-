@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Construct (5)",
+  "text": [
+    {
+      "text": "Расплавленная свиносталь",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное железо: 144 мВ (1 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Крови: 40 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленная глина: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

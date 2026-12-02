@@ -1,0 +1,25 @@
+{
+  "title": "Tinkers' Construct",
+  "text": [
+    {
+      "text": "Кобальтовая руда",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "Ардитовая руда",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    }
+  ]
+}

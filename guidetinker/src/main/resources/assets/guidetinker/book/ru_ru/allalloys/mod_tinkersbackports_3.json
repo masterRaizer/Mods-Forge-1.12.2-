@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Backports (3)",
+  "text": [
+    {
+      "text": "Расплавленная королевская слизь",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный кобальт: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное золото: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Магма: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 144 мВ (1 сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

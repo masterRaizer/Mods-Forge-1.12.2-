@@ -1,0 +1,48 @@
+{
+  "title": "Рецепт пюпитра",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:wooden_slab"
+      },
+      {
+        "id": "minecraft:wooden_slab"
+      },
+      {
+        "id": "minecraft:wooden_slab"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:bookshelf"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      },
+      {
+        "id": "tconstruct:materials"
+      }
+    ]
+  ],
+  "result": {
+    "id": "guidetinker:lectern",
+    "amount": 1
+  },
+  "description": [
+    {
+      "text": "3 любые деревянные плиты, книжная полка, 3 обожжённых кирпича."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (12)",
+  "text": [
+    {
+      "text": "Руда тиберия",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Камень",
+      "paragraph": true
+    },
+    {
+      "text": "• Ад, высота 32-128, в незераке: 15 жил на чанк по 10-34 блока. (TAIGA.cfg Tiberium=15)",
+      "paragraph": true
+    }
+  ]
+}

@@ -37,7 +37,58 @@ final class RecipeDump {
         Map<String, Object> m = new LinkedHashMap<>();
         m.put("fluid", f.getFluid().getName());
         m.put("amount", f.amount);
+        FLUIDS.add(f.getFluid());
         return m;
+    }
+
+    /** every fluid the dump mentions: its owner mod, translation key and temperature (for the alloy tables) */
+    private static final java.util.Set<net.minecraftforge.fluids.Fluid> FLUIDS = new java.util.LinkedHashSet<>();
+
+    private static Map<String, Object> fluidInfo() {
+        Map<String, Object> out = new java.util.TreeMap<>();
+        for (net.minecraftforge.fluids.Fluid f : FLUIDS) {
+            Map<String, Object> e = new LinkedHashMap<>();
+            e.put("owner", net.minecraftforge.fluids.FluidRegistry.getDefaultFluidName(f));
+            e.put("unloc", f.getUnlocalizedName());
+            e.put("name", f.getLocalizedName(new FluidStack(f, 1000)));
+            e.put("temperature", f.getTemperature());
+            out.put(f.getName(), e);
+        }
+        return out;
+    }
+
+    /** ore blocks of the Tinkers family and every *_ore / ore* block: harvest tool and level per state */
+    private static List<Object> ores() {
+        List<Object> out = new ArrayList<>();
+        java.util.Set<String> family = new java.util.HashSet<>(java.util.Arrays.asList("tconstruct", "taiga",
+                "moartinkers", "materialis", "tinkers_reforged", "tinkersbackports", "tcomplement", "tinkersarsenal",
+                "tinkersaddons", "conarm"));
+        for (net.minecraft.block.Block b : net.minecraftforge.fml.common.registry.ForgeRegistries.BLOCKS) {
+            net.minecraft.util.ResourceLocation id = b.getRegistryName();
+            if (id == null || !(family.contains(id.getNamespace()) && id.getPath().contains("ore")
+                    || id.getNamespace().equals("taiga") && (id.getPath().contains("ore") || id.getPath().contains("block")))) {
+                continue;
+            }
+            for (net.minecraft.block.state.IBlockState st : b.getBlockState().getValidStates()) {
+                Map<String, Object> e = new LinkedHashMap<>();
+                int meta = b.getMetaFromState(st);
+                e.put("id", id + "@" + meta);
+                e.put("state", st.toString());
+                e.put("unloc", b.getTranslationKey());
+                ItemStack drop = new ItemStack(b, 1, b.damageDropped(st));
+                e.put("item", item(drop));
+                e.put("itemUnloc", drop.isEmpty() ? null : drop.getTranslationKey());
+                e.put("tool", b.getHarvestTool(st));
+                e.put("level", b.getHarvestLevel(st));
+                try {
+                    e.put("hardness", st.getBlockHardness(null, net.minecraft.util.math.BlockPos.ORIGIN));
+                } catch (Exception ex) {
+                    e.put("hardness", null);
+                }
+                out.add(e);
+            }
+        }
+        return out;
     }
 
     private static Object reflect(Object o, String name) {
@@ -191,6 +242,9 @@ final class RecipeDump {
             e.put("craftable", m.isCraftable());
             e.put("castable", m.isCastable());
             e.put("fluid", m.hasFluid() ? m.getFluid().getName() : null);
+            if (m.hasFluid()) {
+                FLUIDS.add(m.getFluid());
+            }
             e.put("item", item(m.getRepresentativeItem()));
             List<String> stats = new ArrayList<>();
             for (IMaterialStats s : m.getAllStats()) {
@@ -274,6 +328,12 @@ final class RecipeDump {
         }
         out.put("tools", tools);
         // casting (not tool parts)
+        out.put("ores", ores());
+        List<Object> levels = new ArrayList<>();
+        for (int i = 0; i <= 12; i++) {
+            levels.add(slimeknights.tconstruct.library.utils.HarvestLevels.getHarvestLevelName(i));
+        }
+        out.put("harvest_levels", levels);
         out.put("table_casting", casting(TinkerRegistry.getAllTableCastingRecipes()));
         out.put("basin_casting", casting(TinkerRegistry.getAllBasinCastingRecipes()));
         List<Object> drying = new ArrayList<>();
@@ -322,6 +382,7 @@ final class RecipeDump {
             crafting.add(item(o) + " x" + o.getCount() + " [" + shape + "] <- " + String.join(" | ", ing));
         }
         out.put("crafting", crafting);
+        out.put("fluids", fluidInfo());
         Gson gson = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
         try (Writer w = new OutputStreamWriter(new FileOutputStream(file), StandardCharsets.UTF_8)) {
             gson.toJson(out, w);

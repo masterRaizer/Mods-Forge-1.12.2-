@@ -30,6 +30,11 @@
     "data": "tools/contents_6.json"
   },
   {
+    "name": "contents_7",
+    "type": "text",
+    "data": "tools/contents_7.json"
+  },
+  {
     "name": "tconstruct_pickaxe",
     "type": "tool",
     "data": "tools/tconstruct_pickaxe.json"
@@ -145,6 +150,21 @@
     "data": "tools/tinkers_reforged_lightsword.json"
   },
   {
+    "name": "tinkers_reforged_club",
+    "type": "tool",
+    "data": "tools/tinkers_reforged_club.json"
+  },
+  {
+    "name": "tinkers_reforged_greatsword",
+    "type": "tool",
+    "data": "tools/tinkers_reforged_greatsword.json"
+  },
+  {
+    "name": "tinkers_reforged_khopesh",
+    "type": "tool",
+    "data": "tools/tinkers_reforged_khopesh.json"
+  },
+  {
     "name": "tinkersarsenal_boomstick",
     "type": "tool",
     "data": "tools/tinkersarsenal_boomstick.json"
@@ -238,5 +258,10 @@
     "name": "tinkersbackports_chisel",
     "type": "tool",
     "data": "tools/tinkersbackports_chisel.json"
+  },
+  {
+    "name": "tcomplement_chisel",
+    "type": "tool",
+    "data": "tools/tcomplement_chisel.json"
   }
 ]

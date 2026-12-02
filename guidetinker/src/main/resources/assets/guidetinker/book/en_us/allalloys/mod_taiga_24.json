@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (24)",
+  "text": [
+    {
+      "text": "Расплав терракса",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав кармезина: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав овиума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав яуксума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

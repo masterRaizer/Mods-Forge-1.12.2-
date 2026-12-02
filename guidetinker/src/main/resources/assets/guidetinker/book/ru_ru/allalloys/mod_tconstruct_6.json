@@ -1,0 +1,28 @@
+{
+  "title": "Tinkers' Construct (6)",
+  "text": [
+    {
+      "text": "Расплавленная слизесталь",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленное железо: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Жидкая фиолетовая слизь: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Обожженный камень: 144 мВ (1 сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "= 72 мВ (½ сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "TAIGA (28)",
+  "text": [
+    {
+      "text": "Расплав фрактума",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплав триберия: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный обсидиан: 3 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплав абиссума: 1 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 2 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

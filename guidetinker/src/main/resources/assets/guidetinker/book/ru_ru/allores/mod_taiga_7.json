@@ -1,0 +1,19 @@
+{
+  "title": "TAIGA (7)",
+  "text": [
+    {
+      "text": "Руда кармезина",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• кирка, уровень добычи Кобальт",
+      "paragraph": true
+    },
+    {
+      "text": "• Верхний мир: одиночные блоки вместо андезита, высота 0-96, до 8 на чанк. (TAIGA.cfg Karmesine=8)",
+      "paragraph": true
+    }
+  ]
+}

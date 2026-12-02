@@ -1,0 +1,33 @@
+{
+  "title": "Инструменты (7)",
+  "text": [
+    {
+      "text": "» Щит путешественника",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_travelers_shield",
+      "paragraph": true
+    },
+    {
+      "text": "» Латный щит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_plate_shield",
+      "paragraph": true
+    },
+    {
+      "text": "» Долото",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tinkersbackports_chisel",
+      "paragraph": true
+    },
+    {
+      "text": "» Долото",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tools.tcomplement_chisel",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Materialis",
+  "text": [
+    {
+      "text": "Расплав алюмита",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный обсидиан: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленное железо: 2 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "• Расплавленный алюминий: 5 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 3 мВ",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

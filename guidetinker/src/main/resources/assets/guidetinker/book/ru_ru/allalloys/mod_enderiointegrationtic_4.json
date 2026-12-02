@@ -1,0 +1,24 @@
+{
+  "title": "Ender IO (сплавы для Tinkers) (4)",
+  "text": [
+    {
+      "text": "Расплавленный вибрирующий сплав",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "• Расплавленный энергетический сплав: 72 мВ (½ сл.)",
+      "paragraph": true
+    },
+    {
+      "text": "• Резонирующий эндериум: 125 мВ",
+      "paragraph": true
+    },
+    {
+      "text": "= 72 мВ (½ сл.)",
+      "paragraph": true,
+      "italic": true
+    }
+  ]
+}

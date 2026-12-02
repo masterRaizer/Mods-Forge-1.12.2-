@@ -2,7 +2,7 @@
   "modid": "guidetinker",
   "name": "Guide Tinker",
   "description": "Справочник по Tinkers' Construct и его дополнениям в сборке: руды, плавка, сплавы, плавильня, домна, инструменты, модификаторы, броня.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "mcversion": "1.12.2",
   "authorList": ["masterRaizer"],
   "dependencies": ["mantle", "tconstruct"]
