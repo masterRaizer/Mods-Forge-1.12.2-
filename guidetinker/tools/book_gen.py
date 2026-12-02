@@ -11,6 +11,17 @@ import sys
 
 DUMP = json.load(open(sys.argv[1], encoding='utf-8'))
 OUT = sys.argv[2]
+# optional 4th argument: translations of the pack's jars (tools/collect_lang.py), for fluid and ore names
+LANG = json.load(open(sys.argv[4], encoding='utf-8')) if len(sys.argv) > 4 else {}
+# optional 5th argument: the pack's config/TAIGA.cfg (ore counts per chunk)
+TAIGA_CFG = sys.argv[5] if len(sys.argv) > 5 else None
+
+
+def tr(key, fallback):
+    for k in (key, key + '.name') if key else ():
+        if k in LANG:
+            return LANG[k]
+    return fallback
 LANGS = ('ru_ru', 'en_us')  # the book is Russian; en_us is a copy so it opens in any language
 
 # --------------------------------------------------------------------------- helpers
@@ -134,8 +145,23 @@ S.append(('units', 'text', text_page(
     p('• руда = 288 мВ - в вашей сборке каждая руда плавится в 2 слитка (oreToIngotRatio = 2)'),
     p('• 1 ведро = 1000 мВ'),
     p('Части инструментов стоят от половины слитка (72 мВ, связка) до 8 слитков (большая пластина).'))))
+S.append(('lectern', 'text', text_page(
+    'Пюпитр справочника',
+    p('Книгу можно положить на пюпитр и сверяться с ней, пока строите или крафтите: открытый разворот '
+      'виден прямо на пюпитре.'),
+    p('• ПКМ справочником по пюпитру - положить книгу.'),
+    p('• ПКМ по левой странице - назад, по правой - вперёд.'),
+    p('• ПКМ по середине книги - открыть её целиком на этом же развороте. Когда закроете, пюпитр '
+      'останется на той странице, где вы остановились.'),
+    p('• Shift + ПКМ пустой рукой - забрать книгу.'),
+    p('Страницы видят все игроки рядом. Если сломать пюпитр, книга выпадет.'))))
+S.append(('lectern_recipe', 'crafting', crafting('guidetinker:lectern@0', 'Рецепт пюпитра',
+                                                 '3 любые деревянные плиты, книжная полка, 3 обожжённых кирпича.')))
 toc(S, 'Вступление', [('Справочник Тинкерса', 'intro.welcome'), ('С чего начать', 'intro.path'),
-                       ('Меры жидкого металла', 'intro.units')])
+                       ('Меры жидкого металла', 'intro.units'), ('Пюпитр для книги', 'intro.lectern'),
+                       ('Рецепт пюпитра', 'intro.lectern_recipe'), ('Все сплавы сборки', 'allalloys.contents'),
+                       ('Все руды сборки', 'allores.contents')])
+
 
 # --------------------------------------------------------------------------- 2. Верстаки
 S = section('tables', 'Верстаки', {'item': {'id': 'tconstruct:tooltables', 'damage': 3}})
@@ -370,7 +396,7 @@ S.append(('misc', 'text', text_page(
     p('• Шарик мха (из мшистого булыжника) - основа чинящего мха, модификатора самопочинки.'))))
 toc(S, 'Руды и ресурсы', [('Кобальт и ардит', 'ores.cobalt'), ('Слизневые острова', 'ores.islands'),
                            ('Слизь в плавильне', 'ores.slimes'), ('Руды других модов', 'ores.other'),
-                           ('Прочее', 'ores.misc')])
+                           ('Прочее', 'ores.misc'), ('Все руды сборки (таблица)', 'allores.contents')])
 
 # --------------------------------------------------------------------------- 7. Сплавы
 S = section('alloys', 'Сплавы', {'item': {'id': 'tconstruct:ingots', 'damage': 2}})
@@ -447,6 +473,7 @@ S.append(('tips', 'text', text_page(
       'поэтому лучше лить больше, чем меньше.'),
     p('Чтобы сплав не съел нужную жидкость, сливайте её в цистерну или кладите материалы по очереди.'))))
 entries.append(('Как сплавлять', 'alloys.tips'))
+entries.append(('Все сплавы сборки (таблица)', 'allalloys.contents'))
 toc(S, 'Сплавы', entries)
 
 # --------------------------------------------------------------------------- 8-9. Материалы (заполняет Тинкерс)
@@ -701,6 +728,109 @@ S.append(('jei', 'text', text_page(
 toc(S, 'Дополнения', [('Прокачка инструментов', 'addons.leveling'), ("Tinkers' Addons", 'addons.addons'),
                        ("Tinkers' Arsenal", 'addons.arsenal'), ('Tinkers Reforged и MoarTinkers', 'addons.reforged'),
                        ('Подсказка', 'addons.jei')])
+
+# --------------------------------------------------------------------------- 15. Все сплавы (из дампа)
+MOD_NAMES = {
+    'tconstruct': "Tinkers' Construct", 'taiga': 'TAIGA', 'moartinkers': 'MoarTinkers', 'materialis': 'Materialis',
+    'tinkers_reforged': 'Tinkers Reforged', 'tinkersbackports': "Tinkers' Backports", 'tcomplement': "Tinkers' Complement",
+    'tinkersarsenal': "Tinkers' Arsenal", 'tinkersaddons': "Tinkers' Addons", 'conarm': "Construct's Armory",
+    'thermalfoundation': 'Thermal Foundation', 'modernbackports': 'Modern Backports', 'enderio': 'Ender IO',
+    'mekanism': 'Mekanism', 'immersiveengineering': 'Immersive Engineering', 'ic2': 'IndustrialCraft 2',
+    'draconicevolution': 'Draconic Evolution', 'plustic': 'PlusTiC',
+}
+FLUIDS = DUMP.get('fluids', {})
+
+
+def fluid_name(fid):
+    f = FLUIDS.get(fid, {})
+    return tr(f.get('unloc'), f.get('name') or fid)
+
+
+def fluid_mod(fid):
+    owner = FLUIDS.get(fid, {}).get('owner') or ''
+    return owner.split(':')[0] if ':' in owner else 'other'
+
+
+def amount(mb):
+    """'288 мВ (2 слитка)' for metals, plain мВ otherwise"""
+    if mb % 72 == 0:
+        n = mb // 72
+        whole, half = divmod(n, 2)
+        txt = ('%d' % whole if whole else '') + ('½' if half else '')
+        return '%d мВ (%s сл.)' % (mb, txt)
+    return '%d мВ' % mb
+
+
+def mod_title(mod):
+    return MOD_NAMES.get(mod, mod)
+
+
+if DUMP.get('alloys'):
+    S = section('allalloys', 'Все сплавы', {'item': {'id': 'tconstruct:ingots', 'damage': 4}})
+    groups = {}
+    for a in DUMP['alloys']:
+        groups.setdefault(fluid_mod(a['result']['fluid']), []).append(a)
+    order = sorted(groups, key=lambda m: (m != 'tconstruct', mod_title(m).lower()))
+    entries = []
+    for mod in order:
+        parts = []
+        for a in sorted(groups[mod], key=lambda a: fluid_name(a['result']['fluid']).lower()):
+            parts.append(h(fluid_name(a['result']['fluid'])))
+            for i in a['inputs']:
+                parts.append(p('• %s: %s' % (fluid_name(i['fluid']), amount(i['amount']))))
+            parts.append(p('= %s' % amount(a['result']['amount']), italic=True))
+        key = 'mod_' + re.sub(r'[^a-z0-9_]', '_', mod)
+        S.append((key, 'text', text_page(mod_title(mod), *parts)))
+        entries.append(('%s (%d)' % (mod_title(mod), len(groups[mod])), 'allalloys.' + key))
+    toc(S, 'Все сплавы сборки', entries,
+        'Все сплавы, которые плавильня знает прямо сейчас, по модам. Пропорции - за один раз: плавильня '
+        'повторяет сплав, пока хватает жидкостей.')
+
+# --------------------------------------------------------------------------- 16. Все руды (из дампа)
+LEVEL_RU = {0: 'Камень', 1: 'Железо', 2: 'Алмаз', 3: 'Обсидиан', 4: 'Кобальт'}
+# Where TAIGA's ores generate: filled from TAIGA's own world generator (decompiled jar of the pack) and
+# config/TAIGA.cfg. key = ore name in the block id (taiga:<key>_ore); value = short Russian text.
+TAIGA_WHERE = {
+}
+
+
+def level_name(n):
+    if n in LEVEL_RU:
+        return LEVEL_RU[n]
+    lv = DUMP.get('harvest_levels') or []
+    name = re.sub('§.', '', lv[n]) if n < len(lv) and lv[n] else ''
+    return name if name and not name.startswith('ui.') else 'уровень %d' % n
+
+
+ORES = [o for o in DUMP.get('ores', []) if 'ore' in o['id'].split('@')[0].split(':')[1]]
+if ORES:
+    S = section('allores', 'Все руды', {'item': {'id': 'tconstruct:ore', 'damage': 1}})
+    groups = {}
+    for o in ORES:
+        groups.setdefault(o['id'].split(':')[0], []).append(o)
+    missing = sorted({o['id'].split(':')[1].split('@')[0].replace('_ore', '').replace('ore_', '')
+                      for o in groups.get('taiga', [])} - set(TAIGA_WHERE))
+    if groups.get('taiga') and missing:
+        raise SystemExit('TAIGA_WHERE: no place text for ' + ', '.join(missing))
+    entries = []
+    for mod in sorted(groups, key=lambda m: (m != 'tconstruct', mod_title(m).lower())):
+        parts = []
+        for o in sorted(groups[mod], key=lambda o: o['id']):
+            iname = (o.get('item') or '').split(' (', 1)
+            name = tr(o.get('itemUnloc'), iname[1][:-1] if len(iname) > 1 else o['id'])
+            parts.append(h(name))
+            lvl = o.get('level', -1)
+            tool = {'pickaxe': 'кирка', 'shovel': 'лопата', 'axe': 'топор'}.get(o.get('tool'), o.get('tool') or 'любой')
+            parts.append(p('• %s, уровень добычи %s' % (tool, level_name(lvl)) if lvl >= 0 else '• добывается %s' % tool))
+            key = o['id'].split(':')[1].split('@')[0].replace('_ore', '').replace('ore_', '')
+            if mod == 'taiga':
+                parts.append(p('• ' + TAIGA_WHERE[key]))
+        key = 'mod_' + re.sub(r'[^a-z0-9_]', '_', mod)
+        S.append((key, 'text', text_page(mod_title(mod), *parts)))
+        entries.append(('%s (%d)' % (mod_title(mod), len(groups[mod])), 'allores.' + key))
+    toc(S, 'Все руды сборки', entries,
+        'Руды модов семейства Тинкерса: чем копать и (для TAIGA) где искать. Медь, олово и прочие '
+        'обычные металлы - в разделе «Руды».')
 
 # --------------------------------------------------------------------------- structures
 def block(pos, end, bid, meta=None, state=None):

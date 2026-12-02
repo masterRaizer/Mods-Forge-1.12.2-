@@ -1,1 +1,6 @@
 item.guidetinker.guide.name=Справочник Тинкерса
+tile.guidetinker.lectern.name=Пюпитр справочника
+tile.guidetinker.lectern.tip1=§7ПКМ справочником - положить книгу
+tile.guidetinker.lectern.tip2=§7ПКМ по левой / правой странице - листать
+tile.guidetinker.lectern.tip3=§7ПКМ по середине книги - открыть на этой странице
+tile.guidetinker.lectern.tip4=§7Shift + ПКМ пустой рукой - забрать книгу

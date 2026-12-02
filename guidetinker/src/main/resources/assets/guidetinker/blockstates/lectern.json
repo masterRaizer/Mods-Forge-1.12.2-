@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "guidetinker:lectern" },
+    "facing=west": { "model": "guidetinker:lectern", "y": 90 },
+    "facing=north": { "model": "guidetinker:lectern", "y": 180 },
+    "facing=east": { "model": "guidetinker:lectern", "y": 270 }
+  }
+}

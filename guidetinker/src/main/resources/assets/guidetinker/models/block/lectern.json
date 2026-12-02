@@ -1,0 +1,59 @@
+{
+  "__comment": "Reader stands on the south (+Z) side. The desk is tilted 22.5 degrees up towards the back; LecternRenderer lays the book on its top face (centre 8, 13.5 + 1.5cos, 8 + 1.5sin).",
+  "parent": "block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "tconstruct:blocks/smeltery/seared_brick",
+    "base": "tconstruct:blocks/smeltery/seared_brick",
+    "post": "tconstruct:blocks/smeltery/seared_stone",
+    "desk": "minecraft:blocks/planks_big_oak",
+    "edge": "minecraft:blocks/log_big_oak"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0], "to": [16, 2, 16],
+      "faces": {
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#base", "cullface": "down" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#base" },
+        "north": { "uv": [0, 14, 16, 16], "texture": "#base", "cullface": "north" },
+        "south": { "uv": [0, 14, 16, 16], "texture": "#base", "cullface": "south" },
+        "west":  { "uv": [0, 14, 16, 16], "texture": "#base", "cullface": "west" },
+        "east":  { "uv": [0, 14, 16, 16], "texture": "#base", "cullface": "east" }
+      }
+    },
+    {
+      "from": [4, 2, 4], "to": [12, 13, 12],
+      "faces": {
+        "north": { "uv": [4, 3, 12, 14], "texture": "#post" },
+        "south": { "uv": [4, 3, 12, 14], "texture": "#post" },
+        "west":  { "uv": [4, 3, 12, 14], "texture": "#post" },
+        "east":  { "uv": [4, 3, 12, 14], "texture": "#post" }
+      }
+    },
+    {
+      "from": [0, 12, 1], "to": [16, 15, 15],
+      "rotation": { "origin": [8, 13.5, 8], "axis": "x", "angle": 22.5 },
+      "faces": {
+        "up":    { "uv": [0, 1, 16, 15], "texture": "#desk" },
+        "down":  { "uv": [0, 1, 16, 15], "texture": "#desk" },
+        "north": { "uv": [0, 0, 16, 3], "texture": "#edge" },
+        "south": { "uv": [0, 0, 16, 3], "texture": "#edge" },
+        "west":  { "uv": [1, 0, 15, 3], "texture": "#edge" },
+        "east":  { "uv": [1, 0, 15, 3], "texture": "#edge" }
+      }
+    },
+    {
+      "__comment": "ledge that holds the book at the near edge",
+      "from": [1, 11, 14], "to": [15, 13.5, 15.5],
+      "rotation": { "origin": [8, 13.5, 8], "axis": "x", "angle": 22.5 },
+      "faces": {
+        "up":    { "uv": [1, 0, 15, 1.5], "texture": "#edge" },
+        "north": { "uv": [1, 0, 15, 2.5], "texture": "#edge" },
+        "south": { "uv": [1, 0, 15, 2.5], "texture": "#edge" },
+        "west":  { "uv": [0, 0, 1.5, 2.5], "texture": "#edge" },
+        "east":  { "uv": [0, 0, 1.5, 2.5], "texture": "#edge" },
+        "down":  { "uv": [1, 0, 15, 1.5], "texture": "#edge" }
+      }
+    }
+  ]
+}
