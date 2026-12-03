@@ -88,6 +88,7 @@ final class ClientCommands extends CommandBase {
                 return;
             }
             BookData b = ClientProxy.book(d.meta);
+            b.load();
             GuiBook gui = new GuiBook(b, new ItemStack(GuideTech.book, 1, d.meta));
             Shots.later = gui;
             Shots.laterSpread = args.length > 1 ? Integer.parseInt(args[1]) : -1;

@@ -9,7 +9,6 @@ import net.minecraftforge.client.model.ModelLoader;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import slimeknights.mantle.client.book.BookLoader;
-import slimeknights.mantle.client.book.BookTransformer;
 import slimeknights.mantle.client.book.data.BookData;
 import slimeknights.mantle.client.book.repository.FileRepository;
 
@@ -24,7 +23,7 @@ public class ClientProxy extends CommonProxy {
         for (Books.Def d : Books.ALL) {
             BookData b = BookLoader.registerBook(GuideTech.MODID + "_" + d.key, false, false,
                     new FileRepository(GuideTech.MODID + ":books/" + d.key));
-            b.addTransformer(BookTransformer.IndexTranformer());
+            b.addTransformer(SectionIndex.transformer());
             BOOKS[d.meta] = b;
         }
         MinecraftForge.EVENT_BUS.register(this);
