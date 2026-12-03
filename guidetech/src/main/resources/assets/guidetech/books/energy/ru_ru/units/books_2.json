@@ -1,0 +1,15 @@
+{
+  "title": "Как получить книги (2)",
+  "text": [
+    {
+      "text": "Draconic - дракониевая пыль. BuildCraft - деревянная шестерня. Forestry - апатит. Flux Networks - флакс.",
+      "paragraph": true
+    },
+    {
+      "text": "Любую из этих книг можно положить на пюпитр из мода книги по Tinkers и читать с неё.",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
+    }
+  ]
+}

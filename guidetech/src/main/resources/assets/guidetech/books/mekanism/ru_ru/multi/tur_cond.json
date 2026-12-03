@@ -1,0 +1,56 @@
+{
+  "title": "Насыщающий конденсатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 13
+  },
+  "description": [
+    {
+      "text": "Конденсирует пар обратно в воду."
+    }
+  ]
+}

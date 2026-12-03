@@ -1,0 +1,54 @@
+{
+  "title": "Измельчитель: медь",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:ore"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:oreblock",
+        "damage": 1
+      },
+      {
+        "id": "immersiveengineering:ore"
+      },
+      {
+        "id": "forestry:resources",
+        "damage": 1
+      },
+      {
+        "id": "projectred-exploration:ore",
+        "damage": 3
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 64,
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из руды выходит 2 медной пыли. Золотая пыль выпадает не всегда: шанс игра здесь не показывает.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Личный сундук",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "minecraft:chest"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:chest"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 13
+  },
+  "description": [
+    {
+      "text": "Сундук с личным замком. Нужен для робита и окислителя."
+    }
+  ]
+}

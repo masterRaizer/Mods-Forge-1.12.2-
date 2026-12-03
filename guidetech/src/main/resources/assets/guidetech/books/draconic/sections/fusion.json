@@ -1,0 +1,102 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "fusion/contents.json"
+  },
+  {
+    "name": "how",
+    "type": "text",
+    "data": "fusion/how.json"
+  },
+  {
+    "name": "how_2",
+    "type": "text",
+    "data": "fusion/how_2.json"
+  },
+  {
+    "name": "core",
+    "type": "crafting",
+    "data": "fusion/core.json"
+  },
+  {
+    "name": "inj0",
+    "type": "crafting",
+    "data": "fusion/inj0.json"
+  },
+  {
+    "name": "tiers",
+    "type": "text",
+    "data": "fusion/tiers.json"
+  },
+  {
+    "name": "tiers_2",
+    "type": "text",
+    "data": "fusion/tiers_2.json"
+  },
+  {
+    "name": "place",
+    "type": "text",
+    "data": "fusion/place.json"
+  },
+  {
+    "name": "place_2",
+    "type": "text",
+    "data": "fusion/place_2.json"
+  },
+  {
+    "name": "build1",
+    "type": "guidetech:structure",
+    "data": "fusion/build1.json"
+  },
+  {
+    "name": "build2",
+    "type": "guidetech:structure",
+    "data": "fusion/build2.json"
+  },
+  {
+    "name": "use",
+    "type": "text",
+    "data": "fusion/use.json"
+  },
+  {
+    "name": "use_2",
+    "type": "text",
+    "data": "fusion/use_2.json"
+  },
+  {
+    "name": "jei",
+    "type": "text",
+    "data": "fusion/jei.json"
+  },
+  {
+    "name": "inj1",
+    "type": "guidetech:machine",
+    "data": "fusion/inj1.json"
+  },
+  {
+    "name": "inj2",
+    "type": "guidetech:machine",
+    "data": "fusion/inj2.json"
+  },
+  {
+    "name": "inj3",
+    "type": "guidetech:machine",
+    "data": "fusion/inj3.json"
+  },
+  {
+    "name": "dblock_f",
+    "type": "guidetech:machine",
+    "data": "fusion/dblock_f.json"
+  },
+  {
+    "name": "acore",
+    "type": "guidetech:machine",
+    "data": "fusion/acore.json"
+  },
+  {
+    "name": "ccore",
+    "type": "guidetech:machine",
+    "data": "fusion/ccore.json"
+  }
+]

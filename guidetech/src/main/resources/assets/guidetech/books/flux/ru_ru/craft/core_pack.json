@@ -1,0 +1,53 @@
+{
+  "title": "Флаксовое ядро (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 103
+      },
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 103
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 41
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 103
+      },
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 103
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxcore",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Смесь эндериума, флакс и беспроводной приёмник AE2. Получаешь 2 ядра."
+    }
+  ]
+}

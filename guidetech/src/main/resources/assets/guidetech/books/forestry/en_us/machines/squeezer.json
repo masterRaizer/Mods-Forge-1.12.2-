@@ -1,0 +1,53 @@
+{
+  "title": "Соковыжималка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:squeezer"
+  },
+  "description": [
+    {
+      "text": "Выжимает жидкость из предметов. Семена дают растительное масло."
+    }
+  ]
+}

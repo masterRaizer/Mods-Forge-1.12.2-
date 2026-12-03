@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Конденсатор и накопитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Основной конденсатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.cap1",
+      "paragraph": true
+    },
+    {
+      "text": "» Двухслойный конденсатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.cap2",
+      "paragraph": true
+    },
+    {
+      "text": "» Восьмислойный конденсатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.cap3",
+      "paragraph": true
+    },
+    {
+      "text": "» Ёмкость блоков",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.numbers",
+      "paragraph": true
+    },
+    {
+      "text": "» Основной блок конденсаторов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.bank1",
+      "paragraph": true
+    },
+    {
+      "text": "» Двухслойный блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.bank2",
+      "paragraph": true
+    },
+    {
+      "text": "» Вибрирующий блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.bank3",
+      "paragraph": true
+    },
+    {
+      "text": "» Батарея 2x2x2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.bank_small",
+      "paragraph": true
+    },
+    {
+      "text": "» Три уровня вместе",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.bank_big",
+      "paragraph": true
+    },
+    {
+      "text": "» Советы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:capbank.tips",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» Что такое EU",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.eu",
+      "paragraph": true
+    },
+    {
+      "text": "» Тиры напряжения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.tiers",
+      "paragraph": true
+    },
+    {
+      "text": "» План развития",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    }
+  ]
+}

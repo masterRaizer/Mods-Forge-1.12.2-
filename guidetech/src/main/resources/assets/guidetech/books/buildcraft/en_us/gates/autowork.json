@@ -1,0 +1,49 @@
+{
+  "title": "Автоматический верстак",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 23
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftfactory:autoworkbench_item"
+  },
+  "description": [
+    {
+      "text": "Каменные шестерни и верстак."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Сетевой инструмент",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 160
+      },
+      {
+        "id": "minecraft:chest"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:certus_quartz_wrench"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:network_tool"
+  },
+  "description": [
+    {
+      "text": "Показывает состояние сети."
+    }
+  ]
+}

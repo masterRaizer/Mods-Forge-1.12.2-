@@ -1,0 +1,50 @@
+{
+  "title": "Беспроводная точка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 41
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:wireless_access_point"
+  },
+  "description": [
+    {
+      "text": "Радиус по умолчанию 16 блоков."
+    }
+  ]
+}

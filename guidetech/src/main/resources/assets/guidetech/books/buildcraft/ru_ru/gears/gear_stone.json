@@ -1,0 +1,48 @@
+{
+  "title": "Каменная шестерня",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 22
+      },
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:gear_stone"
+  },
+  "description": [
+    {
+      "text": "Деревянная шестерня в центре, булыжник вокруг крестом."
+    }
+  ]
+}

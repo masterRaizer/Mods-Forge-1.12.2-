@@ -1,0 +1,32 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "pack/contents.json"
+  },
+  {
+    "name": "fe",
+    "type": "text",
+    "data": "pack/fe.json"
+  },
+  {
+    "name": "conv_bridge",
+    "type": "crafting",
+    "data": "pack/conv_bridge.json"
+  },
+  {
+    "name": "conv_fe",
+    "type": "crafting",
+    "data": "pack/conv_fe.json"
+  },
+  {
+    "name": "disabled",
+    "type": "text",
+    "data": "pack/disabled.json"
+  },
+  {
+    "name": "pitfalls",
+    "type": "text",
+    "data": "pack/pitfalls.json"
+  }
+]

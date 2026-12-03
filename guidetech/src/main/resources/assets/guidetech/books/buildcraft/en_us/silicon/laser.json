@@ -1,0 +1,47 @@
+{
+  "title": "Лазер",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftsilicon:laser"
+  },
+  "description": [
+    {
+      "text": "Красный камень, алмазы, обсидиан."
+    }
+  ]
+}

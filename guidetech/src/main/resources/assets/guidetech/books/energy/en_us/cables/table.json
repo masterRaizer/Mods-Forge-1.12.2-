@@ -1,0 +1,23 @@
+{
+  "title": "Сколько пропускают",
+  "text": [
+    {
+      "text": "RF",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Флаксовые трубы Thermal: 1000 / 4000 / 9000 / 16000 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Энергетические трубы Ender IO: 640 / 5120 / 20480 RF/т. Трубы разных уровней не соединяются.",
+      "paragraph": true
+    },
+    {
+      "text": "Провода IE: LV 2048, MV 8192, HV 32768 RF/т. Длина пролёта ограничена (16-32 блока).",
+      "paragraph": true
+    }
+  ]
+}

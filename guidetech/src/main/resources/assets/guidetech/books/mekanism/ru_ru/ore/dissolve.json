@@ -1,0 +1,58 @@
+{
+  "title": "Химическая камера растворения",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 6
+  },
+  "description": [
+    {
+      "text": "Сердце цепочки x5."
+    }
+  ]
+}

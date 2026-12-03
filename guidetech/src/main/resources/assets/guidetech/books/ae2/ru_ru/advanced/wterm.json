@@ -1,0 +1,57 @@
+{
+  "title": "Беспроводной терминал",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 41
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 380
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:dense_energy_cell",
+        "nbt": {
+          "internalCurrentPower": 1600000.0,
+          "internalMaxPower": 1600000.0
+        }
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:wireless_terminal",
+    "nbt": {
+      "internalCurrentPower": 1600000.0,
+      "internalMaxPower": 1600000.0
+    }
+  },
+  "description": [
+    {
+      "text": "Работает в радиусе точки."
+    }
+  ]
+}

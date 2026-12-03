@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Беспроводная сеть энергии",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Что есть что",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.roles",
+      "paragraph": true
+    },
+    {
+      "text": "» С чего начать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    }
+  ]
+}

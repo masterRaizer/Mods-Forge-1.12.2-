@@ -1,0 +1,23 @@
+{
+  "size": [
+    3,
+    3,
+    3
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        2,
+        2,
+        2
+      ],
+      "block": "appliedenergistics2:controller",
+      "meta": 0
+    }
+  ]
+}

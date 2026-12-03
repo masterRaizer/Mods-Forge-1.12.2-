@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем хранилище",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:store.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Первые хранилища",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:store.table",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергохранилище IC2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:store.batbox",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическая ячейка Thermal",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:store.cell",
+      "paragraph": true
+    },
+    {
+      "text": "» Блок конденсаторов Ender IO",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:store.capbank",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический куб Mekanism",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:store.cube",
+      "paragraph": true
+    }
+  ]
+}

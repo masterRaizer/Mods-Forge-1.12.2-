@@ -1,0 +1,47 @@
+{
+  "title": "Заряженный обсидиан",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:blaze_powder"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "draconicevolution:draconium_dust"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:blaze_powder"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:infused_obsidian"
+  },
+  "description": [
+    {
+      "text": "Нужен для порталов телепортации и наполнителя."
+    }
+  ]
+}

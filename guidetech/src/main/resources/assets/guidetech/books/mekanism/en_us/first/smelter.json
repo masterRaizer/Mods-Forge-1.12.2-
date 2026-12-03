@@ -1,0 +1,51 @@
+{
+  "title": "Энергетическая плавильня",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 10
+  },
+  "description": [
+    {
+      "text": "Плавит предметы без топлива, на энергии. Быстрее печи."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Пробуждённый слиток",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:nugget",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconic_ingot"
+  },
+  "description": [
+    {
+      "text": "Слиток пробуждённого дракония из девяти кусочков. Сам кусочек получают из слитка."
+    }
+  ]
+}

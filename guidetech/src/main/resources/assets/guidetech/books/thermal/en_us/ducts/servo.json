@@ -1,0 +1,48 @@
+{
+  "title": "Серво",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_nugget"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:iron_nugget"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermaldynamics:servo",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "2 штуки. Тащит предметы из блока в трубу."
+    }
+  ]
+}

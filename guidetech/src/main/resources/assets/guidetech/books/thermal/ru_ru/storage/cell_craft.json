@@ -1,0 +1,51 @@
+{
+  "title": "Энергетическая ячейка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      },
+      {
+        "id": "thermalexpansion:frame",
+        "damage": 128
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 515
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:cell"
+  },
+  "description": [
+    {
+      "text": "Редстоуновый блок, свинец и рама ячейки."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "craft/contents.json"
+  },
+  {
+    "name": "idea",
+    "type": "text",
+    "data": "craft/idea.json"
+  },
+  {
+    "name": "blank",
+    "type": "crafting",
+    "data": "craft/blank.json"
+  },
+  {
+    "name": "pattern_term",
+    "type": "crafting",
+    "data": "craft/pattern_term.json"
+  },
+  {
+    "name": "pattern",
+    "type": "text",
+    "data": "craft/pattern.json"
+  },
+  {
+    "name": "pattern_2",
+    "type": "text",
+    "data": "craft/pattern_2.json"
+  },
+  {
+    "name": "assembler",
+    "type": "crafting",
+    "data": "craft/assembler.json"
+  },
+  {
+    "name": "assembler_use",
+    "type": "text",
+    "data": "craft/assembler_use.json"
+  },
+  {
+    "name": "cpu_why",
+    "type": "text",
+    "data": "craft/cpu_why.json"
+  },
+  {
+    "name": "unit",
+    "type": "crafting",
+    "data": "craft/unit.json"
+  },
+  {
+    "name": "storage1",
+    "type": "crafting",
+    "data": "craft/storage1.json"
+  },
+  {
+    "name": "accel",
+    "type": "crafting",
+    "data": "craft/accel.json"
+  },
+  {
+    "name": "monitor",
+    "type": "crafting",
+    "data": "craft/monitor.json"
+  },
+  {
+    "name": "cpu1",
+    "type": "guidetech:structure",
+    "data": "craft/cpu1.json"
+  },
+  {
+    "name": "cpu2",
+    "type": "guidetech:structure",
+    "data": "craft/cpu2.json"
+  },
+  {
+    "name": "cpu3",
+    "type": "guidetech:structure",
+    "data": "craft/cpu3.json"
+  },
+  {
+    "name": "order",
+    "type": "text",
+    "data": "craft/order.json"
+  },
+  {
+    "name": "tree",
+    "type": "text",
+    "data": "craft/tree.json"
+  }
+]

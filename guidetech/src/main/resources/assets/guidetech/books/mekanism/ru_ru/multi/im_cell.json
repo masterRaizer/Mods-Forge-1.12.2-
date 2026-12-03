@@ -1,0 +1,58 @@
+{
+  "title": "Индукционная ячейка (основная)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      }
+    ],
+    [
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:energycube",
+        "nbt": {
+          "tier": 0
+        }
+      },
+      {
+        "id": "mekanism:energytablet"
+      }
+    ],
+    [
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 11
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock2",
+    "damage": 3,
+    "nbt": {
+      "tier": 0
+    }
+  },
+  "description": [
+    {
+      "text": "Основная хранит 400 млн RF. Продвинутая 3.2 млрд, элитная 25.6 млрд."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Молот инженера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.hammer",
+      "paragraph": true
+    },
+    {
+      "text": "» Что умеет молот",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.hammer_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Пластина молотом",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.plate",
+      "paragraph": true
+    },
+    {
+      "text": "» Кусачки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.cutters",
+      "paragraph": true
+    },
+    {
+      "text": "» Промышленная конопля",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.hemp",
+      "paragraph": true
+    },
+    {
+      "text": "» Прочная ткань",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.fabric",
+      "paragraph": true
+    }
+  ]
+}

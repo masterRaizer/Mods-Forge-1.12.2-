@@ -1,0 +1,40 @@
+{
+  "title": "Дробитель: железо",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "id": "atum:iron_ore"
+      },
+      {
+        "id": "modernbackports:deepslate_iron_ore"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "ic2:crushed",
+        "damage": 2,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Расход: 2 EU/t, 300 тиков",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Одна руда даёт 2 измельчённых. Для урана и других руд так же.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "ic2:te",
+    "damage": 47
+  }
+}

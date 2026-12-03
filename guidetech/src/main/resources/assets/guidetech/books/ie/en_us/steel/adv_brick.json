@@ -1,0 +1,28 @@
+{
+  "title": "Кирпич улучшенной печи",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 352
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:stone_decoration",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:stone_decoration",
+    "damage": 2
+  }
+}

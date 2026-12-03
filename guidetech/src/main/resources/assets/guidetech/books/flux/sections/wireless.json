@@ -1,0 +1,17 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "wireless/contents.json"
+  },
+  {
+    "name": "ctrl",
+    "type": "text",
+    "data": "wireless/ctrl.json"
+  },
+  {
+    "name": "ctrl_2",
+    "type": "text",
+    "data": "wireless/ctrl_2.json"
+  }
+]

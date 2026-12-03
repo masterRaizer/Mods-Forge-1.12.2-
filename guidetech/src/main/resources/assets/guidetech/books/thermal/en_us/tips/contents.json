@@ -1,0 +1,19 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tips.mistakes",
+      "paragraph": true
+    },
+    {
+      "text": "» Особенности сборки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tips.pack",
+      "paragraph": true
+    }
+  ]
+}

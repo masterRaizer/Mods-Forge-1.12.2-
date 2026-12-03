@@ -1,0 +1,51 @@
+{
+  "title": "Паровой генератор Thermal",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo"
+  },
+  "description": [
+    {
+      "text": "Нужны вода и топливо. Отдаёт RF только в одну сторону."
+    }
+  ]
+}

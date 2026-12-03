@@ -1,0 +1,102 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "gas/contents.json"
+  },
+  {
+    "name": "gas_intro",
+    "type": "text",
+    "data": "gas/gas_intro.json"
+  },
+  {
+    "name": "gas_intro_2",
+    "type": "text",
+    "data": "gas/gas_intro_2.json"
+  },
+  {
+    "name": "sep",
+    "type": "crafting",
+    "data": "gas/sep.json"
+  },
+  {
+    "name": "sep_use",
+    "type": "text",
+    "data": "gas/sep_use.json"
+  },
+  {
+    "name": "sep_use_2",
+    "type": "text",
+    "data": "gas/sep_use_2.json"
+  },
+  {
+    "name": "chem_infuser",
+    "type": "crafting",
+    "data": "gas/chem_infuser.json"
+  },
+  {
+    "name": "gas_recipes",
+    "type": "text",
+    "data": "gas/gas_recipes.json"
+  },
+  {
+    "name": "gas_recipes_2",
+    "type": "text",
+    "data": "gas/gas_recipes_2.json"
+  },
+  {
+    "name": "oxidizer",
+    "type": "crafting",
+    "data": "gas/oxidizer.json"
+  },
+  {
+    "name": "oxidizer_use",
+    "type": "text",
+    "data": "gas/oxidizer_use.json"
+  },
+  {
+    "name": "gas_tank",
+    "type": "crafting",
+    "data": "gas/gas_tank.json"
+  },
+  {
+    "name": "fluid_tank",
+    "type": "crafting",
+    "data": "gas/fluid_tank.json"
+  },
+  {
+    "name": "pipe_gas",
+    "type": "crafting",
+    "data": "gas/pipe_gas.json"
+  },
+  {
+    "name": "pipe_fluid",
+    "type": "crafting",
+    "data": "gas/pipe_fluid.json"
+  },
+  {
+    "name": "pump",
+    "type": "crafting",
+    "data": "gas/pump.json"
+  },
+  {
+    "name": "rotary",
+    "type": "crafting",
+    "data": "gas/rotary.json"
+  },
+  {
+    "name": "sna",
+    "type": "crafting",
+    "data": "gas/sna.json"
+  },
+  {
+    "name": "gas_safety",
+    "type": "text",
+    "data": "gas/gas_safety.json"
+  },
+  {
+    "name": "gas_safety_2",
+    "type": "text",
+    "data": "gas/gas_safety_2.json"
+  }
+]

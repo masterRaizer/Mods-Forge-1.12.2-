@@ -1,0 +1,47 @@
+{
+  "title": "Торфяной двигатель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:engine_peat"
+  }
+}

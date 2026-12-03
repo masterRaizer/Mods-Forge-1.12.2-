@@ -1,0 +1,55 @@
+{
+  "title": "Комплект: Резонирующий",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 167
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 167
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 294
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 167
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 1024
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 167
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 1024
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:upgrade",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Эндериум, люмиевая шестерня и пиротеум."
+    }
+  ]
+}

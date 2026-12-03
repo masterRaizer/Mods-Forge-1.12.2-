@@ -1,0 +1,56 @@
+{
+  "title": "Гибридная солнечная панель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 15
+      },
+      {
+        "id": "minecraft:lapis_block"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 15
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 4
+      },
+      {
+        "id": "advanced_solar_panels:machines",
+        "damage": 2
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "advanced_solar_panels:crafting",
+        "damage": 4
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "advanced_solar_panels:machines",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Из улучшенной панели, лазурита и обогащённого саннариума."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Какие руды есть в мире",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Зачем обрабатывать руду",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Измельчитель: медь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.pulv_copper",
+      "paragraph": true
+    },
+    {
+      "text": "» Измельчитель: железо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.pulv_iron",
+      "paragraph": true
+    },
+    {
+      "text": "» Редстоуновая печь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.furnace_ore",
+      "paragraph": true
+    },
+    {
+      "text": "» Печь с аугментом для руды",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.anodizer",
+      "paragraph": true
+    },
+    {
+      "text": "» Плавильня: руда и песок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.smelt_sand",
+      "paragraph": true
+    },
+    {
+      "text": "» Плавильня: руда и шлак",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.smelt_slag",
+      "paragraph": true
+    },
+    {
+      "text": "» Лучшая цепочка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.chain",
+      "paragraph": true
+    },
+    {
+      "text": "» Плавильня: медь, руда и песок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.smelt_dust",
+      "paragraph": true
+    }
+  ]
+}

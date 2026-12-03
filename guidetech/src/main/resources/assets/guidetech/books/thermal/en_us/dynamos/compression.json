@@ -1,0 +1,52 @@
+{
+  "title": "Компрессионный генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 257
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Работает на жидком топливе."
+    }
+  ]
+}

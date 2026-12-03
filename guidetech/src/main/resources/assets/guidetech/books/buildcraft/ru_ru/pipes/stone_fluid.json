@@ -1,0 +1,30 @@
+{
+  "title": "Каменная жидкостная труба",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "buildcrafttransport:pipe_stone_item"
+      },
+      {
+        "id": "buildcrafttransport:waterproof"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_stone_fluid"
+  },
+  "description": [
+    {
+      "text": "Тянет воду, нефть и топливо."
+    }
+  ]
+}

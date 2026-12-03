@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Метеорит",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.meteor",
+      "paragraph": true
+    },
+    {
+      "text": "» Метеоритный компас",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.compass",
+      "paragraph": true
+    },
+    {
+      "text": "» Кварц",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.quartz",
+      "paragraph": true
+    },
+    {
+      "text": "» Деревянная рукоятка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.crank",
+      "paragraph": true
+    },
+    {
+      "text": "» Кварцевый дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.grindstone",
+      "paragraph": true
+    },
+    {
+      "text": "» Пыль истинного кварца",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.dust",
+      "paragraph": true
+    },
+    {
+      "text": "» Кремний",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.silicon",
+      "paragraph": true
+    },
+    {
+      "text": "» Зарядник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.charger",
+      "paragraph": true
+    },
+    {
+      "text": "» Изменчивый кристалл",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.fluix",
+      "paragraph": true
+    },
+    {
+      "text": "» Ускоритель роста",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.growth",
+      "paragraph": true
+    },
+    {
+      "text": "» Семена кристаллов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:start.seeds",
+      "paragraph": true
+    }
+  ]
+}

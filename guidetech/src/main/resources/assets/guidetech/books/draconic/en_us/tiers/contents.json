@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Три ступени",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Инструменты и броня",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.stats",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическое ядро Виверны",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.wen",
+      "paragraph": true
+    },
+    {
+      "text": "» Энерг. ядро Виверны (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.wen_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическое ядро Дракона",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.den",
+      "paragraph": true
+    },
+    {
+      "text": "» Конденсатор Виверны",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.cap0",
+      "paragraph": true
+    },
+    {
+      "text": "» Конденсатор Дракона",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.cap1",
+      "paragraph": true
+    },
+    {
+      "text": "» Конденсатор Дракона (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tiers.cap1_pack",
+      "paragraph": true
+    }
+  ]
+}

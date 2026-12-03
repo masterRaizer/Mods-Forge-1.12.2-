@@ -1,0 +1,110 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что такое газы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.gas_intro",
+      "paragraph": true
+    },
+    {
+      "text": "» Электролитический сепаратор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.sep",
+      "paragraph": true
+    },
+    {
+      "text": "» Что делает сепаратор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.sep_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Химический наполнитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.chem_infuser",
+      "paragraph": true
+    },
+    {
+      "text": "» Что с чем смешивать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.gas_recipes",
+      "paragraph": true
+    },
+    {
+      "text": "» Химический окислитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.oxidizer",
+      "paragraph": true
+    },
+    {
+      "text": "» Серная кислота с нуля",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.oxidizer_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Газовый баллон (основной)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.gas_tank",
+      "paragraph": true
+    },
+    {
+      "text": "» Жидкостный бак (основной)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.fluid_tank",
+      "paragraph": true
+    },
+    {
+      "text": "» Герметичная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.pipe_gas",
+      "paragraph": true
+    },
+    {
+      "text": "» Механическая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.pipe_fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Электрический насос",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.pump",
+      "paragraph": true
+    },
+    {
+      "text": "» Роторный сгуститель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.rotary",
+      "paragraph": true
+    },
+    {
+      "text": "» Солнечный активатор нейтронов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.sna",
+      "paragraph": true
+    },
+    {
+      "text": "» Типичные ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gas.gas_safety",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Логический адаптер реактора",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:reactor",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Выдаёт редстоун-сигнал."
+    }
+  ]
+}

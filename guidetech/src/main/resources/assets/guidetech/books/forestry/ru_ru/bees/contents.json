@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Принцесса, трутень, королева",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:bees.lifecycle",
+      "paragraph": true
+    },
+    {
+      "text": "» Гены",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:bees.genes",
+      "paragraph": true
+    },
+    {
+      "text": "» Как получить хорошую пчелу",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:bees.mutate",
+      "paragraph": true
+    },
+    {
+      "text": "» База данных",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:bees.database",
+      "paragraph": true
+    },
+    {
+      "text": "» Температура и влажность",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:bees.climate",
+      "paragraph": true
+    },
+    {
+      "text": "» Продукты пчёл",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:bees.products",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Сравнение двигателей",
+  "text": [
+    {
+      "text": "Красного камня",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Без топлива, не взрывается. Самый слабый: подойдёт запустить первую помпу.",
+      "paragraph": true
+    },
+    {
+      "text": "Стирлинга",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Сжигает уголь, дрова и прочее твёрдое. Мощность растёт от 1/3 до 1 МДж/т. Может взорваться.",
+      "paragraph": true
+    },
+    {
+      "text": "Внутреннего сгорания",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    }
+  ]
+}

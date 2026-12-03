@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Цепочка биодизеля",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.chain",
+      "paragraph": true
+    },
+    {
+      "text": "» Выжималка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.squeezer",
+      "paragraph": true
+    },
+    {
+      "text": "» Выжималка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.squeezer_build",
+      "paragraph": true
+    },
+    {
+      "text": "» Ферментер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.fermenter",
+      "paragraph": true
+    },
+    {
+      "text": "» Ферментер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.fermenter_build",
+      "paragraph": true
+    },
+    {
+      "text": "» Нефтезавод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.refinery",
+      "paragraph": true
+    },
+    {
+      "text": "» Дизельный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.diesel",
+      "paragraph": true
+    },
+    {
+      "text": "» Дизель: 4096 RF/t",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.diesel_text",
+      "paragraph": true
+    }
+  ]
+}

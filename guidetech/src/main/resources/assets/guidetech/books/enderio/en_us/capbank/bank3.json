@@ -1,0 +1,57 @@
+{
+  "title": "Вибрирующий блок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_basic_capacitor",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_cap_bank",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 15
+      },
+      {
+        "id": "enderio:block_cap_bank",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_basic_capacitor",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_cap_bank",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Нужен вибрирующий кристалл."
+    }
+  ]
+}

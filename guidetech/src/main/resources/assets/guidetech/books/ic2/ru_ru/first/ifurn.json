@@ -1,0 +1,53 @@
+{
+  "title": "Железная печь",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 46
+  },
+  "description": [
+    {
+      "text": "Печь на топливе без электричества, быстрее обычной. Нужна для первых слитков."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Метка",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:dye",
+        "damage": 4
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone_torch"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:marker_volume"
+  },
+  "description": [
+    {
+      "text": "Лазурит и факел красного камня."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Метеоритный компас",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:sky_compass"
+  },
+  "description": [
+    {
+      "text": "Покажет, где упал метеорит."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Простое шасси",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "minecraft:iron_bars"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 20
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "minecraft:iron_bars"
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_material"
+  },
+  "description": [
+    {
+      "text": "Основа простых машин."
+    }
+  ]
+}

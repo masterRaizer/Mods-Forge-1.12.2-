@@ -1,0 +1,97 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "conduits/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "conduits/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "conduits/what_2.json"
+  },
+  {
+    "name": "composite",
+    "type": "crafting",
+    "data": "conduits/composite.json"
+  },
+  {
+    "name": "binder",
+    "type": "smelting",
+    "data": "conduits/binder.json"
+  },
+  {
+    "name": "power1",
+    "type": "crafting",
+    "data": "conduits/power1.json"
+  },
+  {
+    "name": "power2",
+    "type": "crafting",
+    "data": "conduits/power2.json"
+  },
+  {
+    "name": "power3",
+    "type": "crafting",
+    "data": "conduits/power3.json"
+  },
+  {
+    "name": "power_speed",
+    "type": "text",
+    "data": "conduits/power_speed.json"
+  },
+  {
+    "name": "item",
+    "type": "crafting",
+    "data": "conduits/item.json"
+  },
+  {
+    "name": "fluid",
+    "type": "crafting",
+    "data": "conduits/fluid.json"
+  },
+  {
+    "name": "fluid_speed",
+    "type": "text",
+    "data": "conduits/fluid_speed.json"
+  },
+  {
+    "name": "redstone",
+    "type": "crafting",
+    "data": "conduits/redstone.json"
+  },
+  {
+    "name": "me",
+    "type": "crafting",
+    "data": "conduits/me.json"
+  },
+  {
+    "name": "filters",
+    "type": "text",
+    "data": "conduits/filters.json"
+  },
+  {
+    "name": "filters_2",
+    "type": "text",
+    "data": "conduits/filters_2.json"
+  },
+  {
+    "name": "filter",
+    "type": "crafting",
+    "data": "conduits/filter.json"
+  },
+  {
+    "name": "wrench",
+    "type": "crafting",
+    "data": "conduits/wrench.json"
+  },
+  {
+    "name": "probe",
+    "type": "crafting",
+    "data": "conduits/probe.json"
+  }
+]

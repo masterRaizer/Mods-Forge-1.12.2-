@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» План развития",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    },
+    {
+      "text": "» Про энергию RF",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.rf",
+      "paragraph": true
+    }
+  ]
+}

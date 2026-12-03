@@ -1,0 +1,30 @@
+{
+  "title": "Сердце и осколки хаоса",
+  "inputs": [
+    [
+      {
+        "id": "contenttweaker:chaos_end_crystal",
+        "amount": 4
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:dragon_heart"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:chaos_shard",
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из хаотических кристаллов Энда: ещё и 2 осколка.",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Пространственная ячейка 2",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 39
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 32
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:spatial_storage_cell_2_cubed"
+  },
+  "description": [
+    {
+      "text": "Область 2x2x2."
+    }
+  ]
+}

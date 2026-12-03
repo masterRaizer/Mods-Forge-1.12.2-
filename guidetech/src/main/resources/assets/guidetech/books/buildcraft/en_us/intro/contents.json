@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» Чего в этой сборке нет",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.limits",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергия: МДж, а не RF",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.energy",
+      "paragraph": true
+    },
+    {
+      "text": "» План развития",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    }
+  ]
+}

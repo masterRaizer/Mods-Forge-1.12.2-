@@ -1,0 +1,22 @@
+{
+  "title": "Выжималка",
+  "inputs": [
+    [
+      {
+        "id": "immersiveengineering:seed"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Выход: Растительное масло, 120 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Семя конопли даёт 120 мВ масла, семя пшеницы 80 мВ.",
+      "paragraph": true
+    }
+  ]
+}

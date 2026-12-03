@@ -1,0 +1,46 @@
+{
+  "title": "Энергетический куб Mekanism",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:energycube",
+    "nbt": {
+      "tier": 0
+    }
+  }
+}

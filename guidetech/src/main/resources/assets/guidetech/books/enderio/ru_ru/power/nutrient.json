@@ -1,0 +1,36 @@
+{
+  "title": "Питательный дистиллят",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:skull",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "minecraft:sugar"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Вход: Вода, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Выход: Питательный дистиллят, 375 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Топливо зомби генератора. Вместо сахара годится гриб.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_vat"
+  }
+}

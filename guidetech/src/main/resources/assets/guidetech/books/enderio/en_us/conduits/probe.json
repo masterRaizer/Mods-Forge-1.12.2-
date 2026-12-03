@@ -1,0 +1,52 @@
+{
+  "title": "Зонд для труб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_nugget"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_nugget"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_yeta_wrench"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 20
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 9
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_conduit_probe"
+  },
+  "description": [
+    {
+      "text": "Показывает состояние труб."
+    }
+  ]
+}

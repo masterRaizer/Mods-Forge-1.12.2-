@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Первая сталь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Кирпич доменной печи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.brick",
+      "paragraph": true
+    },
+    {
+      "text": "» Сборка 3x3x3",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.build",
+      "paragraph": true
+    },
+    {
+      "text": "» Сталь из железа",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.steel",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшенная доменная печь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.advanced",
+      "paragraph": true
+    },
+    {
+      "text": "» Кирпич улучшенной печи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.adv_brick",
+      "paragraph": true
+    },
+    {
+      "text": "» Воздухонагреватель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.preheater",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшенная печь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:steel.adv_build",
+      "paragraph": true
+    }
+  ]
+}

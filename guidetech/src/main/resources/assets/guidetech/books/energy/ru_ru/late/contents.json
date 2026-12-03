@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Середина игры",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:late.mid",
+      "paragraph": true
+    },
+    {
+      "text": "» Реакторы и конец игры",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:late.end",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:late.mistakes",
+      "paragraph": true
+    }
+  ]
+}

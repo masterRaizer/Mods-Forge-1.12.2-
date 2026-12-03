@@ -1,0 +1,54 @@
+{
+  "title": "Индукционный порт",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock2",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock2",
+    "damage": 2,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Окно ввода и вывода энергии. Ставится в стенку."
+    }
+  ]
+}

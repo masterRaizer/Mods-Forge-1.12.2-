@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "gears/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "gears/why.json"
+  },
+  {
+    "name": "why_2",
+    "type": "text",
+    "data": "gears/why_2.json"
+  },
+  {
+    "name": "gear_wood",
+    "type": "crafting",
+    "data": "gears/gear_wood.json"
+  },
+  {
+    "name": "gear_stone",
+    "type": "crafting",
+    "data": "gears/gear_stone.json"
+  },
+  {
+    "name": "gear_diamond",
+    "type": "crafting",
+    "data": "gears/gear_diamond.json"
+  },
+  {
+    "name": "wrench",
+    "type": "crafting",
+    "data": "gears/wrench.json"
+  },
+  {
+    "name": "wrench_use",
+    "type": "text",
+    "data": "gears/wrench_use.json"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "title": "Зомби генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_fused_quartz"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 40
+      },
+      {
+        "id": "enderio:block_fused_quartz"
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_fused_quartz"
+      },
+      {
+        "id": "enderio:block_fused_quartz"
+      },
+      {
+        "id": "enderio:block_fused_quartz"
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_zombie_generator"
+  },
+  "description": [
+    {
+      "text": "Работает на питательном дистилляте."
+    }
+  ]
+}

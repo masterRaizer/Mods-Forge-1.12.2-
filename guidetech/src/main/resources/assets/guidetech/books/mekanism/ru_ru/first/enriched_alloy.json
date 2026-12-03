@@ -1,0 +1,38 @@
+{
+  "title": "Обогащённый сплав",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "mekanism:compressedredstone"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Железо и редстоун. Нужен почти в каждом рецепте.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 8
+  }
+}

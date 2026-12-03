@@ -1,0 +1,24 @@
+{
+  "title": "Пластина в прессе",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:mold"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ]
+  ],
+  "description": []
+}

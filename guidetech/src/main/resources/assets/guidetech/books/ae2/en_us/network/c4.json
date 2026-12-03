@@ -1,0 +1,52 @@
+{
+  "title": "Компонент 4k",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 35
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 35
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 35
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:material",
+    "damage": 36
+  },
+  "description": [
+    {
+      "text": "Компоненты 1k и процессор."
+    }
+  ]
+}

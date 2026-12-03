@@ -1,0 +1,47 @@
+{
+  "title": "Краник",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:treetap"
+  },
+  "description": [
+    {
+      "text": "ПКМ по влажному пятну ствола: выпадет латекс. Пятно потом зарастает."
+    }
+  ]
+}

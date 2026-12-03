@@ -1,0 +1,52 @@
+{
+  "title": "Реагентный генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 259
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Нужна пара: твёрдый предмет и жидкость."
+    }
+  ]
+}

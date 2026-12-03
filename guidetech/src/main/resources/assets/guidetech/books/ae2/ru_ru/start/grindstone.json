@@ -1,0 +1,48 @@
+{
+  "title": "Кварцевый дробитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 22
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "appliedenergistics2:material"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": "appliedenergistics2:material"
+      },
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:grindstone"
+  },
+  "description": [
+    {
+      "text": "Поставь рукоятку рядом и кликай по ней."
+    }
+  ]
+}

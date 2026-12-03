@@ -1,0 +1,46 @@
+{
+  "title": "Реле LV",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:hardened_clay"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "minecraft:hardened_clay"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:connector",
+    "damage": 1,
+    "amount": 8
+  }
+}

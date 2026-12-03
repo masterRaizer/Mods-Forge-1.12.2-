@@ -1,0 +1,16 @@
+{
+  "title": "Кремний",
+  "input": {
+    "id": "enderio:item_material",
+    "damage": 33
+  },
+  "result": {
+    "id": "appliedenergistics2:material",
+    "damage": 5
+  },
+  "description": [
+    {
+      "text": "Плавь пыль кварца в печи."
+    }
+  ]
+}

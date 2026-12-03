@@ -1,0 +1,31 @@
+{
+  "title": "Ракетное топливо",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:gunpowder"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Вход: Самогон, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Выход: Ракетное топливо, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_vat"
+  }
+}

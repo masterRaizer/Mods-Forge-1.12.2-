@@ -1,0 +1,11 @@
+{
+  "title": "Какая энергия (2)",
+  "text": [
+    {
+      "text": "Все числа расхода и выработки взяты из настроек этой сборки (mekanism.cfg).",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
+    }
+  ]
+}

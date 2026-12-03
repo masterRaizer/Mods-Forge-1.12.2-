@@ -1,0 +1,48 @@
+{
+  "title": "Золотая труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_gold_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Ускоряет предметы."
+    }
+  ]
+}

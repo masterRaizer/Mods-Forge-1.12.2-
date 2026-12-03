@@ -1,0 +1,49 @@
+{
+  "title": "Кирпич доменной печи",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:netherbrick"
+      },
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:netherbrick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "id": "minecraft:brick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:netherbrick"
+      },
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:netherbrick"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:stone_decoration",
+    "damage": 1,
+    "amount": 3
+  },
+  "description": [
+    {
+      "text": "Нужно 27 штук. В центре огненный порошок."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Роторный сгуститель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:machineblock2",
+        "damage": 11,
+        "nbt": {
+          "tier": 0
+        }
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2"
+  },
+  "description": [
+    {
+      "text": "Превращает газ в жидкость и обратно. Нужен, чтобы возить газ по жидкостным трубам и хранить в баках."
+    }
+  ]
+}

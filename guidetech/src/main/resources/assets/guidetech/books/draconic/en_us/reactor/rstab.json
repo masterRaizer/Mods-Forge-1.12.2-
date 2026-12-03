@@ -1,0 +1,65 @@
+{
+  "title": "Стабилизатор реактора",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:reactor_part"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_energy_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:reactor_part",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:chaotic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:reactor_component"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужно минимум четыре.",
+      "paragraph": true
+    }
+  ]
+}

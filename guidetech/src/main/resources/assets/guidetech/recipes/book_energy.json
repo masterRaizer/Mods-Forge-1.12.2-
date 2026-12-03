@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "minecraft:redstone",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "guidetech:guide",
+  "data": 0
+ }
+}

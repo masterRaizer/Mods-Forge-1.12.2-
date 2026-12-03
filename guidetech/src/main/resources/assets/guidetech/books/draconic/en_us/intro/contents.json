@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» Порядок прохождения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    },
+    {
+      "text": "» Что важно знать сразу",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.warn",
+      "paragraph": true
+    }
+  ]
+}

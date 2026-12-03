@@ -1,0 +1,56 @@
+{
+  "title": "Обогащённое урановое топливо",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:nuclear",
+        "damage": 2
+      },
+      {
+        "id": "ic2:nuclear",
+        "damage": 2
+      },
+      {
+        "id": "ic2:nuclear",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "ic2:nuclear",
+        "damage": 5
+      },
+      {
+        "id": "ic2:nuclear",
+        "damage": 5
+      },
+      {
+        "id": "ic2:nuclear",
+        "damage": 5
+      }
+    ],
+    [
+      {
+        "id": "ic2:nuclear",
+        "damage": 2
+      },
+      {
+        "id": "ic2:nuclear",
+        "damage": 2
+      },
+      {
+        "id": "ic2:nuclear",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:nuclear"
+  },
+  "description": [
+    {
+      "text": "6 штук U-238 и 3 кусочка U-235. Топливо идёт в топливные стержни."
+    }
+  ]
+}

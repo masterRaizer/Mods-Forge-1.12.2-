@@ -1,0 +1,19 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Мультиферма",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:farms.farm_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Удобрения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:farms.fert_info",
+      "paragraph": true
+    }
+  ]
+}

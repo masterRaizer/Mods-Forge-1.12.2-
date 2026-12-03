@@ -1,0 +1,47 @@
+{
+  "title": "Энергетическое ядро",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "draconicevolution:wyvern_core"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:energy_storage_core"
+  },
+  "description": [
+    {
+      "text": "Кольцо из слитков и ядер вокруг ядра Виверны."
+    }
+  ]
+}

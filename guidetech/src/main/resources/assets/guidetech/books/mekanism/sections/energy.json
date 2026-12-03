@@ -1,0 +1,107 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "energy/contents.json"
+  },
+  {
+    "name": "en_intro",
+    "type": "text",
+    "data": "energy/en_intro.json"
+  },
+  {
+    "name": "en_intro_2",
+    "type": "text",
+    "data": "energy/en_intro_2.json"
+  },
+  {
+    "name": "solar_panel",
+    "type": "crafting",
+    "data": "energy/solar_panel.json"
+  },
+  {
+    "name": "solar",
+    "type": "crafting",
+    "data": "energy/solar.json"
+  },
+  {
+    "name": "adv_solar",
+    "type": "crafting",
+    "data": "energy/adv_solar.json"
+  },
+  {
+    "name": "heat_gen",
+    "type": "crafting",
+    "data": "energy/heat_gen.json"
+  },
+  {
+    "name": "bio_gen",
+    "type": "crafting",
+    "data": "energy/bio_gen.json"
+  },
+  {
+    "name": "biofuel",
+    "type": "text",
+    "data": "energy/biofuel.json"
+  },
+  {
+    "name": "wind",
+    "type": "crafting",
+    "data": "energy/wind.json"
+  },
+  {
+    "name": "gas_gen",
+    "type": "crafting",
+    "data": "energy/gas_gen.json"
+  },
+  {
+    "name": "gens_table",
+    "type": "text",
+    "data": "energy/gens_table.json"
+  },
+  {
+    "name": "tablet",
+    "type": "crafting",
+    "data": "energy/tablet.json"
+  },
+  {
+    "name": "cube_basic",
+    "type": "crafting",
+    "data": "energy/cube_basic.json"
+  },
+  {
+    "name": "cube_adv",
+    "type": "crafting",
+    "data": "energy/cube_adv.json"
+  },
+  {
+    "name": "cube_elite",
+    "type": "crafting",
+    "data": "energy/cube_elite.json"
+  },
+  {
+    "name": "cube_ult",
+    "type": "crafting",
+    "data": "energy/cube_ult.json"
+  },
+  {
+    "name": "cable",
+    "type": "crafting",
+    "data": "energy/cable.json"
+  },
+  {
+    "name": "cable_tiers",
+    "type": "text",
+    "data": "energy/cable_tiers.json"
+  },
+  {
+    "name": "cable_tiers_2",
+    "type": "text",
+    "data": "energy/cable_tiers_2.json"
+  },
+  {
+    "name": "charger",
+    "type": "crafting",
+    "data": "energy/charger.json"
+  }
+]

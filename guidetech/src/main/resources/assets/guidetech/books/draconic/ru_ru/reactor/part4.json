@@ -1,0 +1,48 @@
+{
+  "title": "Фокусирующее кольцо",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "draconicevolution:wyvern_core"
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:reactor_part",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Деталь для стабилизатора."
+    }
+  ]
+}

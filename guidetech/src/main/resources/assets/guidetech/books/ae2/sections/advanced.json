@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "advanced/contents.json"
+  },
+  {
+    "name": "wireless",
+    "type": "text",
+    "data": "advanced/wireless.json"
+  },
+  {
+    "name": "wap",
+    "type": "crafting",
+    "data": "advanced/wap.json"
+  },
+  {
+    "name": "wterm",
+    "type": "crafting",
+    "data": "advanced/wterm.json"
+  },
+  {
+    "name": "spatial",
+    "type": "text",
+    "data": "advanced/spatial.json"
+  },
+  {
+    "name": "spatial_2",
+    "type": "text",
+    "data": "advanced/spatial_2.json"
+  },
+  {
+    "name": "pylon",
+    "type": "crafting",
+    "data": "advanced/pylon.json"
+  },
+  {
+    "name": "sport",
+    "type": "crafting",
+    "data": "advanced/sport.json"
+  },
+  {
+    "name": "scell2",
+    "type": "crafting",
+    "data": "advanced/scell2.json"
+  },
+  {
+    "name": "quantum",
+    "type": "text",
+    "data": "advanced/quantum.json"
+  },
+  {
+    "name": "qlink",
+    "type": "crafting",
+    "data": "advanced/qlink.json"
+  }
+]

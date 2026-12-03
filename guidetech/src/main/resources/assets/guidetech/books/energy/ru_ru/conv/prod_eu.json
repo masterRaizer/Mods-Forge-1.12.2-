@@ -1,0 +1,50 @@
+{
+  "title": "Производитель EU (НН)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 4,
+        "nbt": {
+          "type": 4,
+          "insulation": 1
+        }
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ],
+    [
+      {
+        "id": "ic2:te",
+        "damage": 77
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 5
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "energyconverters:energy_producer_eu"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Энергия",
+  "text": [
+    {
+      "text": "Машины Forestry питаются энергией RF.",
+      "paragraph": true
+    },
+    {
+      "text": "Двигатели Forestry дают RF и подходят к машинам Forestry.",
+      "paragraph": true
+    },
+    {
+      "text": "Промышленная пасека Gendustry показывает энергию в EU. Так настроена сборка.",
+      "paragraph": true
+    },
+    {
+      "text": "Двигатели BuildCraft дают МДж. Это другая энергия, не RF.",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
+    }
+  ]
+}

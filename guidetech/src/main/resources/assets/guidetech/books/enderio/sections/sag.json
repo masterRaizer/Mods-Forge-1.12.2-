@@ -1,0 +1,52 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "sag/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "sag/why.json"
+  },
+  {
+    "name": "simple_sag",
+    "type": "crafting",
+    "data": "sag/simple_sag.json"
+  },
+  {
+    "name": "sag",
+    "type": "crafting",
+    "data": "sag/sag.json"
+  },
+  {
+    "name": "silicon",
+    "type": "guidetech:machine",
+    "data": "sag/silicon.json"
+  },
+  {
+    "name": "iron",
+    "type": "guidetech:machine",
+    "data": "sag/iron.json"
+  },
+  {
+    "name": "balls",
+    "type": "text",
+    "data": "sag/balls.json"
+  },
+  {
+    "name": "balls_2",
+    "type": "text",
+    "data": "sag/balls_2.json"
+  },
+  {
+    "name": "ball",
+    "type": "crafting",
+    "data": "sag/ball.json"
+  },
+  {
+    "name": "obsidian",
+    "type": "guidetech:machine",
+    "data": "sag/obsidian.json"
+  }
+]

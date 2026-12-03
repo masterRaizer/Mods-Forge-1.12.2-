@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» Руды в этой сборке",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.ores",
+      "paragraph": true
+    },
+    {
+      "text": "» План развития",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    }
+  ]
+}

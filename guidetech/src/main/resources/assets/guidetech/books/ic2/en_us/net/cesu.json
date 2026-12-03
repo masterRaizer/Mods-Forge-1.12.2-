@@ -1,0 +1,63 @@
+{
+  "title": "МЭСН",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 355
+      },
+      {
+        "id": "contenttweaker:modeladvbat"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 355
+      }
+    ],
+    [
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      },
+      {
+        "id": "contenttweaker:modeladvbat"
+      },
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 355
+      },
+      {
+        "id": "contenttweaker:modeladvbat"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 355
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 73,
+    "nbt": {
+      "energy": 300000.0
+    }
+  },
+  "description": [
+    {
+      "text": "Тир 2. В рецепте «Улучшенный аккумулятор» из мода сборки."
+    }
+  ]
+}

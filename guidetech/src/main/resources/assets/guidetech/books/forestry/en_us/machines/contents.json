@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Общее",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.machines_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Прочный корпус",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.sturdy",
+      "paragraph": true
+    },
+    {
+      "text": "» Плотник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.carpenter",
+      "paragraph": true
+    },
+    {
+      "text": "» Плотник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.carpenter_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Соковыжималка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.squeezer",
+      "paragraph": true
+    },
+    {
+      "text": "» Центрифуга",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.centrifuge",
+      "paragraph": true
+    },
+    {
+      "text": "» Бродильный аппарат",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.fermenter",
+      "paragraph": true
+    },
+    {
+      "text": "» Дистиллятор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.still",
+      "paragraph": true
+    },
+    {
+      "text": "» Увлажнитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.moistener",
+      "paragraph": true
+    },
+    {
+      "text": "» Разливочный механизм",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.bottler",
+      "paragraph": true
+    },
+    {
+      "text": "» Электроламповый завод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:machines.fabricator",
+      "paragraph": true
+    }
+  ]
+}

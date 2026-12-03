@@ -1,0 +1,48 @@
+{
+  "title": "Внутренний ротор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:reactor_part",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Деталь для стабилизатора и инжектора."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Противогаз",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:gasmask"
+  },
+  "description": [
+    {
+      "text": "Нужен против ядовитых газов и при работе с реактором."
+    }
+  ]
+}

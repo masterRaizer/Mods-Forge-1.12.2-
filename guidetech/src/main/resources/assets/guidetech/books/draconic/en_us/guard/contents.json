@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Сердце Дракона",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:guard.heart",
+      "paragraph": true
+    },
+    {
+      "text": "» Сердце: кристаллы Энда",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:guard.summon1",
+      "paragraph": true
+    },
+    {
+      "text": "» Сердце и осколки хаоса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:guard.summon2",
+      "paragraph": true
+    },
+    {
+      "text": "» Хаос-Страж",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:guard.guardian",
+      "paragraph": true
+    },
+    {
+      "text": "» Осколки хаоса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:guard.shard",
+      "paragraph": true
+    },
+    {
+      "text": "» Что изменено в сборке",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:guard.packs",
+      "paragraph": true
+    }
+  ]
+}

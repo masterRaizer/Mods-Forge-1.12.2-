@@ -1,0 +1,50 @@
+{
+  "title": "Предметная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      },
+      {
+        "id": "thermalfoundation:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 129
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermaldynamics:duct_32",
+    "amount": 6
+  },
+  "description": [
+    {
+      "text": "Олово и закалённое стекло. 6 штук за раз."
+    }
+  ]
+}

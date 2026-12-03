@@ -1,0 +1,57 @@
+{
+  "title": "Красная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 3
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 3
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_redstone_conduit",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Несёт сигнал красного камня."
+    }
+  ]
+}

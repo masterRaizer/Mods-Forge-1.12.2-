@@ -1,0 +1,54 @@
+{
+  "title": "Связыватель душ",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      },
+      {
+        "id": "enderio:block_enderman_skull"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      }
+    ],
+    [
+      {
+        "id": "minecraft:skull",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 53
+      },
+      {
+        "id": "minecraft:skull",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      },
+      {
+        "id": "minecraft:skull"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_soul_binder"
+  },
+  "description": [
+    {
+      "text": "Четыре соулариума и четыре головы."
+    }
+  ]
+}

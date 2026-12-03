@@ -1,0 +1,47 @@
+{
+  "title": "Флаксовый контроллер (мод)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxcontroller"
+  },
+  "description": [
+    {
+      "text": "Блоки, ядра и флакс."
+    }
+  ]
+}

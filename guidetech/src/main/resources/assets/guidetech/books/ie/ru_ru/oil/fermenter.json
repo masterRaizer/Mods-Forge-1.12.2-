@@ -1,0 +1,22 @@
+{
+  "title": "Ферментер",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:reeds"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Выход: Этанол, 80 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Тростник, картошка, яблоко или арбуз: 80 мВ этанола.",
+      "paragraph": true
+    }
+  ]
+}

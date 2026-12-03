@@ -1,0 +1,31 @@
+{
+  "title": "Шина хранения",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:sticky_piston"
+      },
+      {
+        "id": "appliedenergistics2:interface"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 220
+  },
+  "description": [
+    {
+      "text": "Подключает сундук как склад."
+    }
+  ]
+}

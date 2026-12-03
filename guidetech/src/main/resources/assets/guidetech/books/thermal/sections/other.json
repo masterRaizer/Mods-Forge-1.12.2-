@@ -1,0 +1,52 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "other/contents.json"
+  },
+  {
+    "name": "list",
+    "type": "text",
+    "data": "other/list.json"
+  },
+  {
+    "name": "insolator",
+    "type": "crafting",
+    "data": "other/insolator.json"
+  },
+  {
+    "name": "insolator_wheat",
+    "type": "guidetech:machine",
+    "data": "other/insolator_wheat.json"
+  },
+  {
+    "name": "compactor",
+    "type": "crafting",
+    "data": "other/compactor.json"
+  },
+  {
+    "name": "crucible",
+    "type": "crafting",
+    "data": "other/crucible.json"
+  },
+  {
+    "name": "centrifuge",
+    "type": "crafting",
+    "data": "other/centrifuge.json"
+  },
+  {
+    "name": "precip",
+    "type": "guidetech:machine",
+    "data": "other/precip.json"
+  },
+  {
+    "name": "extruder",
+    "type": "guidetech:machine",
+    "data": "other/extruder.json"
+  },
+  {
+    "name": "more",
+    "type": "text",
+    "data": "other/more.json"
+  }
+]

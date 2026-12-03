@@ -1,0 +1,47 @@
+{
+  "title": "Ядро слияния",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:lapis_block"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:lapis_block"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:diamond"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:lapis_block"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:lapis_block"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:fusion_crafting_core"
+  },
+  "description": [
+    {
+      "text": "Стоит в центре. Лазурит, алмазы и Ядро Дракона."
+    }
+  ]
+}

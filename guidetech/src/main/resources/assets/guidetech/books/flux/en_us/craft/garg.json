@@ -1,0 +1,47 @@
+{
+  "title": "Гигантское хранилище",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:herculeanfluxstorage"
+      },
+      {
+        "id": "fluxnetworks:herculeanfluxstorage"
+      },
+      {
+        "id": "fluxnetworks:herculeanfluxstorage"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass_pane"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:herculeanfluxstorage"
+      },
+      {
+        "id": "fluxnetworks:herculeanfluxstorage"
+      },
+      {
+        "id": "fluxnetworks:herculeanfluxstorage"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:gargantuanfluxstorage"
+  },
+  "description": [
+    {
+      "text": "Геркулесовы хранилища и стеклянные панели."
+    }
+  ]
+}

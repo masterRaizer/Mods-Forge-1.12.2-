@@ -1,0 +1,25 @@
+{
+  "title": "Курс обмена",
+  "text": [
+    {
+      "text": "Курсы в этой сборке (по конфигам Energy Converters и Mekanism):",
+      "paragraph": true
+    },
+    {
+      "text": "1 EU = 4 RF.",
+      "paragraph": true
+    },
+    {
+      "text": "1 MJ = 15 RF.",
+      "paragraph": true
+    },
+    {
+      "text": "1 RF = 2,5 Дж (Mekanism). 1 EU = 10 Дж.",
+      "paragraph": true
+    },
+    {
+      "text": "AE2: 2 RF = 1 AE, 1 EU = 2 AE.",
+      "paragraph": true
+    }
+  ]
+}

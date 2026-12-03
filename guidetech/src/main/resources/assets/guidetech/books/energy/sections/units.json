@@ -1,0 +1,52 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "units/contents.json"
+  },
+  {
+    "name": "welcome",
+    "type": "text",
+    "data": "units/welcome.json"
+  },
+  {
+    "name": "welcome_2",
+    "type": "text",
+    "data": "units/welcome_2.json"
+  },
+  {
+    "name": "books",
+    "type": "text",
+    "data": "units/books.json"
+  },
+  {
+    "name": "books_2",
+    "type": "text",
+    "data": "units/books_2.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "units/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "units/what_2.json"
+  },
+  {
+    "name": "what_3",
+    "type": "text",
+    "data": "units/what_3.json"
+  },
+  {
+    "name": "ticks",
+    "type": "text",
+    "data": "units/ticks.json"
+  },
+  {
+    "name": "ticks_2",
+    "type": "text",
+    "data": "units/ticks_2.json"
+  }
+]

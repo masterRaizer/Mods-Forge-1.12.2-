@@ -1,0 +1,52 @@
+{
+  "title": "Завод сплавов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    ],
+    [
+      {
+        "id": "minecraft:furnace"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:furnace"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 73
+      },
+      {
+        "id": "minecraft:cauldron"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 73
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_alloy_smelter"
+  },
+  "description": [
+    {
+      "text": "Три печи и котёл вокруг шасси."
+    }
+  ]
+}

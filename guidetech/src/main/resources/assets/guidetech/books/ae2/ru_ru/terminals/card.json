@@ -1,0 +1,50 @@
+{
+  "title": "Базовая карта",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:material",
+    "damage": 25,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Основа карт улучшений."
+    }
+  ]
+}

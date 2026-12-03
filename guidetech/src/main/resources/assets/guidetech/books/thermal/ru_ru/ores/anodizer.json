@@ -1,0 +1,33 @@
+{
+  "title": "Печь с аугментом для руды",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "id": "atum:iron_ore"
+      },
+      {
+        "id": "modernbackports:deepslate_iron_ore"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot",
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "С аугментом «Флаксовый анодизатор» из руды получаются 2 слитка. ",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine"
+  }
+}

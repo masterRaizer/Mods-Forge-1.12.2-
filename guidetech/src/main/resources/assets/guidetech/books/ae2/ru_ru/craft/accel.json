@@ -1,0 +1,31 @@
+{
+  "title": "Блок обработки крафта",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 24
+      },
+      {
+        "id": "appliedenergistics2:crafting_unit"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:crafting_accelerator"
+  },
+  "description": [
+    {
+      "text": "Ускоряет CPU."
+    }
+  ]
+}

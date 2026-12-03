@@ -1,0 +1,38 @@
+{
+  "title": "Изоляция провода",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting"
+      },
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 0
+        }
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:cable",
+    "nbt": {
+      "type": 0,
+      "insulation": 1
+    }
+  },
+  "description": [
+    {
+      "text": "Провод + резина = изолированный провод. Резину даёт экстрактор из латекса."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Закрытый кабель",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:wool"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 36
+  },
+  "description": [
+    {
+      "text": "Стеклянный кабель и шерсть."
+    }
+  ]
+}

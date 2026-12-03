@@ -1,0 +1,34 @@
+{
+  "title": "Объединитель: осмий",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 2,
+        "amount": 8
+      }
+    ],
+    [
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:oreblock"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Осмиевая руда из 8 осмиевых пылей и булыжника. Так осмий можно «разводить».",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 2
+  }
+}

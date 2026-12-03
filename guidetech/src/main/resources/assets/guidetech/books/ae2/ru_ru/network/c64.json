@@ -1,0 +1,52 @@
+{
+  "title": "Компонент 64k",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:glowstone_dust"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:glowstone_dust"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 37
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 37
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glowstone_dust"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 37
+      },
+      {
+        "id": "minecraft:glowstone_dust"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:material",
+    "damage": 38
+  },
+  "description": [
+    {
+      "text": "Компоненты 16k и процессор."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Атомный разборщик",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:atomicdisassembler"
+  },
+  "description": [
+    {
+      "text": "Инструмент: копает как алмазный, умеет жилами и режимами. Заряжается энергией."
+    }
+  ]
+}

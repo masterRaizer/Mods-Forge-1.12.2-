@@ -1,0 +1,103 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Как устроен реактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_over",
+      "paragraph": true
+    },
+    {
+      "text": "» Реакторная камера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_chamber",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядерный реактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_reactor",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор: один блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_st1",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор с 2 камерами",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_st2",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор с 6 камерами",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_st3",
+      "paragraph": true
+    },
+    {
+      "text": "» Что такое тепло",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_heat",
+      "paragraph": true
+    },
+    {
+      "text": "» Компоненты",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_comp",
+      "paragraph": true
+    },
+    {
+      "text": "» Обшивка и отражатели",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_comp2",
+      "paragraph": true
+    },
+    {
+      "text": "» Теплоотвод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_vent",
+      "paragraph": true
+    },
+    {
+      "text": "» Реакторный теплоотвод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_rvent",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо в сборке",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Стержень с ураном",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_rod",
+      "paragraph": true
+    },
+    {
+      "text": "» Безопасный запуск",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.r_safe",
+      "paragraph": true
+    }
+  ]
+}

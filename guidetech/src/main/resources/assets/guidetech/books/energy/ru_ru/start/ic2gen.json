@@ -1,0 +1,53 @@
+{
+  "title": "Генератор IC2",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:re_battery",
+        "damage": 26
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:te",
+        "damage": 46
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Жжёт уголь и всё, что горит в печи. 10 EU/т."
+    }
+  ]
+}

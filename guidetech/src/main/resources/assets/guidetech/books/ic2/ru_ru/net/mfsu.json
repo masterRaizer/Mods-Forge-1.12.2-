@@ -1,0 +1,57 @@
+{
+  "title": "МФСУ",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      }
+    ],
+    [
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      },
+      {
+        "id": "ic2:te",
+        "damage": 74,
+        "nbt": {
+          "energy": 4000000.0
+        }
+      },
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      }
+    ],
+    [
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 13
+      },
+      {
+        "id": "contenttweaker:modelbatlamacrystal"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 75,
+    "nbt": {
+      "energy": 40000000.0
+    }
+  },
+  "description": [
+    {
+      "text": "Тир 4. Из МФЭ и Лапотронных кристаллов мода сборки."
+    }
+  ]
+}

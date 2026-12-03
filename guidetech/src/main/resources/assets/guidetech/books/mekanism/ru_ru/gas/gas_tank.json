@@ -1,0 +1,54 @@
+{
+  "title": "Газовый баллон (основной)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:gastank",
+    "nbt": {
+      "tier": 0
+    }
+  },
+  "description": [
+    {
+      "text": "Хранит газ. Продвинутые уровни делаются из него со сплавами."
+    }
+  ]
+}

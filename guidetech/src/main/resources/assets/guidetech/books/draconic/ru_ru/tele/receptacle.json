@@ -1,0 +1,47 @@
+{
+  "title": "Приёмник телепортации",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "draconicevolution:infused_obsidian"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:dislocator_receptacle"
+  },
+  "description": [
+    {
+      "text": "Портал из заряженного обсидиана размером от 1x1 до 150x150. Цель задаёт телепортер."
+    }
+  ]
+}

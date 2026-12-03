@@ -1,0 +1,34 @@
+{
+  "title": "x5: кристалл в осколок",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:crystal",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:shard",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен газ: хлороводород.",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Кристалл через инъекционную камеру. Дальше как x4.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock2",
+    "damage": 3
+  }
+}

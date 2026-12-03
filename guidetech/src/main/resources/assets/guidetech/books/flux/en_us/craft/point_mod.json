@@ -1,0 +1,47 @@
+{
+  "title": "Флаксовая точка (мод)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxpoint"
+  },
+  "description": [
+    {
+      "text": "Ядра и редстоуновый блок в центре."
+    }
+  ]
+}

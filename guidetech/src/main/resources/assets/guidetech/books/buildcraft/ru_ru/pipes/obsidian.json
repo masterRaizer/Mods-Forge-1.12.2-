@@ -1,0 +1,48 @@
+{
+  "title": "Обсидиановая труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_obsidian_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Подбирает предметы с земли. Работает от двигателя."
+    }
+  ]
+}

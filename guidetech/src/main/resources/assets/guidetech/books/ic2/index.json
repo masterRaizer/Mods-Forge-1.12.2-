@@ -1,0 +1,89 @@
+[
+  {
+    "name": "intro",
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "ic2:te",
+        "damage": 3
+      }
+    }
+  },
+  {
+    "name": "first",
+    "data": "sections/first.json",
+    "icon": {
+      "item": {
+        "id": "ic2:treetap"
+      }
+    }
+  },
+  {
+    "name": "ores",
+    "data": "sections/ores.json",
+    "icon": {
+      "item": {
+        "id": "ic2:te",
+        "damage": 47
+      }
+    }
+  },
+  {
+    "name": "net",
+    "data": "sections/net.json",
+    "icon": {
+      "item": {
+        "id": "ic2:te",
+        "damage": 72
+      }
+    }
+  },
+  {
+    "name": "gens",
+    "data": "sections/gens.json",
+    "icon": {
+      "item": {
+        "id": "ic2:te",
+        "damage": 4
+      }
+    }
+  },
+  {
+    "name": "reactor",
+    "data": "sections/reactor.json",
+    "icon": {
+      "item": {
+        "id": "ic2:te",
+        "damage": 22
+      }
+    }
+  },
+  {
+    "name": "htc",
+    "data": "sections/htc.json",
+    "icon": {
+      "item": {
+        "id": "htc_reactors:nuclear_reactor"
+      }
+    }
+  },
+  {
+    "name": "matter",
+    "data": "sections/matter.json",
+    "icon": {
+      "item": {
+        "id": "ic2:misc_resource",
+        "damage": 3
+      }
+    }
+  },
+  {
+    "name": "pack",
+    "data": "sections/pack.json",
+    "icon": {
+      "item": {
+        "id": "energyconverters:energy_bridge"
+      }
+    }
+  }
+]

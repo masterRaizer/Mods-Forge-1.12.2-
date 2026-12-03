@@ -1,0 +1,47 @@
+{
+  "title": "Сачок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:wool"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:scoop"
+  },
+  "description": [
+    {
+      "text": "Сачком ломают улей: из него выпадают пчёлы. Принцесса и трутни - то, что нужно."
+    }
+  ]
+}

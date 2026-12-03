@@ -1,0 +1,72 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "ores/contents.json"
+  },
+  {
+    "name": "gen",
+    "type": "text",
+    "data": "ores/gen.json"
+  },
+  {
+    "name": "gen_2",
+    "type": "text",
+    "data": "ores/gen_2.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "ores/why.json"
+  },
+  {
+    "name": "why_2",
+    "type": "text",
+    "data": "ores/why_2.json"
+  },
+  {
+    "name": "pulv_copper",
+    "type": "guidetech:machine",
+    "data": "ores/pulv_copper.json"
+  },
+  {
+    "name": "pulv_iron",
+    "type": "guidetech:machine",
+    "data": "ores/pulv_iron.json"
+  },
+  {
+    "name": "furnace_ore",
+    "type": "guidetech:machine",
+    "data": "ores/furnace_ore.json"
+  },
+  {
+    "name": "anodizer",
+    "type": "guidetech:machine",
+    "data": "ores/anodizer.json"
+  },
+  {
+    "name": "smelt_sand",
+    "type": "guidetech:machine",
+    "data": "ores/smelt_sand.json"
+  },
+  {
+    "name": "smelt_slag",
+    "type": "guidetech:machine",
+    "data": "ores/smelt_slag.json"
+  },
+  {
+    "name": "chain",
+    "type": "text",
+    "data": "ores/chain.json"
+  },
+  {
+    "name": "chain_2",
+    "type": "text",
+    "data": "ores/chain_2.json"
+  },
+  {
+    "name": "smelt_dust",
+    "type": "guidetech:machine",
+    "data": "ores/smelt_dust.json"
+  }
+]

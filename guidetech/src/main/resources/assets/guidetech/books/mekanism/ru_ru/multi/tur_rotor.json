@@ -1,0 +1,54 @@
+{
+  "title": "Ротор турбины",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 7
+  },
+  "description": [
+    {
+      "text": "Центральная колонна. На ротор вешаются лопасти."
+    }
+  ]
+}

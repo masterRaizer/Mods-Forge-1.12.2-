@@ -1,0 +1,80 @@
+{
+  "title": "Инжектор Виверны",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:crafting_injector"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_block"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:crafting_injector",
+        "damage": 1
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из базового инжектора слиянием.",
+      "paragraph": true
+    }
+  ]
+}

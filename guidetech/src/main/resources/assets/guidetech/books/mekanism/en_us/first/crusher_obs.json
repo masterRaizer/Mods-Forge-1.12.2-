@@ -1,0 +1,28 @@
+{
+  "title": "Обсидиан в пыль",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 770,
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Камера обогащения: из одного обсидиана выходит 4 измельчённых обсидиана.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock"
+  }
+}

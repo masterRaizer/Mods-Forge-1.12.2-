@@ -1,0 +1,53 @@
+{
+  "title": "Компактор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine",
+    "damage": 5
+  },
+  "description": [
+    {
+      "text": "Прессует предметы в пластины, шестерни и блоки."
+    }
+  ]
+}

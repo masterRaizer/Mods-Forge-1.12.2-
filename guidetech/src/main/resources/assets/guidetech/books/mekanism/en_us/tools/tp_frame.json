@@ -1,0 +1,50 @@
+{
+  "title": "Каркас телепорта",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:ingot"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 3
+      },
+      {
+        "id": "mekanism:ingot"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock",
+    "damage": 7,
+    "amount": 9
+  },
+  "description": [
+    {
+      "text": "Рецепт даёт 9 каркасов. Нужны обсидиановые слитки Mekanism и светокаменный слиток."
+    }
+  ]
+}

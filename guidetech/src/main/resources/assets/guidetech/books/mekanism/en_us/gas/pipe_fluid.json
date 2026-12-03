@@ -1,0 +1,54 @@
+{
+  "title": "Механическая труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:transmitter",
+    "damage": 1,
+    "amount": 8,
+    "nbt": {
+      "tier": 0
+    }
+  },
+  "description": [
+    {
+      "text": "Возит жидкость. Основная труба: 100 мБ/т, продвинутые быстрее."
+    }
+  ]
+}

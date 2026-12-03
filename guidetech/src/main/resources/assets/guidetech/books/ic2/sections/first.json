@@ -1,0 +1,82 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "first/contents.json"
+  },
+  {
+    "name": "rubber",
+    "type": "text",
+    "data": "first/rubber.json"
+  },
+  {
+    "name": "tree",
+    "type": "guidetech:structure",
+    "data": "first/tree.json"
+  },
+  {
+    "name": "treetap",
+    "type": "crafting",
+    "data": "first/treetap.json"
+  },
+  {
+    "name": "casing",
+    "type": "crafting",
+    "data": "first/casing.json"
+  },
+  {
+    "name": "ifurn",
+    "type": "crafting",
+    "data": "first/ifurn.json"
+  },
+  {
+    "name": "circuit",
+    "type": "crafting",
+    "data": "first/circuit.json"
+  },
+  {
+    "name": "cables_1",
+    "type": "text",
+    "data": "first/cables_1.json"
+  },
+  {
+    "name": "cutter",
+    "type": "crafting",
+    "data": "first/cutter.json"
+  },
+  {
+    "name": "cable",
+    "type": "crafting",
+    "data": "first/cable.json"
+  },
+  {
+    "name": "cable_ins",
+    "type": "crafting",
+    "data": "first/cable_ins.json"
+  },
+  {
+    "name": "gen",
+    "type": "crafting",
+    "data": "first/gen.json"
+  },
+  {
+    "name": "gen_use",
+    "type": "text",
+    "data": "first/gen_use.json"
+  },
+  {
+    "name": "efurn",
+    "type": "crafting",
+    "data": "first/efurn.json"
+  },
+  {
+    "name": "batbox",
+    "type": "crafting",
+    "data": "first/batbox.json"
+  },
+  {
+    "name": "first_power",
+    "type": "text",
+    "data": "first/first_power.json"
+  }
+]

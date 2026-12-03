@@ -1,0 +1,57 @@
+{
+  "title": "Химический наполнитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 9
+      },
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Смешивает два газа в третий. В JEI 4 рецепта."
+    }
+  ]
+}

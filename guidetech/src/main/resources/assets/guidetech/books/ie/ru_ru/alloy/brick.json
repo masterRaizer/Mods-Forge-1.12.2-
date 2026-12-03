@@ -1,0 +1,32 @@
+{
+  "title": "Печной кирпич",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:sandstone"
+      },
+      {
+        "id": "minecraft:brick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:sandstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:stone_decoration",
+    "damage": 10,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Нужно 8 штук."
+    }
+  ]
+}

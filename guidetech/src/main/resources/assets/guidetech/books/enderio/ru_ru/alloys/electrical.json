@@ -1,0 +1,54 @@
+{
+  "title": "Наэлектризованная сталь",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 23
+      },
+      {
+        "id": "threng:material",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 5
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 5
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Основа шасси и проводов. Нужны кремний и угольная пыль.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

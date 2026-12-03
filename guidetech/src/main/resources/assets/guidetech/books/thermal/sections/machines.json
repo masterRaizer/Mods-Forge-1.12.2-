@@ -1,0 +1,67 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "machines/contents.json"
+  },
+  {
+    "name": "frame_info",
+    "type": "text",
+    "data": "machines/frame_info.json"
+  },
+  {
+    "name": "frame",
+    "type": "crafting",
+    "data": "machines/frame.json"
+  },
+  {
+    "name": "common",
+    "type": "text",
+    "data": "machines/common.json"
+  },
+  {
+    "name": "common_2",
+    "type": "text",
+    "data": "machines/common_2.json"
+  },
+  {
+    "name": "furnace",
+    "type": "crafting",
+    "data": "machines/furnace.json"
+  },
+  {
+    "name": "pulverizer",
+    "type": "crafting",
+    "data": "machines/pulverizer.json"
+  },
+  {
+    "name": "sawmill",
+    "type": "crafting",
+    "data": "machines/sawmill.json"
+  },
+  {
+    "name": "saw_log",
+    "type": "guidetech:machine",
+    "data": "machines/saw_log.json"
+  },
+  {
+    "name": "smelter",
+    "type": "crafting",
+    "data": "machines/smelter.json"
+  },
+  {
+    "name": "smelter_gui",
+    "type": "text",
+    "data": "machines/smelter_gui.json"
+  },
+  {
+    "name": "wrench",
+    "type": "crafting",
+    "data": "machines/wrench.json"
+  },
+  {
+    "name": "meter",
+    "type": "crafting",
+    "data": "machines/meter.json"
+  }
+]

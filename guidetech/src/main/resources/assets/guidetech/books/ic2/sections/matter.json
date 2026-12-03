@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "matter/contents.json"
+  },
+  {
+    "name": "uu",
+    "type": "text",
+    "data": "matter/uu.json"
+  },
+  {
+    "name": "uu_gen",
+    "type": "crafting",
+    "data": "matter/uu_gen.json"
+  },
+  {
+    "name": "uu_iron",
+    "type": "guidetech:machine",
+    "data": "matter/uu_iron.json"
+  },
+  {
+    "name": "uu_fab",
+    "type": "text",
+    "data": "matter/uu_fab.json"
+  }
+]

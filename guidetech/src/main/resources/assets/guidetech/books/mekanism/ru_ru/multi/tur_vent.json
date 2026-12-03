@@ -1,0 +1,53 @@
+{
+  "title": "Вентиль турбины",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      },
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 12,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Выпускное отверстие с решёткой. Рецепт даёт 2 штуки."
+    }
+  ]
+}

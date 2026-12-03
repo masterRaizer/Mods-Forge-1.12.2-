@@ -1,0 +1,52 @@
+{
+  "title": "Пространственный пилон",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 8
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 8
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:spatial_pylon"
+  },
+  "description": [
+    {
+      "text": "Ставится по рёбрам области."
+    }
+  ]
+}

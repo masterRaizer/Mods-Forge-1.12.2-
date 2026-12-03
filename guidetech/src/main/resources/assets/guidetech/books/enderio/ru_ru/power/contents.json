@@ -1,0 +1,103 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Откуда берётся энергия",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.intro",
+      "paragraph": true
+    },
+    {
+      "text": "» Простой генератор Стирлинга",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.simple_stirling",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор Стирлинга",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.stirling",
+      "paragraph": true
+    },
+    {
+      "text": "» Как кормить Стирлинга",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.stirling_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор внутреннего сгорания",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.combustion",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо и охладитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.combustion_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Самогон в чане",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.hootch",
+      "paragraph": true
+    },
+    {
+      "text": "» Ракетное топливо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.rocket",
+      "paragraph": true
+    },
+    {
+      "text": "» Зомби генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.zombie",
+      "paragraph": true
+    },
+    {
+      "text": "» Питательный дистиллят",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.nutrient",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор Края",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.ender_gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Роса пустоты",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.ender_fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Простая фотовольтовая ячейка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.solar",
+      "paragraph": true
+    },
+    {
+      "text": "» Солнечные ячейки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:power.solar_use",
+      "paragraph": true
+    }
+  ]
+}

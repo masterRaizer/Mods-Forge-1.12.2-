@@ -1,0 +1,49 @@
+{
+  "title": "Вентиль теплового испарителя",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock2"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock2"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:basicblock2"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:basicblock2"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock",
+    "damage": 15
+  },
+  "description": [
+    {
+      "text": "Вход воды и выход рассола. Рецепт даёт один вентиль."
+    }
+  ]
+}

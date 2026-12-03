@@ -1,0 +1,37 @@
+{
+  "size": [
+    5,
+    2,
+    5
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        4,
+        0,
+        4
+      ],
+      "block": "minecraft:grass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "endPos": [
+        2,
+        1,
+        2
+      ],
+      "block": "forestry:apiary",
+      "meta": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Обшивка турбины",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 10,
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Стенка турбины. Рецепт даёт 4 штуки."
+    }
+  ]
+}

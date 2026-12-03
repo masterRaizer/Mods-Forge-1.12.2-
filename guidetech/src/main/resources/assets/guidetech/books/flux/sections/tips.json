@@ -1,0 +1,22 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "tips/contents.json"
+  },
+  {
+    "name": "compare",
+    "type": "text",
+    "data": "tips/compare.json"
+  },
+  {
+    "name": "mistakes",
+    "type": "text",
+    "data": "tips/mistakes.json"
+  },
+  {
+    "name": "mistakes_2",
+    "type": "text",
+    "data": "tips/mistakes_2.json"
+  }
+]

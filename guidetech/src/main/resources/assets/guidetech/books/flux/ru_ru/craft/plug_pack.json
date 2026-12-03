@@ -1,0 +1,59 @@
+{
+  "title": "Флаксовый разъём (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "enderio:item_alloy_endergy_ingot",
+        "damage": 5
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ],
+    [
+      {
+        "id": "ic2:cable",
+        "damage": 1,
+        "nbt": {
+          "type": 1,
+          "insulation": 0
+        }
+      },
+      {
+        "id": "contenttweaker:mtcore_t1"
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 1,
+        "nbt": {
+          "type": 1,
+          "insulation": 0
+        }
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "enderio:item_alloy_endergy_ingot",
+        "damage": 5
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxplug"
+  },
+  "description": [
+    {
+      "text": "Блоки, энергетическое серебро, стекловолоконные провода и МТ-ядро."
+    }
+  ]
+}

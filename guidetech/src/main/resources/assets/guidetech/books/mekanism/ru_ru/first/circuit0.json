@@ -1,0 +1,39 @@
+{
+  "title": "Базовая схема управления",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "id": "mekanism:compressedredstone"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:controlcircuit"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Осмиевый слиток и редстоун. Схемы IC2 принимаются вместо базовой и продвинутой.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 8
+  }
+}

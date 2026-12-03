@@ -1,0 +1,56 @@
+{
+  "title": "Фермерская станция",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 15
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 41
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 15
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 53
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 7
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 12
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 14
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 12
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_farm_station"
+  },
+  "description": [
+    {
+      "text": "Сама сажает и собирает урожай."
+    }
+  ]
+}

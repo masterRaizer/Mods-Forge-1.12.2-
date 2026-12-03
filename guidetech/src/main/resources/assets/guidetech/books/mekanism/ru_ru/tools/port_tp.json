@@ -1,0 +1,49 @@
+{
+  "title": "Переносной телепорт",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:teleportationcore"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:portableteleporter"
+  },
+  "description": [
+    {
+      "text": "Ручной телепорт: перемещает к другим телепортам на той же частоте."
+    }
+  ]
+}

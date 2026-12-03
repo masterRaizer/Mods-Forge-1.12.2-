@@ -1,0 +1,58 @@
+{
+  "title": "Труба Края",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_power_conduit",
+    "damage": 2,
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Вибрирующий сплав в середине."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Комплект: Усиленный",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 291
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:upgrade"
+  },
+  "description": [
+    {
+      "text": "Инвар, бронзовая шестерня и красная пыль."
+    }
+  ]
+}

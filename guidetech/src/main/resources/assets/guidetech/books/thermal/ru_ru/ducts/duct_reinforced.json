@@ -1,0 +1,51 @@
+{
+  "title": "Усиленная энерготруба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermaldynamics:duct_0"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 226
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 226
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 226
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermaldynamics:duct_0",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Свинцовая труба, красная пыль и 3 инварных самородка."
+    }
+  ]
+}

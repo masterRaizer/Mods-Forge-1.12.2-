@@ -1,0 +1,83 @@
+[
+  {
+    "name": "intro",
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:draconic_core"
+      }
+    }
+  },
+  {
+    "name": "ore",
+    "data": "sections/ore.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    }
+  },
+  {
+    "name": "fusion",
+    "data": "sections/fusion.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:fusion_crafting_core"
+      }
+    }
+  },
+  {
+    "name": "tiers",
+    "data": "sections/tiers.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:wyvern_core"
+      }
+    }
+  },
+  {
+    "name": "core",
+    "data": "sections/core.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:energy_storage_core"
+      }
+    }
+  },
+  {
+    "name": "pylon",
+    "data": "sections/pylon.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:energy_pylon"
+      }
+    }
+  },
+  {
+    "name": "tele",
+    "data": "sections/tele.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:dislocator"
+      }
+    }
+  },
+  {
+    "name": "reactor",
+    "data": "sections/reactor.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:reactor_core"
+      }
+    }
+  },
+  {
+    "name": "guard",
+    "data": "sections/guard.json",
+    "icon": {
+      "item": {
+        "id": "draconicevolution:chaos_shard"
+      }
+    }
+  }
+]

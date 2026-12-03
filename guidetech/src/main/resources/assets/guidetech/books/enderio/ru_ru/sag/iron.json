@@ -1,0 +1,70 @@
+{
+  "title": "Железная руда",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "id": "atum:iron_ore"
+      },
+      {
+        "id": "modernbackports:deepslate_iron_ore"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_alloy_ball"
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ball",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 65
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 69
+      }
+    ],
+    [
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Две пыли вместо одного слитка. Побочный выход случайный.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_sag_mill"
+  }
+}

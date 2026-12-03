@@ -1,0 +1,52 @@
+{
+  "title": "Продвинутый солнечный генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 5
+  },
+  "description": [
+    {
+      "text": "Даёт 120 RF/т на свету днём. Девять простых генераторов вокруг сплавов."
+    }
+  ]
+}

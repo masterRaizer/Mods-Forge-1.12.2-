@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "alloy/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "alloy/why.json"
+  },
+  {
+    "name": "brick",
+    "type": "crafting",
+    "data": "alloy/brick.json"
+  },
+  {
+    "name": "build",
+    "type": "guidetech:structure",
+    "data": "alloy/build.json"
+  },
+  {
+    "name": "bronze",
+    "type": "guidetech:machine",
+    "data": "alloy/bronze.json"
+  },
+  {
+    "name": "electrum",
+    "type": "guidetech:machine",
+    "data": "alloy/electrum.json"
+  },
+  {
+    "name": "constantan",
+    "type": "guidetech:machine",
+    "data": "alloy/constantan.json"
+  }
+]

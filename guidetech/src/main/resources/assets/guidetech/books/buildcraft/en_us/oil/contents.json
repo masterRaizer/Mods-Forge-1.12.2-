@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Где взять нефть",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.find",
+      "paragraph": true
+    },
+    {
+      "text": "» Добыча нефти",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.pump_oil",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо для двигателя",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Перегонный куб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.distiller",
+      "paragraph": true
+    },
+    {
+      "text": "» Теплообменник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.heat",
+      "paragraph": true
+    },
+    {
+      "text": "» Как работает перегонка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:oil.distill_use",
+      "paragraph": true
+    }
+  ]
+}

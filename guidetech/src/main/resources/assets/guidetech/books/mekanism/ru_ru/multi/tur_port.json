@@ -1,0 +1,54 @@
+{
+  "title": "Порт турбины",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:generator",
+        "damage": 10
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 11,
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Окно подключения. Рецепт даёт 2 штуки."
+    }
+  ]
+}

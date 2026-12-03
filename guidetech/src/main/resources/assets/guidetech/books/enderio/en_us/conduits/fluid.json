@@ -1,0 +1,54 @@
+{
+  "title": "Жидкостная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_fused_glass"
+      },
+      {
+        "id": "enderio:block_fused_glass"
+      },
+      {
+        "id": "enderio:block_fused_glass"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_liquid_conduit",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Восемь труб за раз."
+    }
+  ]
+}

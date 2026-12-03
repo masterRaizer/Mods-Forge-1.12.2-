@@ -1,0 +1,31 @@
+{
+  "title": "Монитор крафта",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 400
+      },
+      {
+        "id": "appliedenergistics2:crafting_unit"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:crafting_monitor"
+  },
+  "description": [
+    {
+      "text": "Показывает, что сейчас крафтится."
+    }
+  ]
+}

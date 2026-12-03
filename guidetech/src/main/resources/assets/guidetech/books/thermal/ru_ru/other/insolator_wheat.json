@@ -1,0 +1,48 @@
+{
+  "title": "Светильник: пшеница",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:fertilizer",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "minecraft:wheat_seeds"
+      },
+      {
+        "id": "extratrees:misc",
+        "damage": 6
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:wheat",
+        "amount": 6
+      }
+    ],
+    [
+      {
+        "id": "minecraft:wheat_seeds"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Вход: Вода, 2400 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Семена и удобрение дают 6 пшеницы и ещё семена.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 4
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Заводной двигатель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "minecraft:clock"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:engine_clockwork"
+  }
+}

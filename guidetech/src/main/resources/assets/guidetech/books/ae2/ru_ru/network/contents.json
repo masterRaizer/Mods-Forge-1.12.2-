@@ -1,0 +1,152 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Первая сеть",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.first",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭ Контроллер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.controller",
+      "paragraph": true
+    },
+    {
+      "text": "» Правила контроллера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.ctrl_rules",
+      "paragraph": true
+    },
+    {
+      "text": "» Компактная сеть",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.compact",
+      "paragraph": true
+    },
+    {
+      "text": "» Контроллер 3x3x3",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.ctrl_cube",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭ Накопитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.drive",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭ Сундук",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.chest",
+      "paragraph": true
+    },
+    {
+      "text": "» Корпус ячейки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.housing",
+      "paragraph": true
+    },
+    {
+      "text": "» Компонент 1k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.c1",
+      "paragraph": true
+    },
+    {
+      "text": "» Компонент 4k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.c4",
+      "paragraph": true
+    },
+    {
+      "text": "» Компонент 16k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.c16",
+      "paragraph": true
+    },
+    {
+      "text": "» Компонент 64k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.c64",
+      "paragraph": true
+    },
+    {
+      "text": "» Ячейка 1k",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.cell1",
+      "paragraph": true
+    },
+    {
+      "text": "» Ячейки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.cells",
+      "paragraph": true
+    },
+    {
+      "text": "» Верстак для ячеек",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.workbench",
+      "paragraph": true
+    },
+    {
+      "text": "» Большие ячейки (nae2)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.nae2",
+      "paragraph": true
+    },
+    {
+      "text": "» Приёмщик энергии",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.acceptor",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическая ячейка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.energy_cell",
+      "paragraph": true
+    },
+    {
+      "text": "» Плотная ячейка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.dense_cell",
+      "paragraph": true
+    },
+    {
+      "text": "» Вибрационная камера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.vibration",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергия",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:network.power",
+      "paragraph": true
+    }
+  ]
+}

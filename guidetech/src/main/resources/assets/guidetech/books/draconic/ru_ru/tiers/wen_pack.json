@@ -1,0 +1,51 @@
+{
+  "title": "Энерг. ядро Виверны (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "draconicevolution:draconium_block",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_block",
+        "damage": 1
+      },
+      {
+        "id": "contenttweaker:modelbatchargere"
+      },
+      {
+        "id": "draconicevolution:draconium_block",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "draconicevolution:draconium_block",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:wyvern_energy_core"
+  },
+  "description": [
+    {
+      "text": "Рецепт сборки: нужен Заряженный дракониевый блок."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Магмовый тигель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:nether_brick"
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "minecraft:nether_brick"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine",
+    "damage": 6
+  },
+  "description": [
+    {
+      "text": "Плавит предметы и металл в жидкость."
+    }
+  ]
+}

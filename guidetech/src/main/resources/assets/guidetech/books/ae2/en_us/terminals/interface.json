@@ -1,0 +1,55 @@
+{
+  "title": "МЭ Интерфейс",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "thermalfoundation:glass",
+        "damage": 3
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 43
+      },
+      {
+        "id": "contenttweaker:chip_t1"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 44
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "thermalfoundation:glass",
+        "damage": 3
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:interface"
+  },
+  "description": [
+    {
+      "text": "В сборке рецепт дороже: микрочип и пластины Thermal."
+    }
+  ]
+}

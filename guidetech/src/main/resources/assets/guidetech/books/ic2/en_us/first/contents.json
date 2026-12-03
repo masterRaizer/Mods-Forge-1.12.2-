@@ -1,0 +1,110 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Резина и резиновое дерево",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.rubber",
+      "paragraph": true
+    },
+    {
+      "text": "» Резиновое дерево",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.tree",
+      "paragraph": true
+    },
+    {
+      "text": "» Краник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.treetap",
+      "paragraph": true
+    },
+    {
+      "text": "» Базовый корпус машины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.casing",
+      "paragraph": true
+    },
+    {
+      "text": "» Железная печь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.ifurn",
+      "paragraph": true
+    },
+    {
+      "text": "» Электросхема",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.circuit",
+      "paragraph": true
+    },
+    {
+      "text": "» Провода: с чего начать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.cables_1",
+      "paragraph": true
+    },
+    {
+      "text": "» Кусачки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.cutter",
+      "paragraph": true
+    },
+    {
+      "text": "» Провод из пластины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.cable",
+      "paragraph": true
+    },
+    {
+      "text": "» Изоляция провода",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.cable_ins",
+      "paragraph": true
+    },
+    {
+      "text": "» Генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.gen",
+      "paragraph": true
+    },
+    {
+      "text": "» Как работает генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.gen_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Электрическая печь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.efurn",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергохранилище (BatBox)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.batbox",
+      "paragraph": true
+    },
+    {
+      "text": "» Первая схема питания",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:first.first_power",
+      "paragraph": true
+    }
+  ]
+}

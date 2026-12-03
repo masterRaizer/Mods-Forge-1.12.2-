@@ -1,0 +1,53 @@
+{
+  "title": "Разогнанный теплоотвод",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "jaopca:item_sticknickel"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 33
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 33
+      },
+      {
+        "id": "contenttweaker:heat_dissipator"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 33
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 33
+      },
+      {
+        "id": "jaopca:item_sticknickel"
+      }
+    ]
+  ],
+  "result": {
+    "id": "htc_reactors:basic_overclocked_heat_vent"
+  },
+  "description": [
+    {
+      "text": "Основной охладитель схемы. Есть бериллиевые и дракониевые версии."
+    }
+  ]
+}

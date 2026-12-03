@@ -1,0 +1,89 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Уровни машин",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.levels",
+      "paragraph": true
+    },
+    {
+      "text": "» Комплекты улучшения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.kits",
+      "paragraph": true
+    },
+    {
+      "text": "» Комплект: Усиленный",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.kit1",
+      "paragraph": true
+    },
+    {
+      "text": "» Комплект: Укреплённый",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.kit2",
+      "paragraph": true
+    },
+    {
+      "text": "» Комплект: Синаловый",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.kit3",
+      "paragraph": true
+    },
+    {
+      "text": "» Комплект: Резонирующий",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.kit4",
+      "paragraph": true
+    },
+    {
+      "text": "» Полный комплект",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.kit_full",
+      "paragraph": true
+    },
+    {
+      "text": "» Что такое аугменты",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.augments",
+      "paragraph": true
+    },
+    {
+      "text": "» Вспомогательная принимающая катушка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.aug_input",
+      "paragraph": true
+    },
+    {
+      "text": "» Вспомогательное сито",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.aug_servo",
+      "paragraph": true
+    },
+    {
+      "text": "» Вспомогательная отдающая катушка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.aug_coil",
+      "paragraph": true
+    },
+    {
+      "text": "» Аугменты генераторов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:upgrades.dyn_aug",
+      "paragraph": true
+    }
+  ]
+}

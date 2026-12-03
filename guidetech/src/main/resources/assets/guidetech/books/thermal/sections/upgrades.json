@@ -1,0 +1,82 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "upgrades/contents.json"
+  },
+  {
+    "name": "levels",
+    "type": "text",
+    "data": "upgrades/levels.json"
+  },
+  {
+    "name": "levels_2",
+    "type": "text",
+    "data": "upgrades/levels_2.json"
+  },
+  {
+    "name": "kits",
+    "type": "text",
+    "data": "upgrades/kits.json"
+  },
+  {
+    "name": "kits_2",
+    "type": "text",
+    "data": "upgrades/kits_2.json"
+  },
+  {
+    "name": "kit1",
+    "type": "crafting",
+    "data": "upgrades/kit1.json"
+  },
+  {
+    "name": "kit2",
+    "type": "crafting",
+    "data": "upgrades/kit2.json"
+  },
+  {
+    "name": "kit3",
+    "type": "crafting",
+    "data": "upgrades/kit3.json"
+  },
+  {
+    "name": "kit4",
+    "type": "crafting",
+    "data": "upgrades/kit4.json"
+  },
+  {
+    "name": "kit_full",
+    "type": "crafting",
+    "data": "upgrades/kit_full.json"
+  },
+  {
+    "name": "augments",
+    "type": "text",
+    "data": "upgrades/augments.json"
+  },
+  {
+    "name": "augments_2",
+    "type": "text",
+    "data": "upgrades/augments_2.json"
+  },
+  {
+    "name": "aug_input",
+    "type": "crafting",
+    "data": "upgrades/aug_input.json"
+  },
+  {
+    "name": "aug_servo",
+    "type": "crafting",
+    "data": "upgrades/aug_servo.json"
+  },
+  {
+    "name": "aug_coil",
+    "type": "crafting",
+    "data": "upgrades/aug_coil.json"
+  },
+  {
+    "name": "dyn_aug",
+    "type": "text",
+    "data": "upgrades/dyn_aug.json"
+  }
+]

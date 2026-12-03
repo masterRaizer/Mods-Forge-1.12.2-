@@ -1,0 +1,51 @@
+{
+  "title": "Дробитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:lava_bucket"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:lava_bucket"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Дробит руду, слитки и многое другое. Вместо ведра лавы подходит ведро из morebuckets."
+    }
+  ]
+}

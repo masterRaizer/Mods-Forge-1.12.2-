@@ -1,0 +1,27 @@
+{
+  "title": "Пыль истинного кварца",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Дроби кристалл в дробителе.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:grindstone"
+  }
+}

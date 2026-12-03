@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Гейты",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gates.gates",
+      "paragraph": true
+    },
+    {
+      "text": "» Фильтр",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gates.filter",
+      "paragraph": true
+    },
+    {
+      "text": "» Автоматический верстак",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gates.autowork",
+      "paragraph": true
+    },
+    {
+      "text": "» Что дальше",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gates.order",
+      "paragraph": true
+    }
+  ]
+}

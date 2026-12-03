@@ -1,0 +1,50 @@
+{
+  "title": "Электрическая печь",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "ic2:te",
+        "damage": 46
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 44
+  },
+  "description": [
+    {
+      "text": "Плавит за 100 тиков, 3 EU/t. В JEI есть и дорогой вариант сборки."
+    }
+  ]
+}

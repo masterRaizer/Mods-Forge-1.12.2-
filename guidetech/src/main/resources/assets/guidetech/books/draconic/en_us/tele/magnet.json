@@ -1,0 +1,47 @@
+{
+  "title": "Телепортационный магнит",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "draconicevolution:dislocator"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:magnet"
+  },
+  "description": [
+    {
+      "text": "Тянет упавшие предметы в инвентарь."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Необработанная рамка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:string"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:frame_untreated"
+  }
+}

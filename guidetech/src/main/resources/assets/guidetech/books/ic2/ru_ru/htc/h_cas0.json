@@ -1,0 +1,57 @@
+{
+  "title": "Реакторная обшивка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 1
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 1
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 323
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "htc_reactors:reactor_casing",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Стенки корпуса. Рецепт даёт 8 блоков."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Ядро Дракона (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "jaopca:item_platedraconium"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 359
+      },
+      {
+        "id": "jaopca:item_platedraconium"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 359
+      },
+      {
+        "id": "contenttweaker:energy_stabilizer_t2"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 359
+      }
+    ],
+    [
+      {
+        "id": "jaopca:item_platedraconium"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 359
+      },
+      {
+        "id": "jaopca:item_platedraconium"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconic_core"
+  },
+  "description": [
+    {
+      "text": "Второй рецепт сборки: пластины дракония и эндериума и улучшенный стабилизатор."
+    }
+  ]
+}

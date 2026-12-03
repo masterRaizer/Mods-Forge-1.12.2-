@@ -1,0 +1,47 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем рамки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:frames.frames_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Необработанная рамка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:frames.frame_1",
+      "paragraph": true
+    },
+    {
+      "text": "» Пропитанная рамка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:frames.frame_2",
+      "paragraph": true
+    },
+    {
+      "text": "» Анализатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:frames.alyzer_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Портативный анализатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:frames.portable",
+      "paragraph": true
+    },
+    {
+      "text": "» Анализатор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:frames.analyzer",
+      "paragraph": true
+    }
+  ]
+}

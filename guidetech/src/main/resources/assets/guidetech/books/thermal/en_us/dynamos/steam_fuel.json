@@ -1,0 +1,27 @@
+{
+  "title": "Топливо парового",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 802
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "В JEI открой «Паровой генератор»: там весь список топлив. RF за единицу топлива в книге не пишем.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine"
+  }
+}

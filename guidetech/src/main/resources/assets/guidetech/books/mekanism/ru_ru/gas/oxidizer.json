@@ -1,0 +1,55 @@
+{
+  "title": "Химический окислитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:machineblock",
+        "damage": 13
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 9
+      },
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Из твёрдого вещества делает газ. По JEI принимает серную пыль, соль и литиевую пыль."
+    }
+  ]
+}

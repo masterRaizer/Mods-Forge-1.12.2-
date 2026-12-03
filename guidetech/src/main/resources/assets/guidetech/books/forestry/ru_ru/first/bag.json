@@ -1,0 +1,47 @@
+{
+  "title": "Рюкзак пчеловода",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:string"
+      },
+      {
+        "id": "minecraft:wool"
+      },
+      {
+        "id": "minecraft:string"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "forestry:bee_chest"
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:string"
+      },
+      {
+        "id": "minecraft:wool"
+      },
+      {
+        "id": "minecraft:string"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:apiarist_bag"
+  },
+  "description": [
+    {
+      "text": "В него кладутся только пчёлы и продукты пчеловодства. Они подбираются в него сами."
+    }
+  ]
+}

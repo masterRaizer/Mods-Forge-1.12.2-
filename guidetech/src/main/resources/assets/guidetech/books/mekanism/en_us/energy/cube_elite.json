@@ -1,0 +1,53 @@
+{
+  "title": "Элитный энергокуб",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "mekanism:energycube",
+        "nbt": {
+          "tier": 1
+        }
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:energycube",
+    "nbt": {
+      "tier": 2
+    }
+  },
+  "description": [
+    {
+      "text": "Хранит 12.8 млн RF, отдаёт 5120 RF/т."
+    }
+  ]
+}

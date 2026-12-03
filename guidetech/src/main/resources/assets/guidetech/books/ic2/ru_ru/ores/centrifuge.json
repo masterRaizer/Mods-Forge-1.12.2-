@@ -1,0 +1,53 @@
+{
+  "title": "Тепловая центрифуга",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 5
+      },
+      {
+        "id": "ic2:mining_laser",
+        "damage": 26
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 5
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 13
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 6
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 52
+  },
+  "description": [
+    {
+      "text": "Разделяет вещества на составные части. 48 EU/t. Нужна для урана."
+    }
+  ]
+}

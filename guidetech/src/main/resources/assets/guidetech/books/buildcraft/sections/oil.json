@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "oil/contents.json"
+  },
+  {
+    "name": "find",
+    "type": "text",
+    "data": "oil/find.json"
+  },
+  {
+    "name": "pump_oil",
+    "type": "text",
+    "data": "oil/pump_oil.json"
+  },
+  {
+    "name": "fuel",
+    "type": "text",
+    "data": "oil/fuel.json"
+  },
+  {
+    "name": "fuel_2",
+    "type": "text",
+    "data": "oil/fuel_2.json"
+  },
+  {
+    "name": "distiller",
+    "type": "crafting",
+    "data": "oil/distiller.json"
+  },
+  {
+    "name": "heat",
+    "type": "crafting",
+    "data": "oil/heat.json"
+  },
+  {
+    "name": "distill_use",
+    "type": "text",
+    "data": "oil/distill_use.json"
+  }
+]

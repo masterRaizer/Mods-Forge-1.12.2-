@@ -1,0 +1,112 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "reactor/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "reactor/what.json"
+  },
+  {
+    "name": "rcore",
+    "type": "guidetech:machine",
+    "data": "reactor/rcore.json"
+  },
+  {
+    "name": "part0",
+    "type": "crafting",
+    "data": "reactor/part0.json"
+  },
+  {
+    "name": "part1",
+    "type": "crafting",
+    "data": "reactor/part1.json"
+  },
+  {
+    "name": "part2",
+    "type": "crafting",
+    "data": "reactor/part2.json"
+  },
+  {
+    "name": "part3",
+    "type": "crafting",
+    "data": "reactor/part3.json"
+  },
+  {
+    "name": "part4",
+    "type": "crafting",
+    "data": "reactor/part4.json"
+  },
+  {
+    "name": "rstab",
+    "type": "guidetech:machine",
+    "data": "reactor/rstab.json"
+  },
+  {
+    "name": "rinj",
+    "type": "guidetech:machine",
+    "data": "reactor/rinj.json"
+  },
+  {
+    "name": "build",
+    "type": "text",
+    "data": "reactor/build.json"
+  },
+  {
+    "name": "build_2",
+    "type": "text",
+    "data": "reactor/build_2.json"
+  },
+  {
+    "name": "b1",
+    "type": "guidetech:structure",
+    "data": "reactor/b1.json"
+  },
+  {
+    "name": "b2",
+    "type": "guidetech:structure",
+    "data": "reactor/b2.json"
+  },
+  {
+    "name": "fuel",
+    "type": "text",
+    "data": "reactor/fuel.json"
+  },
+  {
+    "name": "start",
+    "type": "text",
+    "data": "reactor/start.json"
+  },
+  {
+    "name": "start_2",
+    "type": "text",
+    "data": "reactor/start_2.json"
+  },
+  {
+    "name": "gauges",
+    "type": "text",
+    "data": "reactor/gauges.json"
+  },
+  {
+    "name": "gauges_2",
+    "type": "text",
+    "data": "reactor/gauges_2.json"
+  },
+  {
+    "name": "safe",
+    "type": "text",
+    "data": "reactor/safe.json"
+  },
+  {
+    "name": "safe_2",
+    "type": "text",
+    "data": "reactor/safe_2.json"
+  },
+  {
+    "name": "stop",
+    "type": "text",
+    "data": "reactor/stop.json"
+  }
+]

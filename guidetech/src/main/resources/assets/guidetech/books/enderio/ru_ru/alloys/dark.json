@@ -1,0 +1,50 @@
+{
+  "title": "Тёмная сталь",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 2
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 23
+      },
+      {
+        "id": "threng:material",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Главный материал обычных машин. Плавится дольше других.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_alloy_smelter"
+  }
+}

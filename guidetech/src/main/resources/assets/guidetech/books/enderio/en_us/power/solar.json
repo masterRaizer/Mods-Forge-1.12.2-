@@ -1,0 +1,53 @@
+{
+  "title": "Простая фотовольтовая ячейка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": "enderio:block_fused_glass"
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 3
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 3
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 3
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 20
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 11
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 20
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_solar_panel"
+  },
+  "description": [
+    {
+      "text": "Выход невелик, зато без топлива."
+    }
+  ]
+}

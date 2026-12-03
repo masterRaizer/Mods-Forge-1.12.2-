@@ -1,0 +1,68 @@
+{
+  "title": "Электрум",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 130
+      },
+      {
+        "id": "ic2:ingot",
+        "damage": 4
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 3
+      },
+      {
+        "id": "projectred-core:resource_item",
+        "damage": 102
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 1
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 7
+      },
+      {
+        "id": "mekanism:dust",
+        "damage": 1
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 19
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 51
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 25
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Золото и серебро дают 2 электрума.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

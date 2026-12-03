@@ -1,0 +1,124 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Два набора рецептов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.why2",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовое ядро (мод)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.core_mod",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовое ядро (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.core_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый блок (мод)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.block_mod",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый блок (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.block_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый разъём (мод)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.plug_mod",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый разъём (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.plug_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовая точка (мод)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.point_mod",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовая точка (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.point_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый контроллер (мод)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.ctrl_mod",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый контроллер (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.ctrl_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Базовое хранилище (мод)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.store_mod",
+      "paragraph": true
+    },
+    {
+      "text": "» Базовое хранилище (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.store_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Геркулесово хранилище",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.herc",
+      "paragraph": true
+    },
+    {
+      "text": "» Гигантское хранилище",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.garg",
+      "paragraph": true
+    },
+    {
+      "text": "» Флаксовый конфигуратор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.conf",
+      "paragraph": true
+    },
+    {
+      "text": "» Замечания по рецептам",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:craft.craft_note",
+      "paragraph": true
+    }
+  ]
+}

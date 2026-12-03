@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Об этой книге",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:units.welcome",
+      "paragraph": true
+    },
+    {
+      "text": "» Как получить книги",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:units.books",
+      "paragraph": true
+    },
+    {
+      "text": "» Какие бывают единицы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:units.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Как читать числа",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:units.ticks",
+      "paragraph": true
+    }
+  ]
+}

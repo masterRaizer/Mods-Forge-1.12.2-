@@ -1,0 +1,47 @@
+{
+  "title": "Дракониевый блок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconium_block"
+  },
+  "description": [
+    {
+      "text": "Девять слитков. Блок стойкий к взрывам и сильно усиливает зачарование."
+    }
+  ]
+}

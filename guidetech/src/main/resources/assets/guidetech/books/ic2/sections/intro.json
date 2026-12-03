@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "intro/contents.json"
+  },
+  {
+    "name": "welcome",
+    "type": "text",
+    "data": "intro/welcome.json"
+  },
+  {
+    "name": "eu",
+    "type": "text",
+    "data": "intro/eu.json"
+  },
+  {
+    "name": "tiers",
+    "type": "text",
+    "data": "intro/tiers.json"
+  },
+  {
+    "name": "plan",
+    "type": "text",
+    "data": "intro/plan.json"
+  }
+]

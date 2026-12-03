@@ -1,0 +1,52 @@
+{
+  "title": "Истощающий генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 289
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 161
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Жжёт красный камень и подобное."
+    }
+  ]
+}

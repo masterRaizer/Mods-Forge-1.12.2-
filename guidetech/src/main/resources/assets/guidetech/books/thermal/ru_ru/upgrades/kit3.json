@@ -1,0 +1,55 @@
+{
+  "title": "Комплект: Синаловый",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 165
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 165
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 289
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 165
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 1025
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 165
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 1025
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:upgrade",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Синал, электрумовая шестерня и криотеум."
+    }
+  ]
+}

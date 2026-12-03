@@ -1,0 +1,62 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "tele/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "tele/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "tele/what_2.json"
+  },
+  {
+    "name": "disl",
+    "type": "crafting",
+    "data": "tele/disl.json"
+  },
+  {
+    "name": "disl_adv",
+    "type": "guidetech:machine",
+    "data": "tele/disl_adv.json"
+  },
+  {
+    "name": "disl_b1",
+    "type": "crafting",
+    "data": "tele/disl_b1.json"
+  },
+  {
+    "name": "disl_b2",
+    "type": "crafting",
+    "data": "tele/disl_b2.json"
+  },
+  {
+    "name": "pedestal",
+    "type": "crafting",
+    "data": "tele/pedestal.json"
+  },
+  {
+    "name": "receptacle",
+    "type": "crafting",
+    "data": "tele/receptacle.json"
+  },
+  {
+    "name": "portal",
+    "type": "text",
+    "data": "tele/portal.json"
+  },
+  {
+    "name": "magnet",
+    "type": "crafting",
+    "data": "tele/magnet.json"
+  },
+  {
+    "name": "magnet2",
+    "type": "crafting",
+    "data": "tele/magnet2.json"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Какие бывают",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.gens_over",
+      "paragraph": true
+    },
+    {
+      "text": "» Геотермальный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.geo",
+      "paragraph": true
+    },
+    {
+      "text": "» Работа геотермального",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.geo_use",
+      "paragraph": true
+    },
+    {
+      "text": "» Солнечный генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.solar",
+      "paragraph": true
+    },
+    {
+      "text": "» РТГ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.rtg",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшенные солнечные панели",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.asp",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшенная солнечная панель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.asp1",
+      "paragraph": true
+    },
+    {
+      "text": "» Гибридная солнечная панель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.asp2",
+      "paragraph": true
+    },
+    {
+      "text": "» Квантовый генератор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:gens.asp_q",
+      "paragraph": true
+    }
+  ]
+}

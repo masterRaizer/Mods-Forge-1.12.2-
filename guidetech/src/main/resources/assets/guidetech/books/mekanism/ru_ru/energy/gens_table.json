@@ -1,0 +1,31 @@
+{
+  "title": "Выработка генераторов",
+  "text": [
+    {
+      "text": "Солнечный: 20 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Тепловой: 60 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Биогенератор: 140 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Продвинутый солнечный: 120 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Ветряк: 24-192 RF/т.",
+      "paragraph": true
+    },
+    {
+      "text": "Для сравнения, машина первого уровня тратит около 20 RF/т, Камера очистки 80 RF/т.",
+      "paragraph": true,
+      "italic": true,
+      "color": "dark_gray"
+    }
+  ]
+}

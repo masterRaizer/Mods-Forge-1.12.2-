@@ -1,0 +1,57 @@
+{
+  "title": "Ядерный реактор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      }
+    ],
+    [
+      {
+        "id": "ic2:te",
+        "damage": 24
+      },
+      {
+        "id": "ic2:te",
+        "damage": 24
+      },
+      {
+        "id": "ic2:te",
+        "damage": 24
+      }
+    ],
+    [
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      },
+      {
+        "id": "ic2:te",
+        "damage": 3
+      },
+      {
+        "id": "ic2:plate",
+        "damage": 14
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 22
+  },
+  "description": [
+    {
+      "text": "Реактор и 3 камеры в рецепте. Нужен генератор."
+    }
+  ]
+}

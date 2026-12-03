@@ -1,0 +1,34 @@
+{
+  "title": "x4: осколок в комок",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:shard",
+        "damage": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:clump",
+        "damage": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен газ: кислород.",
+      "paragraph": true,
+      "color": "dark_green"
+    },
+    {
+      "text": "Осколок идёт в Камеру очистки с кислородом. Дальше как в x3.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 9
+  }
+}

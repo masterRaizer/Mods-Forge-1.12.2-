@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "tiers/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "tiers/what.json"
+  },
+  {
+    "name": "what_2",
+    "type": "text",
+    "data": "tiers/what_2.json"
+  },
+  {
+    "name": "stats",
+    "type": "text",
+    "data": "tiers/stats.json"
+  },
+  {
+    "name": "stats_2",
+    "type": "text",
+    "data": "tiers/stats_2.json"
+  },
+  {
+    "name": "wen",
+    "type": "crafting",
+    "data": "tiers/wen.json"
+  },
+  {
+    "name": "wen_pack",
+    "type": "crafting",
+    "data": "tiers/wen_pack.json"
+  },
+  {
+    "name": "den",
+    "type": "crafting",
+    "data": "tiers/den.json"
+  },
+  {
+    "name": "cap0",
+    "type": "crafting",
+    "data": "tiers/cap0.json"
+  },
+  {
+    "name": "cap1",
+    "type": "crafting",
+    "data": "tiers/cap1.json"
+  },
+  {
+    "name": "cap1_pack",
+    "type": "crafting",
+    "data": "tiers/cap1_pack.json"
+  }
+]

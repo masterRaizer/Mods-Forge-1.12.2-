@@ -1,0 +1,50 @@
+{
+  "title": "Воздухонагреватель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      },
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      },
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      },
+      {
+        "id": "immersiveengineering:metal_device1",
+        "damage": 1
+      },
+      {
+        "id": "immersiveengineering:sheetmetal",
+        "damage": 9
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_device1"
+  }
+}

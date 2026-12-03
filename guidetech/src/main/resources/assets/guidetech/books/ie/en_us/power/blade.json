@@ -1,0 +1,43 @@
+{
+  "title": "Лопасть мельницы",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": "immersiveengineering:treated_wood"
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": "immersiveengineering:material"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:material",
+    "damage": 11
+  }
+}

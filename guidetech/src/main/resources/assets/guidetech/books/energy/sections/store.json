@@ -1,0 +1,42 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "store/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "store/why.json"
+  },
+  {
+    "name": "table",
+    "type": "text",
+    "data": "store/table.json"
+  },
+  {
+    "name": "table_2",
+    "type": "text",
+    "data": "store/table_2.json"
+  },
+  {
+    "name": "batbox",
+    "type": "crafting",
+    "data": "store/batbox.json"
+  },
+  {
+    "name": "cell",
+    "type": "crafting",
+    "data": "store/cell.json"
+  },
+  {
+    "name": "capbank",
+    "type": "crafting",
+    "data": "store/capbank.json"
+  },
+  {
+    "name": "cube",
+    "type": "crafting",
+    "data": "store/cube.json"
+  }
+]

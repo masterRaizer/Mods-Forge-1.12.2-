@@ -1,0 +1,48 @@
+{
+  "title": "Сборочный стол",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 26
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftsilicon:assembly_table"
+  },
+  "description": [
+    {
+      "text": "Принимает энергию от лазеров, делает микросхемы."
+    }
+  ]
+}

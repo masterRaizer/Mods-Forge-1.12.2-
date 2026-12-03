@@ -1,0 +1,68 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем пилон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический пилон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.pylon",
+      "paragraph": true
+    },
+    {
+      "text": "» Как подключить пилон",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.setup",
+      "paragraph": true
+    },
+    {
+      "text": "» Пилон у ядра",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.build",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический наполнитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.infuser",
+      "paragraph": true
+    },
+    {
+      "text": "» Наполнитель (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.infuser_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Что делает наполнитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.infuser_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетический ограничитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.gate",
+      "paragraph": true
+    },
+    {
+      "text": "» Заряженный обсидиан",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pylon.obsidian",
+      "paragraph": true
+    }
+  ]
+}

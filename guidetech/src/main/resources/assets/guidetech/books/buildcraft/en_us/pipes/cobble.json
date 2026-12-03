@@ -1,0 +1,48 @@
+{
+  "title": "Булыжниковая труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:cobblestone"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:cobblestone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_cobble_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Дешёвая обычная труба для перевозки."
+    }
+  ]
+}

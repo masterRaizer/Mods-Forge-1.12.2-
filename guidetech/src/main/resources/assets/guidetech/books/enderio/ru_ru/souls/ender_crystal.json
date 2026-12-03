@@ -1,0 +1,39 @@
+{
+  "title": "Кристалл Края",
+  "inputs": [
+    [
+      {
+        "id": "enderio:item_soul_vial",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 15
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_soul_vial"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 16
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Флакон с душой и вибрирующий кристалл.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_soul_binder"
+  }
+}

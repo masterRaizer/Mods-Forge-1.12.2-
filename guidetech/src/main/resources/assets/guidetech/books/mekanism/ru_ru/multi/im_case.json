@@ -1,0 +1,53 @@
+{
+  "title": "Индукционный корпус",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock2",
+    "damage": 1,
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Стенка матрицы. Рецепт даёт 4 штуки."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Робит",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:atomicalloy"
+      },
+      {
+        "id": "mekanism:energytablet"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:ingot"
+      },
+      {
+        "id": "mekanism:machineblock",
+        "damage": 13
+      },
+      {
+        "id": "mekanism:ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:robit"
+  },
+  "description": [
+    {
+      "text": "Помощник-дрон. Нужен для рецепта цифрового шахтёра."
+    }
+  ]
+}

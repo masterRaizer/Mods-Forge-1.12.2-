@@ -1,0 +1,47 @@
+{
+  "title": "Сборочный верстак",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "minecraft:chest"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "buildcraftsilicon:redstone_chipset"
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftsilicon:advanced_crafting_table"
+  },
+  "description": [
+    {
+      "text": "Обсидиан, верстак, сундук, красный камень и микросхема."
+    }
+  ]
+}

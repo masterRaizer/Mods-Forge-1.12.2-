@@ -1,0 +1,75 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Кабели",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Стеклянный кабель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.glass",
+      "paragraph": true
+    },
+    {
+      "text": "» Закрытый кабель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.covered",
+      "paragraph": true
+    },
+    {
+      "text": "» Умный кабель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.smart",
+      "paragraph": true
+    },
+    {
+      "text": "» Плотный умный кабель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.dense",
+      "paragraph": true
+    },
+    {
+      "text": "» Каналы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.channels",
+      "paragraph": true
+    },
+    {
+      "text": "» Кабельный якорь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.anchor",
+      "paragraph": true
+    },
+    {
+      "text": "» Туннель P2P",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.p2p",
+      "paragraph": true
+    },
+    {
+      "text": "» Туннель P2P (МЭ)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.p2p_me",
+      "paragraph": true
+    },
+    {
+      "text": "» Карта памяти",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.memory",
+      "paragraph": true
+    }
+  ]
+}

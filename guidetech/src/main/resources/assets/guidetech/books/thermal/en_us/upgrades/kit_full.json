@@ -1,0 +1,32 @@
+{
+  "title": "Полный комплект",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:upgrade"
+      },
+      {
+        "id": "thermalfoundation:upgrade",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalfoundation:upgrade",
+    "damage": 33
+  },
+  "description": [
+    {
+      "text": "Два простых комплекта в одном: сразу несколько уровней."
+    }
+  ]
+}

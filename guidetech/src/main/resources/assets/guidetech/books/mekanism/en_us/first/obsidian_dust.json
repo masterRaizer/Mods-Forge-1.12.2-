@@ -1,0 +1,41 @@
+{
+  "title": "Очищенная обсидиановая пыль",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 770
+      }
+    ],
+    [
+      {
+        "id": "mekanism:otherdust"
+      },
+      {
+        "id": "mekanism:compresseddiamond"
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 5
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:otherdust",
+        "damage": 5
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Измельчённый обсидиан Thermal и алмазное наполнение.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 8
+  }
+}

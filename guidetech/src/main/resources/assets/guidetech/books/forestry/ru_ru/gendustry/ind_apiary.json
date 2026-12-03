@@ -1,0 +1,42 @@
+{
+  "title": "Промышленная пасека",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "gendustry:upgrade_frame"
+      },
+      {
+        "id": "gendustry:bee_receptacle"
+      },
+      {
+        "id": "gendustry:upgrade_frame"
+      }
+    ],
+    [
+      {
+        "id": "gendustry:upgrade_frame"
+      },
+      {
+        "id": "forestry:flexible_casing"
+      },
+      {
+        "id": "gendustry:upgrade_frame"
+      }
+    ],
+    [
+      {
+        "id": "gendustry:upgrade_frame"
+      },
+      {
+        "id": "gendustry:power_module"
+      },
+      {
+        "id": "gendustry:upgrade_frame"
+      }
+    ]
+  ],
+  "result": {
+    "id": "gendustry:industrial_apiary"
+  }
+}

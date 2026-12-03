@@ -1,0 +1,50 @@
+{
+  "title": "Контроллер теплового испарителя",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock2"
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "mekanism:basicblock2"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:basicblock2"
+      },
+      {
+        "id": "mekanism:basicblock2"
+      },
+      {
+        "id": "mekanism:basicblock2"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock",
+    "damage": 14
+  },
+  "description": [
+    {
+      "text": "Мозг испарителя. Стекло в рецепте нужно панельное."
+    }
+  ]
+}

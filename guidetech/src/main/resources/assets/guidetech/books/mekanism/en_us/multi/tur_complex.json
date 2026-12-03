@@ -1,0 +1,54 @@
+{
+  "title": "Вращательный комплекс",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 8
+  },
+  "description": [
+    {
+      "text": "Соединяет ротор с катушками."
+    }
+  ]
+}

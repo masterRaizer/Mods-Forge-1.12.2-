@@ -1,0 +1,83 @@
+[
+  {
+    "name": "intro",
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "forestry:bee_combs"
+      }
+    }
+  },
+  {
+    "name": "first",
+    "data": "sections/first.json",
+    "icon": {
+      "item": {
+        "id": "forestry:scoop"
+      }
+    }
+  },
+  {
+    "name": "frames",
+    "data": "sections/frames.json",
+    "icon": {
+      "item": {
+        "id": "forestry:frame_untreated"
+      }
+    }
+  },
+  {
+    "name": "bees",
+    "data": "sections/bees.json",
+    "icon": {
+      "item": {
+        "id": "forestry:bee_queen_ge"
+      }
+    }
+  },
+  {
+    "name": "machines",
+    "data": "sections/machines.json",
+    "icon": {
+      "item": {
+        "id": "forestry:carpenter"
+      }
+    }
+  },
+  {
+    "name": "engines",
+    "data": "sections/engines.json",
+    "icon": {
+      "item": {
+        "id": "forestry:engine_peat"
+      }
+    }
+  },
+  {
+    "name": "gendustry",
+    "data": "sections/gendustry.json",
+    "icon": {
+      "item": {
+        "id": "gendustry:industrial_apiary"
+      }
+    }
+  },
+  {
+    "name": "farms",
+    "data": "sections/farms.json",
+    "icon": {
+      "item": {
+        "id": "forestry:fertilizer_compound"
+      }
+    }
+  },
+  {
+    "name": "trees",
+    "data": "sections/trees.json",
+    "icon": {
+      "item": {
+        "id": "forestry:grafter"
+      }
+    }
+  }
+]

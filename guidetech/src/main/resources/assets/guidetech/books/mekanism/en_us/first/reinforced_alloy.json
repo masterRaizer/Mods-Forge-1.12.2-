@@ -1,0 +1,39 @@
+{
+  "title": "Укреплённый сплав",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:otherdust"
+      },
+      {
+        "id": "mekanism:compresseddiamond"
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 5
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Обогащённый сплав и алмазное наполнение.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock",
+    "damage": 8
+  }
+}

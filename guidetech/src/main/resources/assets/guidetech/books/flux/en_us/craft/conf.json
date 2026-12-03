@@ -1,0 +1,47 @@
+{
+  "title": "Флаксовый конфигуратор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:flux"
+      },
+      {
+        "id": "minecraft:ender_pearl"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "fluxnetworks:flux"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxconfigurator"
+  },
+  "description": [
+    {
+      "text": "Флакс, обсидиан и эндер-жемчуг."
+    }
+  ]
+}

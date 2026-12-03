@@ -1,0 +1,47 @@
+{
+  "title": "Водяное колесо",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 10
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 10
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 10
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 10
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:wooden_device1"
+  }
+}

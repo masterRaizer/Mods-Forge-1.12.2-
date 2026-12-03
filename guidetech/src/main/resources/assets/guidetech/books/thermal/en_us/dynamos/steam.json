@@ -1,0 +1,51 @@
+{
+  "title": "Паровой генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 514
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:dynamo"
+  },
+  "description": [
+    {
+      "text": "Самый простой. Топливо - твёрдое, например уголь."
+    }
+  ]
+}

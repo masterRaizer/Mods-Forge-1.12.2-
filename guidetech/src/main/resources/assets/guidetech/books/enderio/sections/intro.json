@@ -1,0 +1,32 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "intro/contents.json"
+  },
+  {
+    "name": "welcome",
+    "type": "text",
+    "data": "intro/welcome.json"
+  },
+  {
+    "name": "plan",
+    "type": "text",
+    "data": "intro/plan.json"
+  },
+  {
+    "name": "plan_2",
+    "type": "text",
+    "data": "intro/plan_2.json"
+  },
+  {
+    "name": "pack",
+    "type": "text",
+    "data": "intro/pack.json"
+  },
+  {
+    "name": "pack_2",
+    "type": "text",
+    "data": "intro/pack_2.json"
+  }
+]

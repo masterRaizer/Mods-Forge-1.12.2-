@@ -1,0 +1,112 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "pipes/contents.json"
+  },
+  {
+    "name": "kinds",
+    "type": "text",
+    "data": "pipes/kinds.json"
+  },
+  {
+    "name": "wood",
+    "type": "crafting",
+    "data": "pipes/wood.json"
+  },
+  {
+    "name": "cobble",
+    "type": "crafting",
+    "data": "pipes/cobble.json"
+  },
+  {
+    "name": "stone",
+    "type": "crafting",
+    "data": "pipes/stone.json"
+  },
+  {
+    "name": "iron",
+    "type": "crafting",
+    "data": "pipes/iron.json"
+  },
+  {
+    "name": "gold",
+    "type": "crafting",
+    "data": "pipes/gold.json"
+  },
+  {
+    "name": "extract",
+    "type": "text",
+    "data": "pipes/extract.json"
+  },
+  {
+    "name": "extract_2",
+    "type": "text",
+    "data": "pipes/extract_2.json"
+  },
+  {
+    "name": "special",
+    "type": "text",
+    "data": "pipes/special.json"
+  },
+  {
+    "name": "special_2",
+    "type": "text",
+    "data": "pipes/special_2.json"
+  },
+  {
+    "name": "diamond",
+    "type": "crafting",
+    "data": "pipes/diamond.json"
+  },
+  {
+    "name": "obsidian",
+    "type": "crafting",
+    "data": "pipes/obsidian.json"
+  },
+  {
+    "name": "fluid",
+    "type": "text",
+    "data": "pipes/fluid.json"
+  },
+  {
+    "name": "waterproof",
+    "type": "crafting",
+    "data": "pipes/waterproof.json"
+  },
+  {
+    "name": "wood_fluid",
+    "type": "crafting",
+    "data": "pipes/wood_fluid.json"
+  },
+  {
+    "name": "stone_fluid",
+    "type": "crafting",
+    "data": "pipes/stone_fluid.json"
+  },
+  {
+    "name": "power",
+    "type": "text",
+    "data": "pipes/power.json"
+  },
+  {
+    "name": "wood_power",
+    "type": "crafting",
+    "data": "pipes/wood_power.json"
+  },
+  {
+    "name": "stone_power",
+    "type": "crafting",
+    "data": "pipes/stone_power.json"
+  },
+  {
+    "name": "tips",
+    "type": "text",
+    "data": "pipes/tips.json"
+  },
+  {
+    "name": "plug",
+    "type": "crafting",
+    "data": "pipes/plug.json"
+  }
+]

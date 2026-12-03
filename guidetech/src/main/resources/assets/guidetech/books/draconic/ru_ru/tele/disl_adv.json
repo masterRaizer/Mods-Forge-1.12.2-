@@ -1,0 +1,63 @@
+{
+  "title": "Улучшенный телепортер",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:dislocator"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:ender_pearl"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:ender_pearl"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:ender_pearl"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:dislocator_advanced"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Слиянием из Телепортера. Тратит жемчужины Края (одно использование на жемчужину).",
+      "paragraph": true
+    }
+  ]
+}

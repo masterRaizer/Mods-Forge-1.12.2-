@@ -1,0 +1,51 @@
+{
+  "title": "Измельчитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "minecraft:flint"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Руда в пыль (х2), бревно или булыжник в щебень."
+    }
+  ]
+}

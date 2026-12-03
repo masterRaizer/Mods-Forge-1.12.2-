@@ -1,0 +1,52 @@
+{
+  "title": "Стекло реактора",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "mekanismgenerators:reactor",
+        "damage": 1
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:reactorglass",
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Прозрачная стенка. Рецепт даёт 4 штуки."
+    }
+  ]
+}

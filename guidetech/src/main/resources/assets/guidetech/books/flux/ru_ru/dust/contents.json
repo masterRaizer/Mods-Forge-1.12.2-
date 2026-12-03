@@ -1,0 +1,40 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Откуда берётся флакс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dust.about",
+      "paragraph": true
+    },
+    {
+      "text": "» Создание флакса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dust.flux_make",
+      "paragraph": true
+    },
+    {
+      "text": "» Размножение флакса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dust.multiply",
+      "paragraph": true
+    },
+    {
+      "text": "» Флакс x6",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dust.flux_x6",
+      "paragraph": true
+    },
+    {
+      "text": "» Флакс x2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:dust.flux_x2",
+      "paragraph": true
+    }
+  ]
+}

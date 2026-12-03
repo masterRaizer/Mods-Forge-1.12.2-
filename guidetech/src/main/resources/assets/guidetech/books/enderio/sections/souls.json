@@ -1,0 +1,57 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "souls/contents.json"
+  },
+  {
+    "name": "what",
+    "type": "text",
+    "data": "souls/what.json"
+  },
+  {
+    "name": "binder",
+    "type": "crafting",
+    "data": "souls/binder.json"
+  },
+  {
+    "name": "attractor",
+    "type": "guidetech:machine",
+    "data": "souls/attractor.json"
+  },
+  {
+    "name": "ender_crystal",
+    "type": "guidetech:machine",
+    "data": "souls/ender_crystal.json"
+  },
+  {
+    "name": "spawner",
+    "type": "crafting",
+    "data": "souls/spawner.json"
+  },
+  {
+    "name": "spawner_cfg",
+    "type": "text",
+    "data": "souls/spawner_cfg.json"
+  },
+  {
+    "name": "spawner_cfg_2",
+    "type": "text",
+    "data": "souls/spawner_cfg_2.json"
+  },
+  {
+    "name": "farm",
+    "type": "crafting",
+    "data": "souls/farm.json"
+  },
+  {
+    "name": "farm_use",
+    "type": "text",
+    "data": "souls/farm_use.json"
+  },
+  {
+    "name": "farm_use_2",
+    "type": "text",
+    "data": "souls/farm_use_2.json"
+  }
+]

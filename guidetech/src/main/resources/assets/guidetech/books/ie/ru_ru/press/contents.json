@@ -1,0 +1,68 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Инженерные блоки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.blocks",
+      "paragraph": true
+    },
+    {
+      "text": "» Железный механический компонент",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.mech",
+      "paragraph": true
+    },
+    {
+      "text": "» Лёгкий инженерный блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.light",
+      "paragraph": true
+    },
+    {
+      "text": "» Тяжёлый инженерный блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.heavy",
+      "paragraph": true
+    },
+    {
+      "text": "» Пресс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.press",
+      "paragraph": true
+    },
+    {
+      "text": "» Пресс: пластины и прутья",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.press_text",
+      "paragraph": true
+    },
+    {
+      "text": "» Пластина в прессе",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.press_plate",
+      "paragraph": true
+    },
+    {
+      "text": "» Дробитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.crusher",
+      "paragraph": true
+    },
+    {
+      "text": "» Дробитель: удвоение руды",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:press.crusher_text",
+      "paragraph": true
+    }
+  ]
+}

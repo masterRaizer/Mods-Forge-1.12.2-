@@ -1,0 +1,19 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что за чем",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sheet.order",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sheet.mistakes",
+      "paragraph": true
+    }
+  ]
+}

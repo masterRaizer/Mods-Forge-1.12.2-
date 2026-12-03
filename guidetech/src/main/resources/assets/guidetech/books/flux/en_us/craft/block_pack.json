@@ -1,0 +1,49 @@
+{
+  "title": "Флаксовый блок (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 165
+      },
+      {
+        "id": "minecraft:obsidian"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "minecraft:obsidian"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxblock",
+    "amount": 2
+  },
+  "description": [
+    {
+      "text": "Ядра, обсидиан и синаловый слиток. Получаешь 2 блока."
+    }
+  ]
+}

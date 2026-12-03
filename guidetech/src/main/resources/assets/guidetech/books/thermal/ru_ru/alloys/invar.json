@@ -1,0 +1,40 @@
+{
+  "title": "Инвар",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 133
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot",
+        "amount": 2
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 162,
+        "amount": 3
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "2 железа и 1 никеля дают 3 инвара.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

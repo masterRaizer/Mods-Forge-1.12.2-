@@ -1,0 +1,37 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "setup/contents.json"
+  },
+  {
+    "name": "create",
+    "type": "text",
+    "data": "setup/create.json"
+  },
+  {
+    "name": "create_2",
+    "type": "text",
+    "data": "setup/create_2.json"
+  },
+  {
+    "name": "join",
+    "type": "text",
+    "data": "setup/join.json"
+  },
+  {
+    "name": "place",
+    "type": "text",
+    "data": "setup/place.json"
+  },
+  {
+    "name": "line",
+    "type": "guidetech:structure",
+    "data": "setup/line.json"
+  },
+  {
+    "name": "check",
+    "type": "text",
+    "data": "setup/check.json"
+  }
+]

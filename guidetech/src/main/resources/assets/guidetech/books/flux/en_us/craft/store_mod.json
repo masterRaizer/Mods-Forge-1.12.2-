@@ -1,0 +1,47 @@
+{
+  "title": "Базовое хранилище (мод)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass_pane"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass_pane"
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxstorage"
+  },
+  "description": [
+    {
+      "text": "Блоки и стеклянные панели."
+    }
+  ]
+}

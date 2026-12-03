@@ -1,0 +1,35 @@
+{
+  "title": "Сердце: кристаллы Энда",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:end_crystal",
+        "amount": 4
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:dragon_heart"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:dragon_egg"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:dragon_breath",
+        "amount": 4
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Ещё выпадают яйцо дракона и драконье дыхание.",
+      "paragraph": true
+    }
+  ]
+}

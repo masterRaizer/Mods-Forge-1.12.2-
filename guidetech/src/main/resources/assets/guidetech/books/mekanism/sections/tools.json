@@ -1,0 +1,97 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "tools/contents.json"
+  },
+  {
+    "name": "dm_intro",
+    "type": "text",
+    "data": "tools/dm_intro.json"
+  },
+  {
+    "name": "dm_intro_2",
+    "type": "text",
+    "data": "tools/dm_intro_2.json"
+  },
+  {
+    "name": "robit",
+    "type": "crafting",
+    "data": "tools/robit.json"
+  },
+  {
+    "name": "sorter",
+    "type": "crafting",
+    "data": "tools/sorter.json"
+  },
+  {
+    "name": "private_chest",
+    "type": "crafting",
+    "data": "tools/private_chest.json"
+  },
+  {
+    "name": "tp_core",
+    "type": "crafting",
+    "data": "tools/tp_core.json"
+  },
+  {
+    "name": "miner",
+    "type": "crafting",
+    "data": "tools/miner.json"
+  },
+  {
+    "name": "dm_tips",
+    "type": "text",
+    "data": "tools/dm_tips.json"
+  },
+  {
+    "name": "dm_tips_2",
+    "type": "text",
+    "data": "tools/dm_tips_2.json"
+  },
+  {
+    "name": "tp_frame",
+    "type": "crafting",
+    "data": "tools/tp_frame.json"
+  },
+  {
+    "name": "teleporter",
+    "type": "crafting",
+    "data": "tools/teleporter.json"
+  },
+  {
+    "name": "tp_use",
+    "type": "text",
+    "data": "tools/tp_use.json"
+  },
+  {
+    "name": "tp_use_2",
+    "type": "text",
+    "data": "tools/tp_use_2.json"
+  },
+  {
+    "name": "port_tp",
+    "type": "crafting",
+    "data": "tools/port_tp.json"
+  },
+  {
+    "name": "quantum",
+    "type": "crafting",
+    "data": "tools/quantum.json"
+  },
+  {
+    "name": "jetpack",
+    "type": "crafting",
+    "data": "tools/jetpack.json"
+  },
+  {
+    "name": "gasmask",
+    "type": "crafting",
+    "data": "tools/gasmask.json"
+  },
+  {
+    "name": "disassembler",
+    "type": "crafting",
+    "data": "tools/disassembler.json"
+  }
+]

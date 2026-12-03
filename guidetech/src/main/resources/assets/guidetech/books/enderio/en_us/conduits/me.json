@@ -1,0 +1,57 @@
+{
+  "title": "МЭ труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 140
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 7
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 4
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_me_conduit",
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Несёт кабель AE2 внутри трубы Ender IO."
+    }
+  ]
+}

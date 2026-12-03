@@ -1,0 +1,56 @@
+{
+  "title": "Химический мойщик",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:gastank",
+        "nbt": {
+          "tier": 0
+        }
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 7
+  },
+  "description": [
+    {
+      "text": "Отмывает взвесь водой. Расход воды 5 мБ в JEI."
+    }
+  ]
+}

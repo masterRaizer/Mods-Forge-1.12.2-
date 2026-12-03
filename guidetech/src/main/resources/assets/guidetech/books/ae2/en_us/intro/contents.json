@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Идея AE2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.what",
+      "paragraph": true
+    },
+    {
+      "text": "» План развития",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.plan",
+      "paragraph": true
+    },
+    {
+      "text": "» Особенности сборки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:intro.pack",
+      "paragraph": true
+    }
+  ]
+}

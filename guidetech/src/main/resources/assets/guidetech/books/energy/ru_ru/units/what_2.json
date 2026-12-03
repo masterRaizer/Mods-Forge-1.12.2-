@@ -1,0 +1,31 @@
+{
+  "title": "Какие бывают единицы (2)",
+  "text": [
+    {
+      "text": "Джоуль (Дж)",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Внутренняя единица Mekanism. В этой сборке Mekanism сам показывает всё в RF, но в конфиге и в старых гайдах числа в Дж.",
+      "paragraph": true
+    },
+    {
+      "text": "MJ (МДж)",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    },
+    {
+      "text": "Энергия BuildCraft. Её делают двигатели BuildCraft.",
+      "paragraph": true
+    },
+    {
+      "text": "AE",
+      "bold": true,
+      "paragraph": true,
+      "color": "dark_blue"
+    }
+  ]
+}

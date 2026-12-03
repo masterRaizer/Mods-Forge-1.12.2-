@@ -1,0 +1,54 @@
+{
+  "title": "Шарик из тёмной стали",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:item_alloy_ball",
+    "damage": 6,
+    "amount": 24
+  },
+  "description": [
+    {
+      "text": "Пять слитков дают 24 шарика."
+    }
+  ]
+}

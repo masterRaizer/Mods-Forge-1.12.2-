@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Какой двигатель выбрать",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:engines.engines_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Торфяной двигатель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:engines.peat",
+      "paragraph": true
+    },
+    {
+      "text": "» Биогазовый двигатель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:engines.biogas",
+      "paragraph": true
+    },
+    {
+      "text": "» Заводной двигатель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:engines.clockwork",
+      "paragraph": true
+    }
+  ]
+}

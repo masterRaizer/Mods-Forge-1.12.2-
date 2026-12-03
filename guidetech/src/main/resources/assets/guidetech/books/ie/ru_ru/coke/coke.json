@@ -1,0 +1,29 @@
+{
+  "title": "Коксовый уголь",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:coal"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 6
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Выход: Креозот, 500 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Один уголь за раз, медленно. Блок угля сразу даёт блок кокса и 5000 мВ креозота.",
+      "paragraph": true
+    }
+  ]
+}

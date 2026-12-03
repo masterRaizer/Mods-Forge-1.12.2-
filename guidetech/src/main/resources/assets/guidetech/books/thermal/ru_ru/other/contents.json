@@ -1,0 +1,68 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что ещё есть",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.list",
+      "paragraph": true
+    },
+    {
+      "text": "» Фитогенный светильник",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.insolator",
+      "paragraph": true
+    },
+    {
+      "text": "» Светильник: пшеница",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.insolator_wheat",
+      "paragraph": true
+    },
+    {
+      "text": "» Компактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.compactor",
+      "paragraph": true
+    },
+    {
+      "text": "» Магмовый тигель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.crucible",
+      "paragraph": true
+    },
+    {
+      "text": "» Центробежный разделитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.centrifuge",
+      "paragraph": true
+    },
+    {
+      "text": "» Ледниковый осадитель",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.precip",
+      "paragraph": true
+    },
+    {
+      "text": "» Вулканический пресс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.extruder",
+      "paragraph": true
+    },
+    {
+      "text": "» Другие машины",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:other.more",
+      "paragraph": true
+    }
+  ]
+}

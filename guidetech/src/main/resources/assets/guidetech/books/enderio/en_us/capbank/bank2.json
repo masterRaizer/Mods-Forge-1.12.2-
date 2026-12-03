@@ -1,0 +1,57 @@
+{
+  "title": "Двухслойный блок",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "enderio:block_cap_bank",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_basic_capacitor",
+        "damage": 1
+      },
+      {
+        "id": "enderio:block_cap_bank",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_cap_bank",
+    "damage": 2
+  },
+  "description": [
+    {
+      "text": "Четыре двухслойных конденсатора."
+    }
+  ]
+}

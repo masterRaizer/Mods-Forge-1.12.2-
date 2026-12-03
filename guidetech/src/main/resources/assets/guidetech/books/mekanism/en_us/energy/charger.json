@@ -1,0 +1,50 @@
+{
+  "title": "Зарядная площадка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stone_pressure_plate"
+      },
+      {
+        "id": "minecraft:stone_pressure_plate"
+      },
+      {
+        "id": "minecraft:stone_pressure_plate"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 14
+  },
+  "description": [
+    {
+      "text": "Стань на плиту: заряжает броню и инструменты в инвентаре."
+    }
+  ]
+}

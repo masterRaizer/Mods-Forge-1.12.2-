@@ -1,0 +1,52 @@
+{
+  "title": "Блок крафта",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 22
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 23
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:crafting_unit"
+  },
+  "description": [
+    {
+      "text": "Основной кирпичик CPU."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "size": [
+    3,
+    3,
+    3
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        0,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        0,
+        0,
+        1
+      ],
+      "endPos": [
+        0,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        0,
+        0
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "endPos": [
+        1,
+        0,
+        1
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "endPos": [
+        0,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        0,
+        1,
+        1
+      ],
+      "endPos": [
+        0,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "endPos": [
+        1,
+        1,
+        0
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    },
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "endPos": [
+        1,
+        1,
+        1
+      ],
+      "block": "immersiveengineering:stone_decoration",
+      "meta": 10
+    }
+  ]
+}

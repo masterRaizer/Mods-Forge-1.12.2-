@@ -1,0 +1,60 @@
+{
+  "title": "Флаксовая точка (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "enderio:item_alloy_endergy_ingot",
+        "damage": 5
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ],
+    [
+      {
+        "id": "ic2:cable",
+        "damage": 1,
+        "nbt": {
+          "type": 1,
+          "insulation": 0
+        }
+      },
+      {
+        "id": "ic2:te",
+        "damage": 80
+      },
+      {
+        "id": "ic2:cable",
+        "damage": 1,
+        "nbt": {
+          "type": 1,
+          "insulation": 0
+        }
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "enderio:item_alloy_endergy_ingot",
+        "damage": 5
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxpoint"
+  },
+  "description": [
+    {
+      "text": "Ядра, энергетическое серебро, провода и трансформатор СВН."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Ускоритель роста",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:fluix_block"
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:quartz_growth_accelerator"
+  },
+  "description": [
+    {
+      "text": "Кристаллы растут быстрее рядом с ним."
+    }
+  ]
+}

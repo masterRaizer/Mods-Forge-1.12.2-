@@ -1,0 +1,49 @@
+{
+  "size": [
+    3,
+    1,
+    1
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "endPos": [
+        0,
+        0,
+        0
+      ],
+      "block": "energyconverters:energy_consumer_rf"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "endPos": [
+        1,
+        0,
+        0
+      ],
+      "block": "energyconverters:energy_bridge"
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "endPos": [
+        2,
+        0,
+        0
+      ],
+      "block": "energyconverters:energy_producer_eu",
+      "meta": 0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Руды в мире",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.ores_world",
+      "paragraph": true
+    },
+    {
+      "text": "» Цепочка обработки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.chain",
+      "paragraph": true
+    },
+    {
+      "text": "» Дробитель: железо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.macer_iron",
+      "paragraph": true
+    },
+    {
+      "text": "» Рудопромывочная машина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.wash_iron",
+      "paragraph": true
+    },
+    {
+      "text": "» Центрифуга: уран",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.cent_uran",
+      "paragraph": true
+    },
+    {
+      "text": "» Обогащённое урановое топливо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Металлоформовочная машина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.former",
+      "paragraph": true
+    },
+    {
+      "text": "» Пустой топливный стержень",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.former_rod",
+      "paragraph": true
+    },
+    {
+      "text": "» Экстрактор: резина",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.extr_rubber",
+      "paragraph": true
+    },
+    {
+      "text": "» Экстрактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.extractor",
+      "paragraph": true
+    },
+    {
+      "text": "» Тепловая центрифуга",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ores.centrifuge",
+      "paragraph": true
+    }
+  ]
+}

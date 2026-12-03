@@ -1,0 +1,933 @@
+{
+  "size": [
+    5,
+    5,
+    5
+  ],
+  "structure": [
+    {
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "endPos": [
+        0,
+        0,
+        2
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        1,
+        1
+      ],
+      "endPos": [
+        0,
+        1,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        1,
+        2
+      ],
+      "endPos": [
+        0,
+        1,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        1,
+        3
+      ],
+      "endPos": [
+        0,
+        1,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "endPos": [
+        0,
+        2,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        2,
+        1
+      ],
+      "endPos": [
+        0,
+        2,
+        1
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        2,
+        2
+      ],
+      "endPos": [
+        0,
+        2,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        2,
+        3
+      ],
+      "endPos": [
+        0,
+        2,
+        3
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        2,
+        4
+      ],
+      "endPos": [
+        0,
+        2,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        3,
+        1
+      ],
+      "endPos": [
+        0,
+        3,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        3,
+        2
+      ],
+      "endPos": [
+        0,
+        3,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        0,
+        3,
+        3
+      ],
+      "endPos": [
+        0,
+        3,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        0,
+        4,
+        2
+      ],
+      "endPos": [
+        0,
+        4,
+        2
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "endPos": [
+        1,
+        0,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        0,
+        2
+      ],
+      "endPos": [
+        1,
+        0,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        0,
+        3
+      ],
+      "endPos": [
+        1,
+        0,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "endPos": [
+        1,
+        1,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        1,
+        4
+      ],
+      "endPos": [
+        1,
+        1,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        2,
+        0
+      ],
+      "endPos": [
+        1,
+        2,
+        0
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        2,
+        4
+      ],
+      "endPos": [
+        1,
+        2,
+        4
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        3,
+        0
+      ],
+      "endPos": [
+        1,
+        3,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        3,
+        4
+      ],
+      "endPos": [
+        1,
+        3,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        4,
+        1
+      ],
+      "endPos": [
+        1,
+        4,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        1,
+        4,
+        2
+      ],
+      "endPos": [
+        1,
+        4,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        1,
+        4,
+        3
+      ],
+      "endPos": [
+        1,
+        4,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "endPos": [
+        2,
+        0,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        2,
+        0,
+        1
+      ],
+      "endPos": [
+        2,
+        0,
+        1
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        0,
+        2
+      ],
+      "endPos": [
+        2,
+        0,
+        2
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 2
+    },
+    {
+      "pos": [
+        2,
+        0,
+        3
+      ],
+      "endPos": [
+        2,
+        0,
+        3
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        0,
+        4
+      ],
+      "endPos": [
+        2,
+        0,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        2,
+        1,
+        0
+      ],
+      "endPos": [
+        2,
+        1,
+        0
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        1,
+        4
+      ],
+      "endPos": [
+        2,
+        1,
+        4
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "endPos": [
+        2,
+        2,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 3
+    },
+    {
+      "pos": [
+        2,
+        2,
+        4
+      ],
+      "endPos": [
+        2,
+        2,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 2
+    },
+    {
+      "pos": [
+        2,
+        3,
+        0
+      ],
+      "endPos": [
+        2,
+        3,
+        0
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        3,
+        4
+      ],
+      "endPos": [
+        2,
+        3,
+        4
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "endPos": [
+        2,
+        4,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        2,
+        4,
+        1
+      ],
+      "endPos": [
+        2,
+        4,
+        1
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        4,
+        2
+      ],
+      "endPos": [
+        2,
+        4,
+        2
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        4,
+        3
+      ],
+      "endPos": [
+        2,
+        4,
+        3
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        2,
+        4,
+        4
+      ],
+      "endPos": [
+        2,
+        4,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        0,
+        1
+      ],
+      "endPos": [
+        3,
+        0,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        0,
+        2
+      ],
+      "endPos": [
+        3,
+        0,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        3
+      ],
+      "endPos": [
+        3,
+        0,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        1,
+        0
+      ],
+      "endPos": [
+        3,
+        1,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        1,
+        4
+      ],
+      "endPos": [
+        3,
+        1,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        2,
+        0
+      ],
+      "endPos": [
+        3,
+        2,
+        0
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        3,
+        2,
+        4
+      ],
+      "endPos": [
+        3,
+        2,
+        4
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        3,
+        3,
+        0
+      ],
+      "endPos": [
+        3,
+        3,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        3,
+        4
+      ],
+      "endPos": [
+        3,
+        3,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        4,
+        1
+      ],
+      "endPos": [
+        3,
+        4,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        3,
+        4,
+        2
+      ],
+      "endPos": [
+        3,
+        4,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        3,
+        4,
+        3
+      ],
+      "endPos": [
+        3,
+        4,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        0,
+        2
+      ],
+      "endPos": [
+        4,
+        0,
+        2
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        1,
+        1
+      ],
+      "endPos": [
+        4,
+        1,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        1,
+        2
+      ],
+      "endPos": [
+        4,
+        1,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        4,
+        1,
+        3
+      ],
+      "endPos": [
+        4,
+        1,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        2,
+        0
+      ],
+      "endPos": [
+        4,
+        2,
+        0
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        2,
+        1
+      ],
+      "endPos": [
+        4,
+        2,
+        1
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        4,
+        2,
+        2
+      ],
+      "endPos": [
+        4,
+        2,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        2,
+        3
+      ],
+      "endPos": [
+        4,
+        2,
+        3
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        4,
+        2,
+        4
+      ],
+      "endPos": [
+        4,
+        2,
+        4
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        3,
+        1
+      ],
+      "endPos": [
+        4,
+        3,
+        1
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        3,
+        2
+      ],
+      "endPos": [
+        4,
+        3,
+        2
+      ],
+      "block": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": [
+        4,
+        3,
+        3
+      ],
+      "endPos": [
+        4,
+        3,
+        3
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    },
+    {
+      "pos": [
+        4,
+        4,
+        2
+      ],
+      "endPos": [
+        4,
+        4,
+        2
+      ],
+      "block": "mekanismgenerators:reactor",
+      "meta": 1
+    }
+  ]
+}

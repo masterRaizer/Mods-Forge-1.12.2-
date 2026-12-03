@@ -1,0 +1,52 @@
+{
+  "title": "Рассеиватель давления",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "minecraft:iron_bars"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      },
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 160
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:basicblock2",
+    "damage": 6
+  },
+  "description": [
+    {
+      "text": "Разделяет воду (внизу) и пар (вверху)."
+    }
+  ]
+}

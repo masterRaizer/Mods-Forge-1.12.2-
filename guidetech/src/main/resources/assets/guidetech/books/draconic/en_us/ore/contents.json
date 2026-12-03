@@ -1,0 +1,96 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Дракониевая руда",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.ore",
+      "paragraph": true
+    },
+    {
+      "text": "» Руда в слиток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.smelt_ore",
+      "paragraph": true
+    },
+    {
+      "text": "» Пыль в слиток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.smelt_dust",
+      "paragraph": true
+    },
+    {
+      "text": "» Пыль и дробилка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.dust",
+      "paragraph": true
+    },
+    {
+      "text": "» Дракониевый блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.block",
+      "paragraph": true
+    },
+    {
+      "text": "» Блок обратно в слитки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.unblock",
+      "paragraph": true
+    },
+    {
+      "text": "» Кусочек дракония",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.nugget",
+      "paragraph": true
+    },
+    {
+      "text": "» Заряженный блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.charged",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро Дракона",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.dcore",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро Дракона (сборка)",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.dcore_pack",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро Виверны",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.wcore",
+      "paragraph": true
+    },
+    {
+      "text": "» Пробуждённый слиток",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.ingot9",
+      "paragraph": true
+    },
+    {
+      "text": "» Пробуждённый блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:ore.dblock",
+      "paragraph": true
+    }
+  ]
+}

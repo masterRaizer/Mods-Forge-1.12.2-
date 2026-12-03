@@ -1,0 +1,49 @@
+{
+  "title": "Шина импорта",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 44
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:sticky_piston"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 240
+  },
+  "description": [
+    {
+      "text": "Вытягивает предметы в сеть."
+    }
+  ]
+}

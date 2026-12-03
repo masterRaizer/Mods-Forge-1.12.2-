@@ -1,0 +1,54 @@
+{
+  "title": "Солнечный генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 768
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      },
+      {
+        "id": "ic2:te",
+        "damage": 3
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:te",
+    "damage": 8
+  },
+  "description": [
+    {
+      "text": "1 EU/t при солнце. Дёшево, но мощность маленькая: ставьте пачкой."
+    }
+  ]
+}

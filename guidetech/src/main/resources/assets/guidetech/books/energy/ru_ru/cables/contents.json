@@ -1,0 +1,33 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Сколько пропускают",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.table",
+      "paragraph": true
+    },
+    {
+      "text": "» Без проводов: Flux Networks",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.flux",
+      "paragraph": true
+    },
+    {
+      "text": "» Осторожно: EU и напряжение",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.ic2",
+      "paragraph": true
+    },
+    {
+      "text": "» Изолированный медный провод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:cables.copper",
+      "paragraph": true
+    }
+  ]
+}

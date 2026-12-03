@@ -1,0 +1,62 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "ores/contents.json"
+  },
+  {
+    "name": "ores_world",
+    "type": "text",
+    "data": "ores/ores_world.json"
+  },
+  {
+    "name": "chain",
+    "type": "text",
+    "data": "ores/chain.json"
+  },
+  {
+    "name": "macer_iron",
+    "type": "guidetech:machine",
+    "data": "ores/macer_iron.json"
+  },
+  {
+    "name": "wash_iron",
+    "type": "guidetech:machine",
+    "data": "ores/wash_iron.json"
+  },
+  {
+    "name": "cent_uran",
+    "type": "guidetech:machine",
+    "data": "ores/cent_uran.json"
+  },
+  {
+    "name": "fuel",
+    "type": "crafting",
+    "data": "ores/fuel.json"
+  },
+  {
+    "name": "former",
+    "type": "text",
+    "data": "ores/former.json"
+  },
+  {
+    "name": "former_rod",
+    "type": "guidetech:machine",
+    "data": "ores/former_rod.json"
+  },
+  {
+    "name": "extr_rubber",
+    "type": "guidetech:machine",
+    "data": "ores/extr_rubber.json"
+  },
+  {
+    "name": "extractor",
+    "type": "crafting",
+    "data": "ores/extractor.json"
+  },
+  {
+    "name": "centrifuge",
+    "type": "crafting",
+    "data": "ores/centrifuge.json"
+  }
+]

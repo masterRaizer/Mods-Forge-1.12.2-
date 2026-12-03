@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Порядок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sheet.order",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sheet.mistakes",
+      "paragraph": true
+    },
+    {
+      "text": "» Сетевой инструмент",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:sheet.nettool",
+      "paragraph": true
+    }
+  ]
+}

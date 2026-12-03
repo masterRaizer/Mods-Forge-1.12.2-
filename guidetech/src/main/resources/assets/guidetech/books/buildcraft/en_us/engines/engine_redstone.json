@@ -1,0 +1,49 @@
+{
+  "title": "Двигатель на красном камне",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 22
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 22
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:engine"
+  },
+  "description": [
+    {
+      "text": "Самый слабый. Топлива не ест, нужен лишь сигнал красного камня."
+    }
+  ]
+}

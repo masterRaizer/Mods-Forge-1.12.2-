@@ -1,0 +1,55 @@
+{
+  "title": "Теплоотвод",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "minecraft:iron_bars"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 6
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_bars"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "minecraft:iron_bars"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:heat_vent",
+    "nbt": {
+      "advDmg": 0
+    }
+  },
+  "description": [
+    {
+      "text": "Основной охладитель. Отводит тепло сам."
+    }
+  ]
+}

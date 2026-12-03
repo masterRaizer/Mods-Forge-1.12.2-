@@ -1,0 +1,32 @@
+{
+  "title": "Плотный умный кабель",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 516
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glowstone_dust"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:part",
+    "damage": 76
+  },
+  "description": [
+    {
+      "text": "Несёт 32 канала."
+    }
+  ]
+}

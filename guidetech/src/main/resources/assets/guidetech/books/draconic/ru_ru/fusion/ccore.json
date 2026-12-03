@@ -1,0 +1,63 @@
+{
+  "title": "Ядро хаоса",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:chaos_shard"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:awakened_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:awakened_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:awakened_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:awakened_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_ingot"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:chaotic_core"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Осколок хаоса и пробуждённые ядра.",
+      "paragraph": true
+    }
+  ]
+}

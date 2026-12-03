@@ -1,0 +1,138 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Три вида труб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.kinds",
+      "paragraph": true
+    },
+    {
+      "text": "» Деревянная транспортная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.wood",
+      "paragraph": true
+    },
+    {
+      "text": "» Булыжниковая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.cobble",
+      "paragraph": true
+    },
+    {
+      "text": "» Каменная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.stone",
+      "paragraph": true
+    },
+    {
+      "text": "» Железная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.iron",
+      "paragraph": true
+    },
+    {
+      "text": "» Золотая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.gold",
+      "paragraph": true
+    },
+    {
+      "text": "» Как достать предметы из сундука",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.extract",
+      "paragraph": true
+    },
+    {
+      "text": "» Особые трубы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.special",
+      "paragraph": true
+    },
+    {
+      "text": "» Алмазная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.diamond",
+      "paragraph": true
+    },
+    {
+      "text": "» Обсидиановая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.obsidian",
+      "paragraph": true
+    },
+    {
+      "text": "» Жидкостные трубы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Уплотнитель для труб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.waterproof",
+      "paragraph": true
+    },
+    {
+      "text": "» Деревянная жидкостная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.wood_fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Каменная жидкостная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.stone_fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетические трубы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.power",
+      "paragraph": true
+    },
+    {
+      "text": "» Деревянная энергетическая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.wood_power",
+      "paragraph": true
+    },
+    {
+      "text": "» Каменная энергетическая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.stone_power",
+      "paragraph": true
+    },
+    {
+      "text": "» Советы по трубам",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.tips",
+      "paragraph": true
+    },
+    {
+      "text": "» Заглушка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:pipes.plug",
+      "paragraph": true
+    }
+  ]
+}

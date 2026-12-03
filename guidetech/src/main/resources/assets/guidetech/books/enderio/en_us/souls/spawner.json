@@ -1,0 +1,54 @@
+{
+  "title": "Электрический спаунер",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": "minecraft:skull"
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 53
+      },
+      {
+        "id": "enderio:item_alloy_ingot"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 15
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 41
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 15
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_powered_spawner",
+    "nbt": {
+      "entityId": "minecraft:enderman"
+    }
+  },
+  "description": [
+    {
+      "text": "Нужен череп и шасси с душой."
+    }
+  ]
+}

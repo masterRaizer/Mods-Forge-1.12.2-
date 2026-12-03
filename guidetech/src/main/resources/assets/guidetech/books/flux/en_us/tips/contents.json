@@ -1,0 +1,19 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Flux или кабели",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tips.compare",
+      "paragraph": true
+    },
+    {
+      "text": "» Частые ошибки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:tips.mistakes",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Блок обратно в слитки",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_block"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:draconium_ingot",
+    "amount": 9
+  },
+  "description": [
+    {
+      "text": "Из блока получается девять слитков."
+    }
+  ]
+}

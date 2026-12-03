@@ -1,0 +1,51 @@
+{
+  "title": "Химическая инъекционная камера",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "mekanism:machineblock",
+        "damage": 9
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock2",
+    "damage": 3
+  },
+  "description": [
+    {
+      "text": "Нужна для x4 и x5. Принимает руду и газ хлороводород."
+    }
+  ]
+}

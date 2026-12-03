@@ -1,0 +1,50 @@
+{
+  "title": "Трансформатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "immersiveengineering:connector"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:connector",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "immersiveengineering:metal_decoration0",
+        "damage": 1
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:connector",
+    "damage": 7
+  },
+  "description": [
+    {
+      "text": "Меняет напряжение между LV и MV. Для HV нужен свой трансформатор."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "name": "intro",
+    "data": "sections/intro.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftcore:engine",
+        "damage": 1
+      }
+    }
+  },
+  {
+    "name": "gears",
+    "data": "sections/gears.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftcore:wrench"
+      }
+    }
+  },
+  {
+    "name": "engines",
+    "data": "sections/engines.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftcore:engine"
+      }
+    }
+  },
+  {
+    "name": "pipes",
+    "data": "sections/pipes.json",
+    "icon": {
+      "item": {
+        "id": "buildcrafttransport:pipe_wood_item"
+      }
+    }
+  },
+  {
+    "name": "mining",
+    "data": "sections/mining.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftbuilders:quarry"
+      }
+    }
+  },
+  {
+    "name": "fluids",
+    "data": "sections/fluids.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftfactory:pump"
+      }
+    }
+  },
+  {
+    "name": "oil",
+    "data": "sections/oil.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftfactory:distiller"
+      }
+    }
+  },
+  {
+    "name": "silicon",
+    "data": "sections/silicon.json",
+    "icon": {
+      "item": {
+        "id": "buildcraftsilicon:laser"
+      }
+    }
+  },
+  {
+    "name": "gates",
+    "data": "sections/gates.json",
+    "icon": {
+      "item": {
+        "id": "buildcrafttransport:plug_blocker"
+      }
+    }
+  }
+]

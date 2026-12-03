@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "power/contents.json"
+  },
+  {
+    "name": "how",
+    "type": "text",
+    "data": "power/how.json"
+  },
+  {
+    "name": "how_2",
+    "type": "text",
+    "data": "power/how_2.json"
+  },
+  {
+    "name": "dynamo",
+    "type": "crafting",
+    "data": "power/dynamo.json"
+  },
+  {
+    "name": "wheel_part",
+    "type": "crafting",
+    "data": "power/wheel_part.json"
+  },
+  {
+    "name": "wheel",
+    "type": "crafting",
+    "data": "power/wheel.json"
+  },
+  {
+    "name": "blade",
+    "type": "crafting",
+    "data": "power/blade.json"
+  },
+  {
+    "name": "windmill",
+    "type": "crafting",
+    "data": "power/windmill.json"
+  },
+  {
+    "name": "sail",
+    "type": "crafting",
+    "data": "power/sail.json"
+  }
+]

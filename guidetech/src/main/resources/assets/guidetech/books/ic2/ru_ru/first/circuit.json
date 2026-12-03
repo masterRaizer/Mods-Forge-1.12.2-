@@ -1,0 +1,73 @@
+{
+  "title": "Электросхема",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      },
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      },
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 32
+      },
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      },
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      },
+      {
+        "id": "ic2:cable",
+        "nbt": {
+          "type": 0,
+          "insulation": 1
+        }
+      }
+    ]
+  ],
+  "result": {
+    "id": "ic2:crafting",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Плата для всех машин: провода, редстоун, пластина железа. В JEI есть и дорогие варианты сборки."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Анализатор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "forestry:portable_alyzer"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:analyzer"
+  }
+}

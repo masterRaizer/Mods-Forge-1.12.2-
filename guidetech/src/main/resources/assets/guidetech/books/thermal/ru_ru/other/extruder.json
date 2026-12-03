@@ -1,0 +1,31 @@
+{
+  "title": "Вулканический пресс",
+  "inputs": [],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:obsidian"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Вход: Лава, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Вход: Вода, 1000 мВ",
+      "paragraph": true,
+      "color": "dark_aqua"
+    },
+    {
+      "text": "Лава и вода дают камень, булыжник, обсидиан или базальт.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 15
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Провода и их пределы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.cable_tbl",
+      "paragraph": true
+    },
+    {
+      "text": "» Перегрузка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.meltdown",
+      "paragraph": true
+    },
+    {
+      "text": "» Трансформаторы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.trans",
+      "paragraph": true
+    },
+    {
+      "text": "» Трансформатор низкого напряжения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.t_lv",
+      "paragraph": true
+    },
+    {
+      "text": "» Трансформатор среднего напряжения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.t_mv",
+      "paragraph": true
+    },
+    {
+      "text": "» Трансформатор высокого напряжения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.t_hv",
+      "paragraph": true
+    },
+    {
+      "text": "» Хранилища энергии",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.storage",
+      "paragraph": true
+    },
+    {
+      "text": "» Как подключать хранилища",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.storage_use",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭСН",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.cesu",
+      "paragraph": true
+    },
+    {
+      "text": "» МФЭ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.mfe",
+      "paragraph": true
+    },
+    {
+      "text": "» МФСУ",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.mfsu",
+      "paragraph": true
+    },
+    {
+      "text": "» Советы по сети",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:net.net_tip",
+      "paragraph": true
+    }
+  ]
+}

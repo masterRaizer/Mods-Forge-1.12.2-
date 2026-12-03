@@ -1,0 +1,124 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что такое реактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.rcore",
+      "paragraph": true
+    },
+    {
+      "text": "» Рамка стабилизатора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.part0",
+      "paragraph": true
+    },
+    {
+      "text": "» Внутренний ротор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.part1",
+      "paragraph": true
+    },
+    {
+      "text": "» Внешний ротор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.part2",
+      "paragraph": true
+    },
+    {
+      "text": "» Собранный ротор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.part3",
+      "paragraph": true
+    },
+    {
+      "text": "» Фокусирующее кольцо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.part4",
+      "paragraph": true
+    },
+    {
+      "text": "» Стабилизатор реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.rstab",
+      "paragraph": true
+    },
+    {
+      "text": "» Инжектор реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.rinj",
+      "paragraph": true
+    },
+    {
+      "text": "» Как построить реактор",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.build",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор, этап 1",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.b1",
+      "paragraph": true
+    },
+    {
+      "text": "» Реактор, этап 2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.b2",
+      "paragraph": true
+    },
+    {
+      "text": "» Топливо",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.fuel",
+      "paragraph": true
+    },
+    {
+      "text": "» Безопасный запуск",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.start",
+      "paragraph": true
+    },
+    {
+      "text": "» Три шкалы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.gauges",
+      "paragraph": true
+    },
+    {
+      "text": "» Правила безопасности",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.safe",
+      "paragraph": true
+    },
+    {
+      "text": "» Остановка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:reactor.stop",
+      "paragraph": true
+    }
+  ]
+}

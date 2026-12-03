@@ -1,0 +1,117 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Что такое трубы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.what",
+      "paragraph": true
+    },
+    {
+      "text": "» Композитное связующее",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.composite",
+      "paragraph": true
+    },
+    {
+      "text": "» Связующее для труб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.binder",
+      "paragraph": true
+    },
+    {
+      "text": "» Энергетическая труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.power1",
+      "paragraph": true
+    },
+    {
+      "text": "» Улучшенная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.power2",
+      "paragraph": true
+    },
+    {
+      "text": "» Труба Края",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.power3",
+      "paragraph": true
+    },
+    {
+      "text": "» Скорость энергетических труб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.power_speed",
+      "paragraph": true
+    },
+    {
+      "text": "» Предметная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.item",
+      "paragraph": true
+    },
+    {
+      "text": "» Жидкостная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.fluid",
+      "paragraph": true
+    },
+    {
+      "text": "» Скорость жидкостных труб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.fluid_speed",
+      "paragraph": true
+    },
+    {
+      "text": "» Красная труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.redstone",
+      "paragraph": true
+    },
+    {
+      "text": "» МЭ труба",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.me",
+      "paragraph": true
+    },
+    {
+      "text": "» Фильтры",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.filters",
+      "paragraph": true
+    },
+    {
+      "text": "» Основной фильтр",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.filter",
+      "paragraph": true
+    },
+    {
+      "text": "» Ключ Yeta",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.wrench",
+      "paragraph": true
+    },
+    {
+      "text": "» Зонд для труб",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:conduits.probe",
+      "paragraph": true
+    }
+  ]
+}

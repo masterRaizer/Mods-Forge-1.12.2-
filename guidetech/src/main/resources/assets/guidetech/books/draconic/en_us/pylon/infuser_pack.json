@@ -1,0 +1,51 @@
+{
+  "title": "Наполнитель (сборка)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "ic2:te",
+        "damage": 80
+      },
+      {
+        "id": "contenttweaker:energy_stabilizer_t2"
+      },
+      {
+        "id": "ic2:te",
+        "damage": 80
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      },
+      {
+        "id": "contenttweaker:mtcore_t1"
+      },
+      {
+        "id": "draconicevolution:wyvern_energy_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_block",
+        "damage": 1
+      },
+      {
+        "id": "draconicevolution:infused_obsidian"
+      },
+      {
+        "id": "draconicevolution:draconium_block",
+        "damage": 1
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:energy_infuser"
+  },
+  "description": [
+    {
+      "text": "Рецепт сборки: трансформатор СВН, МТ-ядро и заряженные блоки."
+    }
+  ]
+}

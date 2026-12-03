@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "limits/contents.json"
+  },
+  {
+    "name": "chunks",
+    "type": "text",
+    "data": "limits/chunks.json"
+  },
+  {
+    "name": "chunks_2",
+    "type": "text",
+    "data": "limits/chunks_2.json"
+  },
+  {
+    "name": "members",
+    "type": "text",
+    "data": "limits/members.json"
+  },
+  {
+    "name": "dims",
+    "type": "text",
+    "data": "limits/dims.json"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "title": "Руда в пыль x2",
+  "inputs": [
+    [
+      {
+        "id": "mekanism:oreblock"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 2,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из одной руды выходит 2 осмиевые пыли. Пыль переплавь в слиток.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "mekanism:machineblock"
+  }
+}

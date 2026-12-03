@@ -1,0 +1,51 @@
+{
+  "title": "Камера квантовой связи",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 9
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 9
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 9
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      },
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 9
+      },
+      {
+        "id": "appliedenergistics2:quartz_glass"
+      }
+    ]
+  ],
+  "result": {
+    "id": "appliedenergistics2:quantum_link"
+  },
+  "description": [
+    {
+      "text": "Ставится в кольцо."
+    }
+  ]
+}

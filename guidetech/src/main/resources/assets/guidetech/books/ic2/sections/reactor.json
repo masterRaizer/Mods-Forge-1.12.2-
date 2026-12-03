@@ -1,0 +1,77 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "reactor/contents.json"
+  },
+  {
+    "name": "r_over",
+    "type": "text",
+    "data": "reactor/r_over.json"
+  },
+  {
+    "name": "r_chamber",
+    "type": "crafting",
+    "data": "reactor/r_chamber.json"
+  },
+  {
+    "name": "r_reactor",
+    "type": "crafting",
+    "data": "reactor/r_reactor.json"
+  },
+  {
+    "name": "r_st1",
+    "type": "guidetech:structure",
+    "data": "reactor/r_st1.json"
+  },
+  {
+    "name": "r_st2",
+    "type": "guidetech:structure",
+    "data": "reactor/r_st2.json"
+  },
+  {
+    "name": "r_st3",
+    "type": "guidetech:structure",
+    "data": "reactor/r_st3.json"
+  },
+  {
+    "name": "r_heat",
+    "type": "text",
+    "data": "reactor/r_heat.json"
+  },
+  {
+    "name": "r_comp",
+    "type": "text",
+    "data": "reactor/r_comp.json"
+  },
+  {
+    "name": "r_comp2",
+    "type": "text",
+    "data": "reactor/r_comp2.json"
+  },
+  {
+    "name": "r_vent",
+    "type": "crafting",
+    "data": "reactor/r_vent.json"
+  },
+  {
+    "name": "r_rvent",
+    "type": "crafting",
+    "data": "reactor/r_rvent.json"
+  },
+  {
+    "name": "r_fuel",
+    "type": "text",
+    "data": "reactor/r_fuel.json"
+  },
+  {
+    "name": "r_rod",
+    "type": "guidetech:machine",
+    "data": "reactor/r_rod.json"
+  },
+  {
+    "name": "r_safe",
+    "type": "text",
+    "data": "reactor/r_safe.json"
+  }
+]

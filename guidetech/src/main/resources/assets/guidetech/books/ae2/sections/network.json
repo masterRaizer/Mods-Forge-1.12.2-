@@ -1,0 +1,127 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "network/contents.json"
+  },
+  {
+    "name": "first",
+    "type": "text",
+    "data": "network/first.json"
+  },
+  {
+    "name": "controller",
+    "type": "crafting",
+    "data": "network/controller.json"
+  },
+  {
+    "name": "ctrl_rules",
+    "type": "text",
+    "data": "network/ctrl_rules.json"
+  },
+  {
+    "name": "ctrl_rules_2",
+    "type": "text",
+    "data": "network/ctrl_rules_2.json"
+  },
+  {
+    "name": "compact",
+    "type": "guidetech:structure",
+    "data": "network/compact.json"
+  },
+  {
+    "name": "ctrl_cube",
+    "type": "guidetech:structure",
+    "data": "network/ctrl_cube.json"
+  },
+  {
+    "name": "drive",
+    "type": "crafting",
+    "data": "network/drive.json"
+  },
+  {
+    "name": "chest",
+    "type": "crafting",
+    "data": "network/chest.json"
+  },
+  {
+    "name": "housing",
+    "type": "crafting",
+    "data": "network/housing.json"
+  },
+  {
+    "name": "c1",
+    "type": "crafting",
+    "data": "network/c1.json"
+  },
+  {
+    "name": "c4",
+    "type": "crafting",
+    "data": "network/c4.json"
+  },
+  {
+    "name": "c16",
+    "type": "crafting",
+    "data": "network/c16.json"
+  },
+  {
+    "name": "c64",
+    "type": "crafting",
+    "data": "network/c64.json"
+  },
+  {
+    "name": "cell1",
+    "type": "crafting",
+    "data": "network/cell1.json"
+  },
+  {
+    "name": "cells",
+    "type": "text",
+    "data": "network/cells.json"
+  },
+  {
+    "name": "cells_2",
+    "type": "text",
+    "data": "network/cells_2.json"
+  },
+  {
+    "name": "workbench",
+    "type": "crafting",
+    "data": "network/workbench.json"
+  },
+  {
+    "name": "nae2",
+    "type": "text",
+    "data": "network/nae2.json"
+  },
+  {
+    "name": "acceptor",
+    "type": "crafting",
+    "data": "network/acceptor.json"
+  },
+  {
+    "name": "energy_cell",
+    "type": "crafting",
+    "data": "network/energy_cell.json"
+  },
+  {
+    "name": "dense_cell",
+    "type": "crafting",
+    "data": "network/dense_cell.json"
+  },
+  {
+    "name": "vibration",
+    "type": "crafting",
+    "data": "network/vibration.json"
+  },
+  {
+    "name": "power",
+    "type": "text",
+    "data": "network/power.json"
+  },
+  {
+    "name": "power_2",
+    "type": "text",
+    "data": "network/power_2.json"
+  }
+]

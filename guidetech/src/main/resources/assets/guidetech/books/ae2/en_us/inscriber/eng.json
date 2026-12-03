@@ -1,0 +1,39 @@
+{
+  "title": "Инженерный процессор",
+  "inputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 17
+      }
+    ],
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 20
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "appliedenergistics2:material",
+        "damage": 24
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Нужен для накопителя и контроллера.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "appliedenergistics2:inscriber"
+  }
+}

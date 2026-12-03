@@ -1,0 +1,56 @@
+{
+  "title": "Константан",
+  "inputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 133
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 4
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 64
+      },
+      {
+        "id": "ic2:dust",
+        "damage": 4
+      },
+      {
+        "id": "mekanism:dust",
+        "damage": 3
+      },
+      {
+        "id": "immersiveengineering:metal",
+        "damage": 9
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 26
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 164,
+        "amount": 2
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Медь и никель дают константан.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

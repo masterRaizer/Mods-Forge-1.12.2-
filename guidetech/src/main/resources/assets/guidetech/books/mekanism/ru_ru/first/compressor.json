@@ -1,0 +1,51 @@
+{
+  "title": "Осмиевый компрессор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:bucket"
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "minecraft:bucket"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Делает из пыли слитки очищенного металла, использует газ осмий."
+    }
+  ]
+}

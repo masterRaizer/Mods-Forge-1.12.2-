@@ -1,0 +1,49 @@
+{
+  "title": "База данных",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "forestry:portable_alyzer"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ],
+    [
+      {
+        "id": "forestry:bee_chest"
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "forestry:tree_chest"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:planks"
+      },
+      {
+        "id": "forestry:royal_jelly"
+      },
+      {
+        "id": "minecraft:planks"
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:database"
+  },
+  "description": [
+    {
+      "text": "Показывает известные виды пчёл и их скрещивания."
+    }
+  ]
+}

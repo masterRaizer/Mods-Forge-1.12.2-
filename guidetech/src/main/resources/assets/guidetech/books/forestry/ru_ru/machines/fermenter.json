@@ -1,0 +1,51 @@
+{
+  "title": "Бродильный аппарат",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 291
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 291
+      }
+    ],
+    [
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "forestry:sturdy_machine"
+      },
+      {
+        "id": "minecraft:glass"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 291
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 291
+      }
+    ]
+  ],
+  "result": {
+    "id": "forestry:fermenter"
+  },
+  "description": [
+    {
+      "text": "Делает из растений Биомассу."
+    }
+  ]
+}

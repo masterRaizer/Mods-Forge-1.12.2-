@@ -1,0 +1,50 @@
+{
+  "title": "Солнечный генератор",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanismgenerators:solarpanel"
+      },
+      {
+        "id": "mekanismgenerators:solarpanel"
+      },
+      {
+        "id": "mekanismgenerators:solarpanel"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:dust",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:energytablet"
+      },
+      {
+        "id": "mekanism:dust",
+        "damage": 2
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanismgenerators:generator",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Даёт 20 RF/т на свету днём."
+    }
+  ]
+}

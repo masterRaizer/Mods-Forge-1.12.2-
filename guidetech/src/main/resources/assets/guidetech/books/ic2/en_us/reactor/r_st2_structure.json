@@ -1,0 +1,57 @@
+{
+  "size": [
+    3,
+    3,
+    3
+  ],
+  "structure": [
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "endPos": [
+        1,
+        1,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "nuclear_reactor"
+      }
+    },
+    {
+      "pos": [
+        0,
+        1,
+        1
+      ],
+      "endPos": [
+        0,
+        1,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    },
+    {
+      "pos": [
+        2,
+        1,
+        1
+      ],
+      "endPos": [
+        2,
+        1,
+        1
+      ],
+      "block": "ic2:te",
+      "state": {
+        "type": "reactor_chamber"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Ледниковый осадитель",
+  "inputs": [],
+  "outputs": [
+    [
+      {
+        "id": "minecraft:ice"
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из воды получает лёд, снег и спрессованный лёд.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 14
+  }
+}

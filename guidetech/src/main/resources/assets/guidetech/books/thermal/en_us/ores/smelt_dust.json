@@ -1,0 +1,69 @@
+{
+  "title": "Плавильня: медь, руда и песок",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:sand"
+      },
+      {
+        "id": "minecraft:sand",
+        "damage": 1
+      },
+      {
+        "id": "biomesoplenty:white_sand"
+      },
+      {
+        "id": "atum:sand"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:ore"
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 1
+      },
+      {
+        "id": "mekanism:oreblock",
+        "damage": 1
+      },
+      {
+        "id": "immersiveengineering:ore"
+      },
+      {
+        "id": "forestry:resources",
+        "damage": 1
+      },
+      {
+        "id": "projectred-exploration:ore",
+        "damage": 3
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128,
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 865
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Медная руда с песком: 2 слитка и обогащённый шлак.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 3
+  }
+}

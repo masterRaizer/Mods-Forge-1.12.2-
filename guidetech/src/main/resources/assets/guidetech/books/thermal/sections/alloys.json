@@ -1,0 +1,47 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "alloys/contents.json"
+  },
+  {
+    "name": "why",
+    "type": "text",
+    "data": "alloys/why.json"
+  },
+  {
+    "name": "why_2",
+    "type": "text",
+    "data": "alloys/why_2.json"
+  },
+  {
+    "name": "invar",
+    "type": "guidetech:machine",
+    "data": "alloys/invar.json"
+  },
+  {
+    "name": "electrum",
+    "type": "guidetech:machine",
+    "data": "alloys/electrum.json"
+  },
+  {
+    "name": "bronze",
+    "type": "guidetech:machine",
+    "data": "alloys/bronze.json"
+  },
+  {
+    "name": "constantan",
+    "type": "guidetech:machine",
+    "data": "alloys/constantan.json"
+  },
+  {
+    "name": "careful",
+    "type": "text",
+    "data": "alloys/careful.json"
+  },
+  {
+    "name": "gear_copper",
+    "type": "crafting",
+    "data": "alloys/gear_copper.json"
+  }
+]

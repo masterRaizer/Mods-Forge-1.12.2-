@@ -1,0 +1,48 @@
+{
+  "title": "Каменная труба",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": "minecraft:glass"
+      },
+      {
+        "id": "minecraft:stone"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcrafttransport:pipe_stone_item",
+    "amount": 8
+  },
+  "description": [
+    {
+      "text": "Обычная труба. Чуть прочнее булыжниковой."
+    }
+  ]
+}

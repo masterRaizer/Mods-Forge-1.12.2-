@@ -1,0 +1,47 @@
+{
+  "title": "Пьедестал телепортации",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stone_pressure_plate"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stone"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stone_slab"
+      },
+      {
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "id": "minecraft:stone_slab"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:dislocator_pedestal"
+  },
+  "description": [
+    {
+      "text": "Подставка, на которую кладут телепортер."
+    }
+  ]
+}

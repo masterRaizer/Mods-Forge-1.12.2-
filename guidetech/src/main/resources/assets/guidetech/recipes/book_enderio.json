@@ -1,0 +1,22 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "enderio"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "enderio:item_alloy_ingot",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "guidetech:guide",
+  "data": 6
+ }
+}

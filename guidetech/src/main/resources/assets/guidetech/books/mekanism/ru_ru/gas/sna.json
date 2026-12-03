@@ -1,0 +1,55 @@
+{
+  "title": "Солнечный активатор нейтронов",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:reinforcedalloy"
+      },
+      {
+        "id": "mekanism:polyethene",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:reinforcedalloy"
+      }
+    ],
+    [
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      },
+      {
+        "id": "mekanism:basicblock",
+        "damage": 8
+      },
+      {
+        "id": "mekanism:controlcircuit",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 163
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:machineblock3",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Работает только днём под открытым небом. Из лития делает тритий для реактора синтеза."
+    }
+  ]
+}

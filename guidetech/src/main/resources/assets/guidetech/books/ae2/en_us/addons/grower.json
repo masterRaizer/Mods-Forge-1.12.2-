@@ -1,0 +1,48 @@
+{
+  "title": "Камера выращивания",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "appliedenergistics2:quartz_growth_accelerator"
+      },
+      {
+        "id": "minecraft:hopper"
+      },
+      {
+        "id": "appliedenergistics2:quartz_growth_accelerator"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:quartz_growth_accelerator"
+      },
+      {
+        "id": "minecraft:chest"
+      },
+      {
+        "id": "appliedenergistics2:quartz_growth_accelerator"
+      }
+    ],
+    [
+      {
+        "id": "appliedenergistics2:quartz_growth_accelerator"
+      },
+      {
+        "id": "appliedenergistics2:part",
+        "damage": 16
+      },
+      {
+        "id": "appliedenergistics2:quartz_growth_accelerator"
+      }
+    ]
+  ],
+  "result": {
+    "id": "ae2stuff:grower"
+  },
+  "description": [
+    {
+      "text": "Автоматически растит кристаллы."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Топливо истощающего",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:redstone"
+      }
+    ]
+  ],
+  "outputs": [],
+  "description": [
+    {
+      "text": "Подходят красная пыль, блок красного камня и ёмкости других модов (например драконьи).",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:dynamo",
+    "damage": 4
+  }
+}

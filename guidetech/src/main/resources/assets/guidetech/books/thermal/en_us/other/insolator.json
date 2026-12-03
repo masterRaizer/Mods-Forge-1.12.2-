@@ -1,0 +1,52 @@
+{
+  "title": "Фитогенный светильник",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 294
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:dirt"
+      },
+      {
+        "id": "thermalexpansion:frame"
+      },
+      {
+        "id": "minecraft:dirt"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 256
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:machine",
+    "damage": 4
+  },
+  "description": [
+    {
+      "text": "Растит культуры на свету без земли. Нужны удобрение и семена."
+    }
+  ]
+}

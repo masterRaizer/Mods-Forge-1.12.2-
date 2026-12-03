@@ -1,0 +1,47 @@
+{
+  "title": "Флаксовый разъём (мод)",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": "fluxnetworks:fluxblock"
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "fluxnetworks:fluxcore"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "fluxnetworks:fluxplug"
+  },
+  "description": [
+    {
+      "text": "Ядра и один флаксовый блок в центре."
+    }
+  ]
+}

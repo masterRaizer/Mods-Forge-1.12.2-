@@ -1,0 +1,54 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Реактор htc_reactors",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_over",
+      "paragraph": true
+    },
+    {
+      "text": "» Режимы работы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_modes",
+      "paragraph": true
+    },
+    {
+      "text": "» Контроллер реактора",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_ctrl",
+      "paragraph": true
+    },
+    {
+      "text": "» Реакторная обшивка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_cas0",
+      "paragraph": true
+    },
+    {
+      "text": "» Реакторная камера",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_cas2",
+      "paragraph": true
+    },
+    {
+      "text": "» Разогнанный теплоотвод",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_vent",
+      "paragraph": true
+    },
+    {
+      "text": "» Нанит-комплекс",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:htc.h_nano",
+      "paragraph": true
+    }
+  ]
+}

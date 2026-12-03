@@ -1,0 +1,26 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Загруженные чанки",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:limits.chunks",
+      "paragraph": true
+    },
+    {
+      "text": "» Члены сети",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:limits.members",
+      "paragraph": true
+    },
+    {
+      "text": "» Разные измерения",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:limits.dims",
+      "paragraph": true
+    }
+  ]
+}

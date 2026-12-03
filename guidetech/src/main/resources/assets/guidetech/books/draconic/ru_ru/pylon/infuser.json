@@ -1,0 +1,48 @@
+{
+  "title": "Энергетический наполнитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:particle_generator",
+        "damage": 2
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "minecraft:enchanting_table"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:draconium_ingot"
+      },
+      {
+        "id": "draconicevolution:draconic_core"
+      },
+      {
+        "id": "draconicevolution:draconium_ingot"
+      }
+    ]
+  ],
+  "result": {
+    "id": "draconicevolution:energy_infuser"
+  },
+  "description": [
+    {
+      "text": "Оригинальный рецепт. Заряжает предметы энергией RF."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "size": [
+    7,
+    4,
+    7
+  ],
+  "structure": [
+    {
+      "pos": [
+        3,
+        0,
+        3
+      ],
+      "endPos": [
+        3,
+        0,
+        3
+      ],
+      "block": "draconicevolution:energy_storage_core"
+    },
+    {
+      "pos": [
+        0,
+        0,
+        3
+      ],
+      "endPos": [
+        0,
+        0,
+        3
+      ],
+      "block": "draconicevolution:particle_generator",
+      "meta": 2
+    },
+    {
+      "pos": [
+        6,
+        0,
+        3
+      ],
+      "endPos": [
+        6,
+        0,
+        3
+      ],
+      "block": "draconicevolution:particle_generator",
+      "meta": 2
+    },
+    {
+      "pos": [
+        3,
+        0,
+        0
+      ],
+      "endPos": [
+        3,
+        0,
+        0
+      ],
+      "block": "draconicevolution:particle_generator",
+      "meta": 2
+    },
+    {
+      "pos": [
+        3,
+        0,
+        6
+      ],
+      "endPos": [
+        3,
+        0,
+        6
+      ],
+      "block": "draconicevolution:particle_generator",
+      "meta": 2
+    },
+    {
+      "pos": [
+        5,
+        2,
+        5
+      ],
+      "endPos": [
+        5,
+        2,
+        5
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "pos": [
+        5,
+        3,
+        5
+      ],
+      "endPos": [
+        5,
+        3,
+        5
+      ],
+      "block": "draconicevolution:energy_pylon"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[{
+  "modid": "guidetech",
+  "name": "Guide Tech",
+  "description": "Справочники на русском по техническим модам сборки: энергия, IC2, Mekanism, Thermal, Immersive Engineering, AE2, Ender IO, Draconic, BuildCraft, Forestry, Flux Networks. Рецепты, схемы построек, пошаговые объяснения.",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "authorList": ["masterRaizer"],
+  "dependencies": ["mantle"]
+}]

@@ -1,0 +1,26 @@
+{
+  "title": "Пластина молотом",
+  "grid_size": "small",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "immersiveengineering:tool"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:metal",
+    "damage": 39
+  }
+}

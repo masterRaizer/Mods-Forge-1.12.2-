@@ -1,0 +1,12 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Флаксовый контроллер",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:wireless.ctrl",
+      "paragraph": true
+    }
+  ]
+}

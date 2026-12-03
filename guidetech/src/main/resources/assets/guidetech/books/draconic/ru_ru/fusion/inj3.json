@@ -1,0 +1,71 @@
+{
+  "title": "Инжектор хаоса",
+  "inputs": [
+    [
+      {
+        "id": "draconicevolution:crafting_injector",
+        "damage": 2
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "draconicevolution:chaotic_core"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:dragon_egg"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ],
+    [
+      {
+        "id": "minecraft:diamond"
+      },
+      {
+        "id": "ic2:crafting",
+        "damage": 19
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "draconicevolution:crafting_injector",
+        "damage": 3
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Из инжектора Дракона.",
+      "paragraph": true
+    }
+  ]
+}

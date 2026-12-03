@@ -1,0 +1,54 @@
+{
+  "title": "Реакторная камера",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 352
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 352
+      },
+      {
+        "id": "ic2:resource",
+        "damage": 12
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 352
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 352
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "htc_reactors:reactor_casing",
+    "damage": 2,
+    "amount": 4
+  },
+  "description": [
+    {
+      "text": "Рабочий объём. Рецепт даёт 4 блока."
+    }
+  ]
+}

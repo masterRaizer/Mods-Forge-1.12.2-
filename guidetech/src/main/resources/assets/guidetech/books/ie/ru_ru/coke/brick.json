@@ -1,0 +1,48 @@
+{
+  "title": "Кирпич коксовой печи",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:clay_ball"
+      },
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:clay_ball"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:sandstone"
+      },
+      {
+        "id": "minecraft:brick"
+      }
+    ],
+    [
+      {
+        "id": "minecraft:clay_ball"
+      },
+      {
+        "id": "minecraft:brick"
+      },
+      {
+        "id": "minecraft:clay_ball"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:stone_decoration",
+    "amount": 3
+  },
+  "description": [
+    {
+      "text": "Нужно 27 штук. Глина, кирпич и песчаник."
+    }
+  ]
+}

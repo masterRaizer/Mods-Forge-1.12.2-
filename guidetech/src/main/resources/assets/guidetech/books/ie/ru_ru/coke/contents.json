@@ -1,0 +1,61 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Зачем она нужна",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.why",
+      "paragraph": true
+    },
+    {
+      "text": "» Кирпич коксовой печи",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.brick",
+      "paragraph": true
+    },
+    {
+      "text": "» Сборка 3x3x3",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.build",
+      "paragraph": true
+    },
+    {
+      "text": "» Коксовый уголь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.coke",
+      "paragraph": true
+    },
+    {
+      "text": "» Древесный уголь",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.charcoal",
+      "paragraph": true
+    },
+    {
+      "text": "» Как забрать креозот",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.creosote",
+      "paragraph": true
+    },
+    {
+      "text": "» Обработанное дерево",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.treated",
+      "paragraph": true
+    },
+    {
+      "text": "» Обработанная палка",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:coke.stick",
+      "paragraph": true
+    }
+  ]
+}

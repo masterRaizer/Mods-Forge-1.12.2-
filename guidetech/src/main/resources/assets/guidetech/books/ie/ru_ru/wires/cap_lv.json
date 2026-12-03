@@ -1,0 +1,45 @@
+{
+  "title": "Конденсатор LV",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      },
+      {
+        "id": "minecraft:iron_ingot"
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 131
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 128
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:treated_wood"
+      },
+      {
+        "id": "minecraft:redstone"
+      },
+      {
+        "id": "immersiveengineering:treated_wood"
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:metal_device0"
+  }
+}

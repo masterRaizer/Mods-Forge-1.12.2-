@@ -1,0 +1,48 @@
+{
+  "title": "Продвинутая схема",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "mekanism:enrichedalloy"
+      },
+      {
+        "id": "mekanism:controlcircuit"
+      },
+      {
+        "id": "mekanism:enrichedalloy"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "mekanism:controlcircuit",
+    "damage": 1
+  },
+  "description": [
+    {
+      "text": "Базовая схема между двумя обогащёнными сплавами. Дальше так же: элитная и совершенная."
+    }
+  ]
+}

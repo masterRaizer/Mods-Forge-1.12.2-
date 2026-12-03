@@ -1,0 +1,16 @@
+{
+ "name": "guidetech-dump",
+ "world": {"name": "autotest", "fresh": true, "type": "flat", "seed": "1", "mode": "creative", "cheats": true},
+ "timeoutSeconds": 1500,
+ "steps": [
+  {"cmd": ["/gamerule doDaylightCycle false", "/time set 6000", "/weather clear"]},
+  {"waitChunks": 30},
+  {"label": "dump", "cmd": "/gtdump", "timeout": 300},
+  {"waitSec": 20},
+  {"label": "shots", "cmd": "/gtshots all 0 1 1"},
+  {"waitSec": 90},
+  {"label": "give", "cmd": ["/give @p guidetech:guide 1 0", "/give @p guidetech:guide 1 4"]},
+  {"wait": 20},
+  {"shot": "hotbar"}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "size": [
+    5,
+    7,
+    5
+  ],
+  "structure": [
+    {
+      "pos": [
+        2,
+        0,
+        2
+      ],
+      "endPos": [
+        2,
+        5,
+        2
+      ],
+      "block": "ic2:rubber_wood",
+      "state": {
+        "state": "plain_y"
+      }
+    },
+    {
+      "pos": [
+        2,
+        2,
+        2
+      ],
+      "endPos": [
+        2,
+        2,
+        2
+      ],
+      "block": "ic2:rubber_wood",
+      "state": {
+        "state": "wet_north"
+      }
+    },
+    {
+      "pos": [
+        0,
+        4,
+        0
+      ],
+      "endPos": [
+        4,
+        5,
+        4
+      ],
+      "block": "ic2:leaves",
+      "state": {
+        "type": "rubber"
+      }
+    },
+    {
+      "pos": [
+        1,
+        6,
+        1
+      ],
+      "endPos": [
+        3,
+        6,
+        3
+      ],
+      "block": "ic2:leaves",
+      "state": {
+        "type": "rubber"
+      }
+    }
+  ]
+}

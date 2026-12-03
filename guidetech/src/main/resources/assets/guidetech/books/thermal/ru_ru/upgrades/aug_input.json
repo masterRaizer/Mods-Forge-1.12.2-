@@ -1,0 +1,49 @@
+{
+  "title": "Вспомогательная принимающая катушка",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": "thermalfoundation:material",
+        "damage": 513
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:gold_ingot"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "thermalexpansion:augment",
+    "damage": 128
+  },
+  "description": [
+    {
+      "text": "Золото вокруг красной принимающей катушки."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Деревянная шестерня",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "buildcraftcore:gear_wood"
+  },
+  "description": [
+    {
+      "text": "Четыре палки крестом. Нужна для каменной шестерни."
+    }
+  ]
+}

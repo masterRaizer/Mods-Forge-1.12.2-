@@ -1,0 +1,110 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Как работает слияние",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.how",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро слияния",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.core",
+      "paragraph": true
+    },
+    {
+      "text": "» Базовый инжектор слияния",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.inj0",
+      "paragraph": true
+    },
+    {
+      "text": "» Уровни инжекторов",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.tiers",
+      "paragraph": true
+    },
+    {
+      "text": "» Где ставить инжекторы",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.place",
+      "paragraph": true
+    },
+    {
+      "text": "» Слияние, этап 1",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.build1",
+      "paragraph": true
+    },
+    {
+      "text": "» Слияние, этап 2",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.build2",
+      "paragraph": true
+    },
+    {
+      "text": "» Как запустить слияние",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.use",
+      "paragraph": true
+    },
+    {
+      "text": "» Как читать рецепты в JEI",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.jei",
+      "paragraph": true
+    },
+    {
+      "text": "» Инжектор Виверны",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.inj1",
+      "paragraph": true
+    },
+    {
+      "text": "» Инжектор Дракона",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.inj2",
+      "paragraph": true
+    },
+    {
+      "text": "» Инжектор хаоса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.inj3",
+      "paragraph": true
+    },
+    {
+      "text": "» Пробуждённый блок",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.dblock_f",
+      "paragraph": true
+    },
+    {
+      "text": "» Пробуждённое ядро",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.acore",
+      "paragraph": true
+    },
+    {
+      "text": "» Ядро хаоса",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:fusion.ccore",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Измельчитель: железо",
+  "inputs": [
+    [
+      {
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "id": "atum:iron_ore"
+      },
+      {
+        "id": "modernbackports:deepslate_iron_ore"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "thermalfoundation:material",
+        "amount": 2
+      }
+    ],
+    [
+      {
+        "id": "thermalfoundation:material",
+        "damage": 69
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Железная руда даёт 2 пыли и иногда никелевую пыль.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "thermalexpansion:machine",
+    "damage": 1
+  }
+}

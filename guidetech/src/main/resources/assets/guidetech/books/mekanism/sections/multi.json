@@ -1,0 +1,282 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "multi/contents.json"
+  },
+  {
+    "name": "multi_rules",
+    "type": "text",
+    "data": "multi/multi_rules.json"
+  },
+  {
+    "name": "multi_rules_2",
+    "type": "text",
+    "data": "multi/multi_rules_2.json"
+  },
+  {
+    "name": "tank_craft",
+    "type": "crafting",
+    "data": "multi/tank_craft.json"
+  },
+  {
+    "name": "tank_valve",
+    "type": "crafting",
+    "data": "multi/tank_valve.json"
+  },
+  {
+    "name": "tank_glass",
+    "type": "crafting",
+    "data": "multi/tank_glass.json"
+  },
+  {
+    "name": "tank_s1",
+    "type": "guidetech:structure",
+    "data": "multi/tank_s1.json"
+  },
+  {
+    "name": "tank_s2",
+    "type": "guidetech:structure",
+    "data": "multi/tank_s2.json"
+  },
+  {
+    "name": "tank_s3",
+    "type": "guidetech:structure",
+    "data": "multi/tank_s3.json"
+  },
+  {
+    "name": "tank_use",
+    "type": "text",
+    "data": "multi/tank_use.json"
+  },
+  {
+    "name": "tank_use_2",
+    "type": "text",
+    "data": "multi/tank_use_2.json"
+  },
+  {
+    "name": "im_case",
+    "type": "crafting",
+    "data": "multi/im_case.json"
+  },
+  {
+    "name": "im_port",
+    "type": "crafting",
+    "data": "multi/im_port.json"
+  },
+  {
+    "name": "im_cell",
+    "type": "crafting",
+    "data": "multi/im_cell.json"
+  },
+  {
+    "name": "im_prov",
+    "type": "crafting",
+    "data": "multi/im_prov.json"
+  },
+  {
+    "name": "im_s1",
+    "type": "guidetech:structure",
+    "data": "multi/im_s1.json"
+  },
+  {
+    "name": "im_s2",
+    "type": "guidetech:structure",
+    "data": "multi/im_s2.json"
+  },
+  {
+    "name": "im_s3",
+    "type": "guidetech:structure",
+    "data": "multi/im_s3.json"
+  },
+  {
+    "name": "im_use",
+    "type": "text",
+    "data": "multi/im_use.json"
+  },
+  {
+    "name": "im_use_2",
+    "type": "text",
+    "data": "multi/im_use_2.json"
+  },
+  {
+    "name": "ev_block",
+    "type": "crafting",
+    "data": "multi/ev_block.json"
+  },
+  {
+    "name": "ev_ctrl",
+    "type": "crafting",
+    "data": "multi/ev_ctrl.json"
+  },
+  {
+    "name": "ev_valve",
+    "type": "crafting",
+    "data": "multi/ev_valve.json"
+  },
+  {
+    "name": "ev_s1",
+    "type": "guidetech:structure",
+    "data": "multi/ev_s1.json"
+  },
+  {
+    "name": "ev_s2",
+    "type": "guidetech:structure",
+    "data": "multi/ev_s2.json"
+  },
+  {
+    "name": "ev_use",
+    "type": "text",
+    "data": "multi/ev_use.json"
+  },
+  {
+    "name": "ev_use_2",
+    "type": "text",
+    "data": "multi/ev_use_2.json"
+  },
+  {
+    "name": "boiler_case",
+    "type": "crafting",
+    "data": "multi/boiler_case.json"
+  },
+  {
+    "name": "boiler_valve",
+    "type": "crafting",
+    "data": "multi/boiler_valve.json"
+  },
+  {
+    "name": "boiler_elem",
+    "type": "crafting",
+    "data": "multi/boiler_elem.json"
+  },
+  {
+    "name": "boiler_disp",
+    "type": "crafting",
+    "data": "multi/boiler_disp.json"
+  },
+  {
+    "name": "boiler",
+    "type": "text",
+    "data": "multi/boiler.json"
+  },
+  {
+    "name": "boiler_2",
+    "type": "text",
+    "data": "multi/boiler_2.json"
+  },
+  {
+    "name": "tur_rotor",
+    "type": "crafting",
+    "data": "multi/tur_rotor.json"
+  },
+  {
+    "name": "tur_complex",
+    "type": "crafting",
+    "data": "multi/tur_complex.json"
+  },
+  {
+    "name": "tur_blade",
+    "type": "crafting",
+    "data": "multi/tur_blade.json"
+  },
+  {
+    "name": "tur_coil",
+    "type": "crafting",
+    "data": "multi/tur_coil.json"
+  },
+  {
+    "name": "tur_case",
+    "type": "crafting",
+    "data": "multi/tur_case.json"
+  },
+  {
+    "name": "tur_port",
+    "type": "crafting",
+    "data": "multi/tur_port.json"
+  },
+  {
+    "name": "tur_vent",
+    "type": "crafting",
+    "data": "multi/tur_vent.json"
+  },
+  {
+    "name": "tur_cond",
+    "type": "crafting",
+    "data": "multi/tur_cond.json"
+  },
+  {
+    "name": "turbine",
+    "type": "text",
+    "data": "multi/turbine.json"
+  },
+  {
+    "name": "turbine_2",
+    "type": "text",
+    "data": "multi/turbine_2.json"
+  },
+  {
+    "name": "fr_frame",
+    "type": "crafting",
+    "data": "multi/fr_frame.json"
+  },
+  {
+    "name": "fr_ctrl",
+    "type": "crafting",
+    "data": "multi/fr_ctrl.json"
+  },
+  {
+    "name": "fr_port",
+    "type": "crafting",
+    "data": "multi/fr_port.json"
+  },
+  {
+    "name": "fr_glass",
+    "type": "crafting",
+    "data": "multi/fr_glass.json"
+  },
+  {
+    "name": "fr_matrix",
+    "type": "crafting",
+    "data": "multi/fr_matrix.json"
+  },
+  {
+    "name": "fr_logic",
+    "type": "crafting",
+    "data": "multi/fr_logic.json"
+  },
+  {
+    "name": "hohlraum",
+    "type": "guidetech:machine",
+    "data": "multi/hohlraum.json"
+  },
+  {
+    "name": "laser",
+    "type": "crafting",
+    "data": "multi/laser.json"
+  },
+  {
+    "name": "fr_s1",
+    "type": "guidetech:structure",
+    "data": "multi/fr_s1.json"
+  },
+  {
+    "name": "fr_s2",
+    "type": "guidetech:structure",
+    "data": "multi/fr_s2.json"
+  },
+  {
+    "name": "fr_s3",
+    "type": "guidetech:structure",
+    "data": "multi/fr_s3.json"
+  },
+  {
+    "name": "fr_use",
+    "type": "text",
+    "data": "multi/fr_use.json"
+  },
+  {
+    "name": "fr_use_2",
+    "type": "text",
+    "data": "multi/fr_use_2.json"
+  }
+]

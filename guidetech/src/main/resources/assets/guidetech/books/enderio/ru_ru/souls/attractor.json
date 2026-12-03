@@ -1,0 +1,38 @@
+{
+  "title": "Привлекающий кристалл",
+  "inputs": [
+    [
+      {
+        "id": "enderio:item_soul_vial",
+        "damage": 1
+      }
+    ],
+    [
+      {
+        "id": "minecraft:emerald"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      {
+        "id": "enderio:item_soul_vial"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 17
+      }
+    ]
+  ],
+  "description": [
+    {
+      "text": "Флакон с душой и изумруд. Нужен опыт.",
+      "paragraph": true
+    }
+  ],
+  "machine": {
+    "id": "enderio:block_soul_binder"
+  }
+}

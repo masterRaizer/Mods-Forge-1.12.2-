@@ -1,0 +1,19 @@
+{
+  "title": "Содержание",
+  "text": [
+    {
+      "text": "» Деревья Forestry",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:trees.trees_info",
+      "paragraph": true
+    },
+    {
+      "text": "» Садовый нож",
+      "color": "blue",
+      "underlined": true,
+      "action": "go-to-page-rtn:trees.grafter",
+      "paragraph": true
+    }
+  ]
+}

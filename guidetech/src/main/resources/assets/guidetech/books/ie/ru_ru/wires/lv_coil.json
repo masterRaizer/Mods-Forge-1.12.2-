@@ -1,0 +1,47 @@
+{
+  "title": "Моток медного провода",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 20
+      },
+      {
+        "id": ""
+      }
+    ],
+    [
+      {
+        "id": "immersiveengineering:material",
+        "damage": 20
+      },
+      {
+        "id": "minecraft:stick"
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 20
+      }
+    ],
+    [
+      {
+        "id": ""
+      },
+      {
+        "id": "immersiveengineering:material",
+        "damage": 20
+      },
+      {
+        "id": ""
+      }
+    ]
+  ],
+  "result": {
+    "id": "immersiveengineering:wirecoil",
+    "amount": 4
+  }
+}

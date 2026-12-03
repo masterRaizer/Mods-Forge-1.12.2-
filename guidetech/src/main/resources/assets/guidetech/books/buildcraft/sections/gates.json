@@ -1,0 +1,27 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "gates/contents.json"
+  },
+  {
+    "name": "gates",
+    "type": "text",
+    "data": "gates/gates.json"
+  },
+  {
+    "name": "filter",
+    "type": "crafting",
+    "data": "gates/filter.json"
+  },
+  {
+    "name": "autowork",
+    "type": "crafting",
+    "data": "gates/autowork.json"
+  },
+  {
+    "name": "order",
+    "type": "text",
+    "data": "gates/order.json"
+  }
+]

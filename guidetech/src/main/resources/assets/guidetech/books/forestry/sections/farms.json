@@ -1,0 +1,17 @@
+[
+  {
+    "name": "contents",
+    "type": "text",
+    "data": "farms/contents.json"
+  },
+  {
+    "name": "farm_info",
+    "type": "text",
+    "data": "farms/farm_info.json"
+  },
+  {
+    "name": "fert_info",
+    "type": "text",
+    "data": "farms/fert_info.json"
+  }
+]

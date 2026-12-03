@@ -1,0 +1,52 @@
+{
+  "title": "Дробитель",
+  "grid_size": "large",
+  "grid": [
+    [
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "minecraft:flint"
+      },
+      {
+        "id": "minecraft:flint"
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 1
+      },
+      {
+        "id": "enderio:item_alloy_ingot",
+        "damage": 6
+      }
+    ],
+    [
+      {
+        "id": "enderio:item_material",
+        "damage": 73
+      },
+      {
+        "id": "minecraft:piston"
+      },
+      {
+        "id": "enderio:item_material",
+        "damage": 73
+      }
+    ]
+  ],
+  "result": {
+    "id": "enderio:block_sag_mill"
+  },
+  "description": [
+    {
+      "text": "Нужны тёмная сталь и шасси машины."
+    }
+  ]
+}
