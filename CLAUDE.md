@@ -36,3 +36,7 @@ SRG-переименованные `mc-srg.jar`, `forge-srg.jar`, `mcdump-fixed.
 ## Выпуск
 JAR `tinkersoverdrive-<ver>.jar` + SHA-256 → GitHub Release (prerelease) в `masterRaizer/Mods-Forge-1.12.2-`,
 тег `tinkers-overdrive-v<ver>`. Ветка кода: `tinkers-overdrive` (в `main` лежит другой мод — Citadels, его не трогать).
+
+## Дополнительно от пользователя (13.12.2026)
+- В F:\minecraft-mods разрешено записывать и тестировать.
+- Каждое изменение проверять самому: Checks, AreaThroughputProbe, VirtualClientProbe (гост-блоки) на ядре и полной сборке; результаты — только реальные маркеры OVERDRIVE_*_OK.

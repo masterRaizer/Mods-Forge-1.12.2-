@@ -30,7 +30,9 @@
   — без «пробок» и застоя; (2) редстоун (скорость/эффективность) — пользователь накидает много, и очередь должна копать
   быстро, а не медленно.
 - Не ограничиваться планами: реализовать, собрать, проверить, выдать JAR со ссылкой из GitHub Release.
-- Рабочую директорию F:\minecraft-mods не использовать для записи; работать в C:\minecraft-server\tinkers-overdrive.
+- F:\minecraft-mods: пользователь РАЗРЕШИЛ записывать и тестировать там (13.12.2026). Основной код — C:\minecraft-server\tinkers-overdrive.
+- Координатор и потоки сами проверяют результат: после каждой правки собрать, прогнать Checks, AreaThroughputProbe и
+  VirtualClientProbe (гост-блоки) на ядре и полной сборке; без маркеров OVERDRIVE_*_OK задача не считается сделанной.
 
 ## Ghost blocks — что сделано и что осталось
 Как устроено: миксины `ExtraBlockPrediction`, `ForgeBreakPrediction`, `DiggingConfirmation` (конфиг `enableGhostBlockFix`, по умолчанию true).
