@@ -115,8 +115,11 @@ public final class ArmorFrostProbe {
             return;
         }
         if (at(FAR) == ice) {
-            if (at(PROTECTED) != water || canceled != 1) {
-                throw new IllegalStateException("Frost Walker did not respect the rejected placement");
+            // A frozen neighbour wakes the protected source up, so vanilla may switch it to flowing_water.
+            Block kept = at(PROTECTED);
+            if ((kept != water && kept != block("flowing_water")) || canceled != 1) {
+                throw new IllegalStateException("Frost Walker did not respect the rejected placement: protected=" + kept
+                    + ", canceled=" + canceled);
             }
             MinecraftForge.EVENT_BUS.unregister(this);
             System.out.println("OVERDRIVE_FROST_QUEUE_OK level 100000 froze a loaded water source beyond the vanilla radius and kept protected water");

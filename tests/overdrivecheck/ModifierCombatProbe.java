@@ -222,9 +222,14 @@ public final class ModifierCombatProbe {
             net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent event =
                 new net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent(player);
             jumping.invoke(jump, firstJump, player, event);
-            double originalBonus = 0.4d * jumpData.current / jumpData.max;
+            // ConArm divides by the ingredient count of one tier (the modifier's own max field). The NBT max
+            // grows with the level once the expanded limiter lets the first tier complete.
+            java.lang.reflect.Field tierSize = jump.getClass().getDeclaredField("max");
+            tierSize.setAccessible(true);
+            double originalBonus = 0.4d * jumpData.current / tierSize.getInt(jump);
             if (Math.abs(motionY.getDouble(player) - (0.42d + originalBonus)) > 0.0001d) {
-                throw new IllegalStateException("First Shulkerweight tier changed");
+                throw new IllegalStateException("First Shulkerweight tier changed: motion=" + motionY.getDouble(player)
+                    + ", current=" + jumpData.current + ", nbtMax=" + jumpData.max + ", tier=" + tierSize.getInt(jump));
             }
             motionY.setDouble(player, 0.42d);
             jumping.invoke(jump, longJump, player, event);

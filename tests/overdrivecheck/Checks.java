@@ -286,6 +286,14 @@ public class Checks {
         net.minecraftforge.common.ForgeChunkManager.forceChunk(ticket, new net.minecraft.util.math.ChunkPos(1, 0));
         NetherProbe probe = new NetherProbe(world, origin, protectedPosition, crossChunk, ticket);
         net.minecraftforge.common.MinecraftForge.EVENT_BUS.register(probe);
+        // TConstruct reads a missing SwitchedHand tag as 0 and compares it with the world time. A harvest on
+        // tick 0 of a fresh test world therefore swaps the hammer into the offhand. Start the probe at tick 1.
+        net.minecraft.world.WorldServer overworld = (net.minecraft.world.WorldServer) net.minecraft.server.MinecraftServer.class
+            .getMethod("func_71218_a", int.class).invoke(server, 0);
+        Object info = net.minecraft.world.World.class.getMethod("func_72912_H").invoke(overworld);
+        if ((Long) info.getClass().getMethod("func_82573_f").invoke(info) == 0L) {
+            info.getClass().getMethod("func_82572_b", long.class).invoke(info, 1L);
+        }
         Class<?> bridge = Class.forName("overdrive.MinecraftRuntime");
         Object success = bridge.getMethod("harvest", net.minecraft.entity.player.EntityPlayerMP.class, net.minecraft.util.math.BlockPos.class)
             .invoke(null, miner, origin);
