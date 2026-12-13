@@ -38,6 +38,7 @@ public final class ClientCraftingRuntime {
     public static void text(String content, int x, int y, int color) {
         Minecraft.func_71410_x().field_71466_p.func_175063_a(content, x, y, color);
     }
+    public static int textWidth(String content) { return Minecraft.func_71410_x().field_71466_p.func_78256_a(content); }
     public static String trim(String content, int width) {
         return Minecraft.func_71410_x().field_71466_p.func_78269_a(content, width);
     }
