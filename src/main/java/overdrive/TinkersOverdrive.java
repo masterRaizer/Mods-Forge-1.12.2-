@@ -115,8 +115,8 @@ public final class TinkersOverdrive {
             "Maximum deferred Fortune item stacks emitted per dimension per tick.");
         boolean preserveSlots = config.getBoolean("preserveModifierSlotConsumption", "general", true,
             "Keep the normal slot cost of Tinkers modifiers.");
-        freeModifierSlots = !preserveSlots || config.getBoolean("unlimitedFreeModifierSlots", "general", true,
-            "Upgrades consume no free modifier slots. Set to false to restore the normal Tinkers slot cost.");
+        freeModifierSlots = !preserveSlots || config.getBoolean("unlimitedFreeModifierSlots", "general", false,
+            "Optional test mode that bypasses Tinkers slot requirements and consumption.");
         enableExtendedEnchantments = config.getBoolean("enableExtendedEnchantments", "general", true,
             "Read extended Fortune and Looting levels from Tinkers modifier data.");
         boolean extendExpanders = config.getBoolean("enableExtendedExpanders", "general", true, "Allow repeated area expander applications.");
