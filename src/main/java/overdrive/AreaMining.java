@@ -38,6 +38,13 @@ public final class AreaMining {
     static int candidatesPerTick;
     static int candidatesPerPlayer;
     static int nanosPerTick;
+    // 0.2.1 settings. They are read here rather than in TinkersOverdrive, so the server class owns them.
+    static volatile boolean mineHarderBlocks = true;
+    static boolean speedScaling = true;
+    static int maxHarvestsPerPlayer = 1024;
+    static long maxNanosPerTick = 20000L * 1000L;
+    static int immediateRadius = 1;
+    private static boolean settingsLoaded;
     // Air, out-of-range and empty-section positions cost a fraction of a harvest. They get a separate, larger budget
     // so that sparse areas (the Nether, caves, the sky above a wall) do not stall the queue.
     private static final int SCANS_PER_HARVEST = 64;
@@ -46,6 +53,49 @@ public final class AreaMining {
     private static final int DONE = 0;
 
     private AreaMining() {}
+
+    /** Whether extra blocks may be much harder than the clicked block (ores and obsidian next to netherrack). */
+    public static boolean mineHarderBlocks() {
+        return mineHarderBlocks;
+    }
+
+    static synchronized void loadSettings() {
+        if (settingsLoaded) {
+            return;
+        }
+        settingsLoaded = true;
+        try {
+            java.io.File file = new java.io.File(net.minecraftforge.fml.common.Loader.instance().getConfigDir(), "tinkersoverdrive.cfg");
+            net.minecraftforge.common.config.Configuration config = new net.minecraftforge.common.config.Configuration(file);
+            config.load();
+            mineHarderBlocks = config.getBoolean("areaMineHarderBlocks", "general", true,
+                "Extra blocks of an area strike may be much harder than the clicked block (ores and obsidian next to "
+                + "netherrack), as long as the tool can harvest them. false restores the Tinkers 10x hardness limit.");
+            speedScaling = config.getBoolean("areaSpeedScaling", "general", true,
+                "Mining speed (redstone, Haste) raises the per-tick area mining budget up to areaMaxBudgetMicros.");
+            maxHarvestsPerPlayer = config.getInt("areaMaxHarvestsPerPlayerTick", "general", 1024, 1, 65536,
+                "Upper limit of queued harvests per player and tick for a very fast tool.");
+            immediateRadius = config.getInt("areaImmediateRadius", "general", 1, 0, 4,
+                "Blocks this close to the clicked block are mined at once, like the stock 3x3 hammer; the rest of the "
+                + "area is queued. 1 keeps the tunnel around the player free of plugs even when the queue is busy.");
+            maxNanosPerTick = config.getInt("areaMaxBudgetMicros", "general", 20000, 100, 45000,
+                "Upper limit of queued mining time per tick, in microseconds, for a very fast tool.") * 1000L;
+            if (config.hasChanged()) {
+                config.save();
+            }
+        } catch (RuntimeException | LinkageError error) {
+            org.apache.logging.log4j.LogManager.getLogger("tinkersoverdrive")
+                .error("[TinkersOverdrive] Could not read the area mining settings, using defaults", error);
+        }
+        org.apache.logging.log4j.LogManager.getLogger("tinkersoverdrive").info(
+            "[TinkersOverdrive] Area mining: harder blocks {}, speed scaling {}, up to {} harvests and {} us per tick",
+            mineHarderBlocks, speedScaling, maxHarvestsPerPlayer, maxNanosPerTick / 1000L);
+    }
+
+    @SubscribeEvent
+    public static void worldLoaded(WorldEvent.Load event) {
+        loadSettings();
+    }
 
     public static boolean harvestingExtra() {
         return Boolean.TRUE.equals(HARVESTING.get());
@@ -99,6 +149,7 @@ public final class AreaMining {
             return false;
         }
 
+        loadSettings();
         WorldServer server = (WorldServer) world;
         if (!MinecraftRuntime.inLoadedChunk(server, origin)) {
             return true;
@@ -128,14 +179,34 @@ public final class AreaMining {
         int[] dimensions = MinecraftRuntime.dimensions(ray, player, event.width, event.height, event.depth);
         BlockPos start = MinecraftRuntime.firstBlock(ray, origin, dimensions);
         Job job = new Job(stack, server, origin, reference, start, dimensions[0], dimensions[1], dimensions[2],
-            event.distance, ForgeHooks.blockStrength(reference, player, world, origin));
+            event.distance, ForgeHooks.blockStrength(reference, player, world, origin),
+            speedFactor(reference, player, world, origin));
         ArrayDeque<Job> jobs = QUEUES.computeIfAbsent((EntityPlayerMP) player, ignored -> new ArrayDeque<>());
         if (jobs.size() >= queueLimit) {
             // Prioritize the new strike over unfinished distant work, without shrinking the new area.
             jobs.removeFirst();
         }
         jobs.addLast(job);
+        // The blocks right around the clicked one go at once, so a fast player never runs into what the queue has
+        // not reached yet (or dropped for a newer strike).
+        job.mineImmediate((EntityPlayerMP) player, immediateRadius);
         return true;
+    }
+
+    /**
+     * How many times faster than an instant break the tool digs the clicked block: the share of the block broken per
+     * tick. Redstone (Haste modifier), the Haste effect and efficiency all raise it. Jumping or swimming at the moment
+     * of the strike does not lower the budget of the whole queued area.
+     */
+    static float speedFactor(IBlockState reference, EntityPlayer player, World world, BlockPos origin) {
+        float strength = ForgeHooks.blockStrength(reference, player, world, origin);
+        if (!MinecraftRuntime.onGround(player)) {
+            strength *= 5f;
+        }
+        if (Float.isNaN(strength) || strength < 1f) {
+            return 1f;
+        }
+        return Math.min(strength, 1e6f);
     }
 
     @SubscribeEvent
@@ -144,11 +215,20 @@ public final class AreaMining {
             return;
         }
         long start = System.nanoTime();
+        // The whole tick gets the largest budget any active job earned with its tool speed, at least the base budget.
+        long tickNanos = nanosPerTick;
         int remaining = candidatesPerTick;
-        long scans = (long) candidatesPerTick * SCANS_PER_HARVEST;
+        for (ArrayDeque<Job> jobs : QUEUES.values()) {
+            Job first = jobs.peekFirst();
+            if (first != null) {
+                tickNanos = Math.max(tickNanos, first.nanosBudget);
+                remaining = Math.max(remaining, first.harvestBudget);
+            }
+        }
+        long scans = (long) remaining * SCANS_PER_HARVEST;
         // A harvest event can synchronously switch dimensions, log out a player, or clear a queue.
         for (EntityPlayerMP player : new ArrayList<>(QUEUES.keySet())) {
-            if (remaining <= 0 || scans <= 0 || System.nanoTime() - start >= nanosPerTick) {
+            if (remaining <= 0 || scans <= 0 || System.nanoTime() - start >= tickNanos) {
                 break;
             }
             ArrayDeque<Job> jobs = QUEUES.get(player);
@@ -157,13 +237,18 @@ public final class AreaMining {
             }
 
             Job job = jobs.getFirst();
-            int harvests = Math.min(remaining, candidatesPerPlayer);
-            long playerScans = Math.min(scans, (long) candidatesPerPlayer * SCANS_PER_HARVEST);
+            int harvests = Math.min(remaining, job.harvestBudget);
+            long playerScans = Math.min(scans, (long) job.harvestBudget * SCANS_PER_HARVEST);
+            long playerNanos = Math.min(tickNanos, job.nanosBudget);
+            long playerStart = System.nanoTime();
             boolean checkClock = true;
             while (harvests > 0 && playerScans > 0) {
                 // Read the clock after every harvest and every 16 cheap skips. Skips cost less than the clock read.
-                if ((checkClock || (playerScans & 15) == 0) && System.nanoTime() - start >= nanosPerTick) {
-                    break;
+                if (checkClock || (playerScans & 15) == 0) {
+                    long now = System.nanoTime();
+                    if (now - start >= tickNanos || now - playerStart >= playerNanos) {
+                        break;
+                    }
                 }
                 playerScans--;
                 scans--;
@@ -224,12 +309,29 @@ public final class AreaMining {
         final IBlockState reference;
         final int distance;
         final float referenceStrength;
+        final int harvestBudget;
+        final long nanosBudget;
         final ArrayDeque<Region> regions = new ArrayDeque<>();
+        final int boxMinX;
+        final int boxMaxX;
+        final int boxMinY;
+        final int boxMaxY;
+        final int boxMinZ;
+        final int boxMaxZ;
         boolean checkedOrigin;
 
         Job(ItemStack stack, WorldServer world, BlockPos origin, IBlockState reference, BlockPos start,
-            int x, int y, int z, int distance, float referenceStrength) {
+            int x, int y, int z, int distance, float referenceStrength, float speed) {
             this.stack = stack;
+            if (speedScaling && speed > 1f) {
+                // A tool that breaks the clicked block N times over in one tick gets N times the base budget.
+                this.harvestBudget = (int) Math.min(Math.max(candidatesPerPlayer, maxHarvestsPerPlayer),
+                    Math.max(candidatesPerPlayer, (double) candidatesPerPlayer * speed));
+                this.nanosBudget = (long) Math.min(Math.max(nanosPerTick, maxNanosPerTick), (double) nanosPerTick * speed);
+            } else {
+                this.harvestBudget = candidatesPerPlayer;
+                this.nanosBudget = nanosPerTick;
+            }
             this.world = world;
             this.origin = origin;
             this.reference = reference;
@@ -244,6 +346,12 @@ public final class AreaMining {
             int toZ = fromZ + z - Integer.signum(z);
             int minY = Math.max(0, Math.min(fromY, toY));
             int maxY = Math.min(MinecraftRuntime.height(world) - 1, Math.max(fromY, toY));
+            boxMinX = Math.min(fromX, toX);
+            boxMaxX = Math.max(fromX, toX);
+            boxMinY = minY;
+            boxMaxY = maxY;
+            boxMinZ = Math.min(fromZ, toZ);
+            boxMaxZ = Math.max(fromZ, toZ);
             List<Region> footprint = new ArrayList<>();
             for (Chunk chunk : MinecraftRuntime.loadedChunks(world)) {
                 if (!MinecraftRuntime.activeChunk(chunk)) {
@@ -295,6 +403,35 @@ public final class AreaMining {
             return SKIPPED;
         }
 
+        void mineImmediate(EntityPlayerMP player, int radius) {
+            if (radius <= 0) {
+                return;
+            }
+            int ox = MinecraftRuntime.x(origin);
+            int oy = MinecraftRuntime.y(origin);
+            int oz = MinecraftRuntime.z(origin);
+            for (int dy = -radius; dy <= radius; dy++) {
+                for (int dx = -radius; dx <= radius; dx++) {
+                    for (int dz = -radius; dz <= radius; dz++) {
+                        int px = ox + dx;
+                        int py = oy + dy;
+                        int pz = oz + dz;
+                        if ((dx | dy | dz) == 0 || px < boxMinX || px > boxMaxX || py < boxMinY || py > boxMaxY
+                            || pz < boxMinZ || pz > boxMaxZ) {
+                            continue;
+                        }
+                        if (!MinecraftRuntime.canContinue(player, world, stack) || ToolHelper.isBroken(stack)) {
+                            return;
+                        }
+                        BlockPos pos = new BlockPos(px, py, pz);
+                        if (withinDistance(pos) && MinecraftRuntime.inLoadedChunk(world, pos)) {
+                            mine(player, pos);
+                        }
+                    }
+                }
+            }
+        }
+
         private boolean withinDistance(BlockPos pos) {
             return distance <= 0 || Math.abs(MinecraftRuntime.x(pos) - MinecraftRuntime.x(origin))
                 + Math.abs(MinecraftRuntime.y(pos) - MinecraftRuntime.y(origin))
@@ -313,7 +450,9 @@ public final class AreaMining {
             }
 
             float strength = ForgeHooks.blockStrength(target, player, world, pos);
-            if (strength <= 0 || referenceStrength / strength > 10f) {
+            // Unbreakable blocks report zero. The Tinkers 10x hardness ratio left ores and obsidian as plugs in a
+            // netherrack tunnel; with areaMineHarderBlocks the harvest checks above decide instead.
+            if (strength <= 0 || (!mineHarderBlocks && referenceStrength / strength > 10f)) {
                 return false;
             }
 
