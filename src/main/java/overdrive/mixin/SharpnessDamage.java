@@ -25,7 +25,9 @@ public abstract class SharpnessDamage {
     private static double readExpandedToolDamage(IAttributeInstance attribute, ItemStack stack, ToolCore tool,
                                                  EntityLivingBase attacker, Entity target, Entity projectile, boolean critical) {
         double clamped = MinecraftRuntime.attributeValue(attribute);
-        if (overdriveDamageScale(stack) > 1f) {
+        // The vanilla attack attribute stops at 2048. Any extended stat (sharpness, gems, netherite, material
+        // multipliers) can exceed it, so read the raw value for every Tinkers attack, not only sharpened ones.
+        if (TinkersOverdrive.extendedModifiers()) {
             double raw = MinecraftRuntime.rawAttribute(attribute);
             if (Double.isFinite(raw) && raw > clamped) {
                 return Math.min(Float.MAX_VALUE, raw);
@@ -52,6 +54,10 @@ public abstract class SharpnessDamage {
         }
         int sharpness = ModifierNBT.readTag(TinkerUtil.getModifierTag(stack, "sharpness")).level;
         int netherite = ModifierNBT.readTag(TinkerUtil.getModifierTag(stack, "netherite")).level;
-        return Math.max(1f, Math.max(sharpness / 5f, netherite));
+        // Attack raised by other extended modifiers moves the soft cap too. Up to 100 attack, which covers ordinary
+        // Tinkers builds, the cutoff stays as Tinkers ships it; above that it grows linearly with the stat.
+        float attack = slimeknights.tconstruct.library.utils.TagUtil.getToolStats(stack).attack;
+        float byAttack = Float.isFinite(attack) ? attack / 100f : 1f;
+        return Math.max(1f, Math.max(Math.max(sharpness / 5f, netherite), byAttack));
     }
 }

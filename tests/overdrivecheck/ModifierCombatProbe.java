@@ -116,6 +116,7 @@ public final class ModifierCombatProbe {
         }
         System.out.println("OVERDRIVE_COMBAT_OK melee=" + melee.amount + ", arrow=" + ranged.amount
             + ", vanilla attribute cap=" + clamped + ", one-tick draw=" + expandedDraw);
+        verifyUnsharpenedAttack(world, attacker, map, apply, remove, equip);
         verifyOverslime(world, attacker);
         verifyArmorMovement(world, attacker);
     }
@@ -287,6 +288,45 @@ public final class ModifierCombatProbe {
             throw new IllegalStateException(modifier.getIdentifier() + " did not permit its 100000th application: " + tag.level);
         }
         return highest;
+    }
+
+    // An Attack stat raised by something other than sharpness (gems, netherite, material scaling) must not stop at
+    // the 2048 vanilla attribute cap or at the unscaled Tinkers soft cap. Before the fix both swords hit for ~30.
+    private static void verifyUnsharpenedAttack(WorldServer world, FakePlayer attacker, AbstractAttributeMap map,
+                                                Method apply, Method remove, Method equip) throws Exception {
+        float low = meleeWithAttack(world, attacker, map, apply, remove, equip, 3000f);
+        float high = meleeWithAttack(world, attacker, map, apply, remove, equip, 100000f);
+        if (!(high > low * 10f)) {
+            throw new IllegalStateException("Attack above the attribute cap was clamped: 3000 -> " + low + ", 100000 -> " + high);
+        }
+        System.out.println("OVERDRIVE_UNSHARPENED_ATTACK_OK attack 3000 -> " + low + ", attack 100000 -> " + high);
+    }
+
+    private static float meleeWithAttack(WorldServer world, FakePlayer attacker, AbstractAttributeMap map, Method apply,
+                                         Method remove, Method equip, float attack) throws Exception {
+        ItemStack sword = tool("broadsword", TinkerMaterials.iron, TinkerMaterials.wood, TinkerMaterials.stone);
+        NBTTagCompound stats = TagUtil.getToolTag(sword);
+        NBTTagCompound.class.getMethod("func_74776_a", String.class, float.class).invoke(stats, "Attack", attack);
+        EntityZombie target = new EntityZombie(world);
+        DamageSample sample = new DamageSample(target);
+        MinecraftForge.EVENT_BUS.register(sample);
+        try {
+            @SuppressWarnings("unchecked")
+            Multimap<String, AttributeModifier> equipment = (Multimap<String, AttributeModifier>) ItemStack.class
+                .getMethod("func_111283_C", EntityEquipmentSlot.class).invoke(sword, EntityEquipmentSlot.MAINHAND);
+            apply.invoke(map, equipment);
+            equip.invoke(attacker, EnumHand.MAIN_HAND, sword);
+            try {
+                ToolHelper.attackEntity(sword, (ToolCore) ForgeRegistries.ITEMS.getValue(new ResourceLocation("tconstruct", "broadsword")),
+                    attacker, target, null, false);
+            } finally {
+                remove.invoke(map, equipment);
+                equip.invoke(attacker, EnumHand.MAIN_HAND, ItemStack.class.getField("field_190927_a").get(null));
+            }
+        } finally {
+            MinecraftForge.EVENT_BUS.unregister(sample);
+        }
+        return sample.amount;
     }
 
     private static ItemStack tool(String id, Material... materials) {
