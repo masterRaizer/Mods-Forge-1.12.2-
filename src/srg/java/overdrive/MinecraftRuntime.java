@@ -43,6 +43,14 @@ public final class MinecraftRuntime {
             && world.func_175723_af().func_177746_a(pos);
     }
 
+    public static boolean emptySection(Chunk chunk, int y) {
+        if (y < 0 || y >> 4 >= chunk.func_76587_i().length) {
+            return true;
+        }
+        net.minecraft.world.chunk.storage.ExtendedBlockStorage section = chunk.func_76587_i()[y >> 4];
+        return section == Chunk.field_186036_a || section.func_76663_a();
+    }
+
     public static boolean activeChunk(Chunk chunk) {
         // Calling getLoadedChunk cancels a pending unload. Check the original chunk without touching the provider.
         return chunk.func_177410_o() && !chunk.field_189550_d;

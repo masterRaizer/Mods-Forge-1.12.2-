@@ -38,6 +38,12 @@ public final class AreaMining {
     static int candidatesPerTick;
     static int candidatesPerPlayer;
     static int nanosPerTick;
+    // Air, out-of-range and empty-section positions cost a fraction of a harvest. They get a separate, larger budget
+    // so that sparse areas (the Nether, caves, the sky above a wall) do not stall the queue.
+    private static final int SCANS_PER_HARVEST = 64;
+    private static final int SKIPPED = 1;
+    private static final int HARVESTED = 2;
+    private static final int DONE = 0;
 
     private AreaMining() {}
 
@@ -139,9 +145,10 @@ public final class AreaMining {
         }
         long start = System.nanoTime();
         int remaining = candidatesPerTick;
+        long scans = (long) candidatesPerTick * SCANS_PER_HARVEST;
         // A harvest event can synchronously switch dimensions, log out a player, or clear a queue.
         for (EntityPlayerMP player : new ArrayList<>(QUEUES.keySet())) {
-            if (remaining <= 0 || System.nanoTime() - start >= nanosPerTick) {
+            if (remaining <= 0 || scans <= 0 || System.nanoTime() - start >= nanosPerTick) {
                 break;
             }
             ArrayDeque<Job> jobs = QUEUES.get(player);
@@ -150,14 +157,26 @@ public final class AreaMining {
             }
 
             Job job = jobs.getFirst();
-            int attempt = Math.min(remaining, candidatesPerPlayer);
-            while (attempt-- > 0 && System.nanoTime() - start < nanosPerTick) {
-                remaining--;
-                boolean more = job.next(player);
+            int harvests = Math.min(remaining, candidatesPerPlayer);
+            long playerScans = Math.min(scans, (long) candidatesPerPlayer * SCANS_PER_HARVEST);
+            boolean checkClock = true;
+            while (harvests > 0 && playerScans > 0) {
+                // Read the clock after every harvest and every 16 cheap skips. Skips cost less than the clock read.
+                if ((checkClock || (playerScans & 15) == 0) && System.nanoTime() - start >= nanosPerTick) {
+                    break;
+                }
+                playerScans--;
+                scans--;
+                int result = job.next(player);
+                checkClock = result == HARVESTED;
+                if (checkClock) {
+                    harvests--;
+                    remaining--;
+                }
                 if (jobs.peekFirst() != job || QUEUES.get(player) != jobs) {
                     break;
                 }
-                if (!more) {
+                if (result == DONE) {
                     jobs.removeFirst();
                     break;
                 }
@@ -247,33 +266,33 @@ public final class AreaMining {
             regions.addAll(footprint);
         }
 
-        boolean next(EntityPlayerMP player) {
+        int next(EntityPlayerMP player) {
             if (!MinecraftRuntime.canContinue(player, world, stack) || ToolHelper.isBroken(stack)) {
-                return false;
+                return DONE;
             }
             if (!checkedOrigin) {
                 checkedOrigin = true;
                 if (!MinecraftRuntime.inLoadedChunk(world, origin) || MinecraftRuntime.state(world, origin) == reference) {
-                    return false;
+                    return DONE;
                 }
             }
             Region region = regions.peek();
             if (region == null) {
-                return false;
+                return DONE;
             }
             Chunk original = region.chunk.get();
             if (original == null || !MinecraftRuntime.activeChunk(original)) {
                 regions.remove();
-                return true;
+                return SKIPPED;
             }
 
-            BlockPos pos = region.next();
+            BlockPos pos = region.next(original);
             if (pos == null) {
                 regions.remove();
             } else if (withinDistance(pos) && !origin.equals(pos) && MinecraftRuntime.inLoadedChunk(world, pos)) {
-                mine(player, pos);
+                return mine(player, pos) ? HARVESTED : SKIPPED;
             }
-            return true;
+            return SKIPPED;
         }
 
         private boolean withinDistance(BlockPos pos) {
@@ -282,19 +301,20 @@ public final class AreaMining {
                 + Math.abs(MinecraftRuntime.z(pos) - MinecraftRuntime.z(origin)) <= distance;
         }
 
-        private void mine(EntityPlayerMP player, BlockPos pos) {
-            if (!MinecraftRuntime.mayMine(world, player, pos)) {
-                return;
-            }
+        /** Returns true when the position cost a real harvest attempt. */
+        private boolean mine(EntityPlayerMP player, BlockPos pos) {
             IBlockState target = MinecraftRuntime.state(world, pos);
-            if (MinecraftRuntime.block(target).isAir(target, world, pos) || !ToolHelper.isToolEffective2(stack, target)
+            if (MinecraftRuntime.block(target).isAir(target, world, pos)) {
+                return false;
+            }
+            if (!MinecraftRuntime.mayMine(world, player, pos) || !ToolHelper.isToolEffective2(stack, target)
                 || !ForgeHooks.canHarvestBlock(MinecraftRuntime.block(target), player, world, pos)) {
-                return;
+                return false;
             }
 
             float strength = ForgeHooks.blockStrength(target, player, world, pos);
             if (strength <= 0 || referenceStrength / strength > 10f) {
-                return;
+                return false;
             }
 
             HARVESTING.set(true);
@@ -307,6 +327,7 @@ public final class AreaMining {
             } finally {
                 HARVESTING.remove();
             }
+            return true;
         }
     }
 
@@ -344,7 +365,11 @@ public final class AreaMining {
             this.z = minZ;
         }
 
-        BlockPos next() {
+        BlockPos next(Chunk chunk) {
+            // Skip whole layers of a 16-block section that holds no blocks at all. Each check reads one array slot.
+            while (y <= maxY && x == minX && z == minZ && MinecraftRuntime.emptySection(chunk, y)) {
+                nextLayer();
+            }
             if (y > maxY) {
                 return null;
             }
@@ -352,18 +377,23 @@ public final class AreaMining {
             if (++x > maxX) {
                 x = minX;
                 if (++z > maxZ) {
-                    z = minZ;
-                    if (nextUp <= maxY && (ascending || nextDown < minY)) {
-                        y = nextUp++;
-                    } else if (nextDown >= minY) {
-                        y = nextDown--;
-                    } else {
-                        y = maxY + 1;
-                    }
-                    ascending = !ascending;
+                    nextLayer();
                 }
             }
             return pos;
+        }
+
+        private void nextLayer() {
+            x = minX;
+            z = minZ;
+            if (nextUp <= maxY && (ascending || nextDown < minY)) {
+                y = nextUp++;
+            } else if (nextDown >= minY) {
+                y = nextDown--;
+            } else {
+                y = maxY + 1;
+            }
+            ascending = !ascending;
         }
     }
 }

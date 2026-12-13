@@ -90,6 +90,9 @@ public class Checks {
             startNetherProbe(expandedHammer);
         }
         CraftingProbe.verify();
+        if (Boolean.getBoolean("tinkersoverdrive.areaProbe")) {
+            AreaThroughputProbe.start();
+        }
         System.out.println("OVERDRIVE_CORE_CHECKS_OK");
     }
 
