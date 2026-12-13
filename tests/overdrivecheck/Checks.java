@@ -56,6 +56,19 @@ public class Checks {
         if (!TinkerUtil.hasTrait(TagUtil.getTagSafe(result), "autosmelt")) {
             throw new IllegalStateException("Autosmelt missing from the resulting pickaxe");
         }
+        if (Boolean.getBoolean("tinkersoverdrive.expectFreeSlots")) {
+            // Default configuration: upgrades cost no free modifier slots.
+            if (ToolHelper.getFreeModifiers(result) != ToolHelper.getFreeModifiers(pick)) {
+                throw new IllegalStateException("Free-slot mode still consumed a slot");
+            }
+            ItemStack filled = result;
+            for (int i = 0; i < 20; i++) {
+                filled = ToolBuilder.tryModifyTool(ingredients("redstone", 64), filled, true);
+            }
+            System.out.println("OVERDRIVE_FREE_SLOTS_OK crystal and 20 haste upgrades kept " + ToolHelper.getFreeModifiers(filled)
+                + " free slots");
+            return;
+        }
         if (ToolHelper.getFreeModifiers(result) != ToolHelper.getFreeModifiers(pick) - 1) {
             throw new IllegalStateException("Crystal did not consume exactly one slot");
         }
@@ -680,6 +693,13 @@ public class Checks {
 
     private int levelOf(ItemStack tool, String id) {
         return slimeknights.tconstruct.library.modifiers.ModifierNBT.readTag(TinkerUtil.getModifierTag(tool, id)).level;
+    }
+
+    private static NonNullList<ItemStack> ingredients(String id, int count) throws Exception {
+        @SuppressWarnings("unchecked")
+        NonNullList<ItemStack> list = (NonNullList<ItemStack>) NonNullList.class.getMethod("func_191196_a").invoke(null);
+        list.add(new ItemStack(ForgeRegistries.ITEMS.getValue(new ResourceLocation("minecraft", id)), count));
+        return list;
     }
 
     private void setExpanderLevel(ItemStack tool, String id, int level) throws Exception {

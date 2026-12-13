@@ -13,7 +13,7 @@ $log4j = Join-Path $Server 'libraries/org/apache/logging/log4j/log4j-api/2.15.0/
 $build = Join-Path $PSScriptRoot 'build'
 $classes = Join-Path $build ([Guid]::NewGuid().ToString('N'))
 $sources = @(Get-ChildItem (Join-Path $PSScriptRoot 'src/main/java') -Recurse -Filter '*.java' | ForEach-Object FullName)
-$jar = Join-Path $build 'tinkersoverdrive-0.1.0-dev.jar'
+$jar = Join-Path $build 'tinkersoverdrive-0.2.0.jar'
 
 $tconstruct = Join-Path $Server 'mods/TConstruct-1.12.2-2.13.0.183.jar'
 $mantle = Join-Path $Server 'mods/Mantle-1.12-1.3.3.55.jar'
