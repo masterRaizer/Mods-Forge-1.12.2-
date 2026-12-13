@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "type": "tconstruct:is_pulse_loaded",
+      "pulse_name": "TinkerTools"
+    },
+    {
+      "type": "tconstruct:is_pulse_loaded",
+      "pulse_name": "TinkerSmeltery"
+    }
+  ],
+  "type": "forge:ore_shaped",
+  "pattern": [" P ", "PLP", " P "],
+  "key": {
+    "P": { "type": "forge:ore_dict", "ore": "plankWood" },
+    "L": { "item": "minecraft:lava_bucket" }
+  },
+  "result": { "item": "tconstruct:firewood", "data": 0 }
+}

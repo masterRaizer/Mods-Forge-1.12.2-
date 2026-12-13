@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "overdrive.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["ExtraBlockPrediction", "HasteRebuild", "SharpnessRebuild", "SharpnessDamage", "QueueExtraBlocks", "ExpandedSelection", "LuckAspect", "LuckEnchantmentStorage", "MendingMossCapacity", "TinkersStationRecipeChoice", "BlastingProbability", "ToolGemDurability", "FreeModifierSlots"],
+  "injectors": {"defaultRequire": 1}
+}
+
+
+
+
+
+
+
+

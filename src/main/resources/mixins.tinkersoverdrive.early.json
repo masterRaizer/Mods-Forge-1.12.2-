@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "overdrive.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["DiggingConfirmation", "ForgeBreakPrediction", "EarlyEnchantmentLevel", "PacedBlockLoot", "AttackCooldown", "ExperienceHarvestContext", "CraftingMatrixChoice", "CraftingManagerChoice"],
+  "injectors": {"defaultRequire": 1}
+}
+
+
+
+
+

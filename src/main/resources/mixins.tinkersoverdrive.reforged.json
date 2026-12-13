@@ -1,0 +1,2 @@
+{"required":true,"minVersion":"0.8","package":"overdrive.mixin","compatibilityLevel":"JAVA_8","mixins":["ReforgedGemDurability"],"injectors":{"defaultRequire":1}}
+
