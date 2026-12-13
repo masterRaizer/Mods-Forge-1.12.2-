@@ -103,6 +103,9 @@ public class Checks {
             startNetherProbe(expandedHammer);
         }
         CraftingProbe.verify();
+        if (Boolean.getBoolean("tinkersoverdrive.virtualClientProbe")) {
+            VirtualClientProbe.start();
+        }
         if (Boolean.getBoolean("tinkersoverdrive.areaProbe")) {
             AreaThroughputProbe.start();
         }
@@ -384,7 +387,7 @@ public class Checks {
             slimeknights.tconstruct.library.modifiers.ModifierNBT.IntegerNBT data =
                 new slimeknights.tconstruct.library.modifiers.ModifierNBT.IntegerNBT(luck, 60, 0);
             data.level = level;
-            data.current = level == 1 ? 60 : 360 + (level - 3) * 180;
+            data.current = luckCost(level);
             data.max = data.current;
             data.write(modifierTag);
             net.minecraft.nbt.NBTTagCompound root = TagUtil.getTagSafe(pick);
@@ -397,6 +400,7 @@ public class Checks {
             }
         }
         System.out.println("OVERDRIVE_LUCK_OK Forge EnchantmentHelper Fortune at 1, 100, 1000, 10000, 100000");
+        checkLuckWithLapisBlocks(tool, fortune, getLevel);
     }
 
     private void checkMaterialScaling(ItemStack pick, NonNullList<ItemStack> ingredients) throws Exception {
@@ -634,7 +638,7 @@ public class Checks {
         slimeknights.tconstruct.library.modifiers.ModifierNBT.IntegerNBT data =
             new slimeknights.tconstruct.library.modifiers.ModifierNBT.IntegerNBT(luck, 60, 0);
         data.level = level;
-        data.current = level == 1 ? 60 : 360 + (level - 3) * 180;
+        data.current = luckCost(level);
         data.max = data.current;
         data.write(tag);
         net.minecraft.nbt.NBTTagCompound root = TagUtil.getTagSafe(tool);
@@ -700,6 +704,64 @@ public class Checks {
         NonNullList<ItemStack> list = (NonNullList<ItemStack>) NonNullList.class.getMethod("func_191196_a").invoke(null);
         list.add(new ItemStack(ForgeRegistries.ITEMS.getValue(new ResourceLocation("minecraft", id)), count));
         return list;
+    }
+
+    private static int luckCost(int level) throws Exception {
+        return (Integer) Class.forName("overdrive.ExtendedLuck").getMethod("ingredientLimit", int.class).invoke(null, level);
+    }
+
+    // Applies real lapis blocks in stacks of 64, the way a player fills the Tool Forge, and checks that every
+    // block counts as 9 lapis and that the tier follows the extended price table.
+    private void checkLuckWithLapisBlocks(TinkersItem tool, net.minecraft.enchantment.Enchantment fortune,
+                                          java.lang.reflect.Method getLevel) throws Exception {
+        ItemStack pick = tool.buildItem(Arrays.asList(TinkerMaterials.iron, TinkerMaterials.wood, TinkerMaterials.stone));
+        net.minecraft.item.Item block = ForgeRegistries.ITEMS.getValue(new ResourceLocation("minecraft", "lapis_block"));
+        java.lang.reflect.Method count = ItemStack.class.getMethod("func_190916_E");
+        java.lang.reflect.Method tierOf = Class.forName("overdrive.ExtendedLuck").getMethod("completedTier", int.class);
+        int blocks = 0;
+        int crafts = 0;
+        while (crafts < 400) {
+            @SuppressWarnings("unchecked")
+            NonNullList<ItemStack> input = (NonNullList<ItemStack>) NonNullList.class.getMethod("func_191196_a").invoke(null);
+            for (int slot = 0; slot < 4; slot++) {
+                input.add(new ItemStack(block, 64));
+            }
+            ItemStack next = ToolBuilder.tryModifyTool(input, pick, true);
+            if (next == null) {
+                break;
+            }
+            int left = 0;
+            for (ItemStack stack : input) {
+                left += (Integer) count.invoke(stack);
+            }
+            blocks += 256 - left;
+            pick = next;
+            crafts++;
+            int level = slimeknights.tconstruct.library.modifiers.ModifierNBT.readTag(
+                TinkerUtil.getModifierTag(pick, "luck")).level;
+            int expected = (Integer) tierOf.invoke(null, blocks * 9);
+            if (crafts <= 6 || Boolean.getBoolean("tinkersoverdrive.luckTrace")) {
+                slimeknights.tconstruct.library.modifiers.ModifierNBT.IntegerNBT trace = slimeknights.tconstruct.library.modifiers.ModifierNBT
+                    .readInteger(TinkerUtil.getModifierTag(pick, "luck"));
+                System.out.println("OVERDRIVE_LUCK_TRACE craft=" + crafts + " blocks=" + blocks + " nbtLevel=" + trace.level
+                    + " current=" + trace.current + " max=" + trace.max + " fortune=" + getLevel.invoke(null, fortune, pick)
+                    + " free=" + slimeknights.tconstruct.library.utils.ToolHelper.getFreeModifiers(pick));
+            }
+            // Fortune counts completed tiers; the NBT level is the tier in progress.
+            if (!Integer.valueOf(expected).equals(getLevel.invoke(null, fortune, pick))) {
+                throw new IllegalStateException("Lapis blocks gave level " + level + ", expected Fortune " + expected
+                    + " for " + blocks + " blocks, Fortune " + getLevel.invoke(null, fortune, pick));
+            }
+            if ((Integer) getLevel.invoke(null, fortune, pick) >= 1000) {
+                break;
+            }
+        }
+        int level = slimeknights.tconstruct.library.modifiers.ModifierNBT.readTag(TinkerUtil.getModifierTag(pick, "luck")).level;
+        if ((Integer) getLevel.invoke(null, fortune, pick) < 1000) {
+            throw new IllegalStateException("Lapis blocks stopped at Luck " + level + " after " + crafts + " crafts");
+        }
+        System.out.println("OVERDRIVE_LUCK_BLOCKS_OK Luck " + level + " from " + blocks + " lapis blocks in " + crafts
+            + " Tool Forge crafts of 4 stacks; Fortune " + getLevel.invoke(null, fortune, pick));
     }
 
     private void setExpanderLevel(ItemStack tool, String id, int level) throws Exception {
