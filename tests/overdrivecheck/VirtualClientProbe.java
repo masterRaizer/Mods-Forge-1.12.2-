@@ -193,6 +193,15 @@ public final class VirtualClientProbe {
         IBlockState rock = Blocks.field_150424_aL.func_176223_P();
         IBlockState air = Blocks.field_150350_a.func_176223_P();
         // A solid netherrack slab around the lane, open only at the start.
+        // Obsidian shell first, so Nether lava around the test area cannot reach the lane.
+        IBlockState shell = Blocks.field_150343_Z.func_176223_P();
+        for (int bx = -1; bx <= END_X + 5; bx++) {
+            for (int by = Y - 2; by <= Y + 4; by++) {
+                for (int bz = z - 4; bz <= z + 4; bz++) {
+                    world.func_180501_a(new BlockPos(bx, by, bz), shell, 2);
+                }
+            }
+        }
         for (int bx = 0; bx <= END_X + 3; bx++) {
             for (int by = Y - 1; by <= Y + 3; by++) {
                 for (int bz = z - 3; bz <= z + 3; bz++) {
@@ -278,7 +287,8 @@ public final class VirtualClientProbe {
         for (int bx = feet + 1; bx <= Math.min(END_X, feet + 3); bx++) {
             for (int by = Y + 1; by >= Y; by--) {
                 BlockPos pos = new BlockPos(bx, by, z);
-                if (!pos.equals(protectedPos) && client.get(pos).func_185904_a() != net.minecraft.block.material.Material.field_151579_a) {
+                // Liquids from the surrounding Nether can flow into the tunnel; a pickaxe cannot mine them.
+                if (!pos.equals(protectedPos) && !isAir(client.get(pos)) && !client.get(pos).func_185904_a().func_76224_d()) {
                     return pos;
                 }
             }
@@ -330,8 +340,8 @@ public final class VirtualClientProbe {
         // The client walks into space it sees as free. The server snaps it back if that space is solid there.
         BlockPos feet = new BlockPos((int) Math.floor(x) + 1, Y, z);
         BlockPos head = feet.func_177984_a();
-        if (feet.func_177958_n() <= END_X && isAir(client.get(feet)) && isAir(client.get(head))) {
-            if (!isAir(world.func_180495_p(feet)) || !isAir(world.func_180495_p(head))) {
+        if (feet.func_177958_n() <= END_X && passable(client.get(feet)) && passable(client.get(head))) {
+            if (!passable(world.func_180495_p(feet)) || !passable(world.func_180495_p(head))) {
                 rubberBands++;
             } else {
                 x += 1;
@@ -339,6 +349,16 @@ public final class VirtualClientProbe {
         }
 
         ticks++;
+        if (ticks == 300) {
+            BlockPos stuck = nextTarget();
+            if (stuck != null) {
+                IBlockState s = world.func_180495_p(stuck);
+                System.out.println("OVERDRIVE_VIRTUAL_CLIENT_STUCK at " + stuck + " state=" + s + " strength="
+                    + s.func_185903_a(player, world, stuck) + " mayMine=" + world.func_175660_a(player, stuck)
+                    + " ground=" + player.field_70122_E + " held=" + player.func_184614_ca() + " pos=" + player.func_180425_c()
+                    + " dist=" + player.func_174818_b(stuck));
+            }
+        }
         boolean done = Math.floor(x) >= END_X - 1 || ticks > 400;
         if (done) {
             settle++;
@@ -373,6 +393,10 @@ public final class VirtualClientProbe {
         if (client.containsKey(pos)) {
             client.put(pos, state);
         }
+    }
+
+    private static boolean passable(IBlockState state) {
+        return isAir(state) || state.func_185904_a().func_76224_d();
     }
 
     private static boolean isAir(IBlockState state) {
