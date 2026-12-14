@@ -90,6 +90,7 @@ public final class VirtualClientProbe {
     private int worstGhosts;
     private int ghostTicks;
     private BlockPos protectedPos;
+    private float phaseSpeed;
     private int denied;
 
     private static final class Capture extends NetHandlerPlayServer {
@@ -253,6 +254,7 @@ public final class VirtualClientProbe {
         if (phase >= TOOLS) {
             calibrateAirbornePenalty(tool);
         }
+        phaseSpeed = TagUtil.getToolTag(tool).func_74760_g("MiningSpeed");
         // Join the chunk map like a logged-in player, so the server streams chunks and block changes to us.
         world.func_184164_w().func_72695_c(player);
         world.func_184164_w().func_72683_a(player);
@@ -286,6 +288,13 @@ public final class VirtualClientProbe {
             beginPhase();
         }
         player.field_70122_E = !airborneTick();
+        // Tool-levelling mods (Tinkers Tool Leveling in the full pack) rebuild the tool on level-up and drop the stats
+        // this probe wrote into NBT. Re-assert them every tick, the probe tests desync, not the tool's real stats.
+        NBTTagCompound held = TagUtil.getToolTag(player.func_184614_ca());
+        held.func_74776_a("MiningSpeed", phaseSpeed);
+        held.func_74768_a("HarvestLevel", 4);
+        held.func_74768_a("Durability", 1000000000);
+        held.func_74757_a("Broken", false);
         // A fast client clicks up to four blocks per tick, always the next block it still sees as solid.
         for (int click = 0; click < 4; click++) {
             BlockPos target = nextTarget();

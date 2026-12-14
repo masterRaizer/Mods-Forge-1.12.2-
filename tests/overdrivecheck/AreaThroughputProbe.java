@@ -48,6 +48,7 @@ public final class AreaThroughputProbe {
     private final WorldServer world;
     private int ticks;
     private int broken;
+    private int lastBreakTick;
     private long tickStart;
     private long totalNanos;
     private long worstNanos;
@@ -164,6 +165,7 @@ public final class AreaThroughputProbe {
     public void count(BlockEvent.BreakEvent event) {
         if (event.getPlayer() == miner) {
             broken++;
+            lastBreakTick = ticks + 1;
         }
     }
 
@@ -206,9 +208,9 @@ public final class AreaThroughputProbe {
                 + " obsidian and ore blocks next to the stone it mined");
         }
         System.out.printf("OVERDRIVE_AREA_THROUGHPUT_OK ticks=%d broken=%d perTick=%.1f avgTickMs=%.2f worstTickMs=%.2f "
-                + "speed=%s hardLeft=%d/%d%n",
+                + "speed=%s hardLeft=%d/%d lastBreakTick=%d%n",
             ticks, broken, broken / (double) ticks, totalNanos / 1e6 / ticks, worstNanos / 1e6,
-            SPEED == null ? "iron" : SPEED, plugs, HARD.size());
+            SPEED == null ? "iron" : SPEED, plugs, HARD.size(), lastBreakTick);
     }
 
     private static Block block(String id) {
