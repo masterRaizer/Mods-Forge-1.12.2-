@@ -26,7 +26,7 @@ import net.minecraftforge.fml.common.event.FMLLoadCompleteEvent;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import org.apache.logging.log4j.Logger;
 
-@Mod(modid = "tinkersoverdrive", name = "Tinkers Overdrive", version = "0.2.0",
+@Mod(modid = "tinkersoverdrive", name = "Tinkers Overdrive", version = "0.2.1",
      acceptedMinecraftVersions = "[1.12.2]", dependencies = "required-after:mixinbooter;required-after:tconstruct;required-after:tinkersaddons")
 public final class TinkersOverdrive {
     private static final String PREFIX = "[TinkersOverdrive] ";
