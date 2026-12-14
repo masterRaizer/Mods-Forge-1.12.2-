@@ -38,6 +38,11 @@ import slimeknights.tconstruct.tools.TinkerMaterials;
  */
 public final class AreaThroughputProbe {
     private static final int TICKS = Integer.getInteger("tinkersoverdrive.areaProbeTicks", 200);
+    // Tool mining speed; unset keeps the iron hammer's own speed. A high value models a hammer full of redstone.
+    private static final String SPEED = System.getProperty("tinkersoverdrive.areaProbeSpeed");
+    // Negative control with areaMineHarderBlocks=false: report the plugs instead of failing on them.
+    private static final boolean ALLOW_PLUGS = Boolean.getBoolean("tinkersoverdrive.areaProbeAllowPlugs");
+    private static final java.util.List<BlockPos> HARD = new java.util.ArrayList<>();
 
     private final FakePlayer miner;
     private final WorldServer world;
@@ -79,6 +84,18 @@ public final class AreaThroughputProbe {
             set.invoke(world, new BlockPos(x, y + dy, z - 1), air, 3);
         }
         set.invoke(world, origin, stone, 3);
+        // Obsidian and ores far harder than the clicked stone, inside the struck plane (z - 2) right below the origin.
+        Object obsidian = defaultState.invoke(block("obsidian"));
+        Object diamond = defaultState.invoke(block("diamond_ore"));
+        Object quartz = defaultState.invoke(block("quartz_ore"));
+        HARD.clear();
+        for (int dx = -6; dx <= 6; dx += 2) {
+            for (int dy = 1; dy <= 3; dy++) {
+                BlockPos pos = new BlockPos(x + dx, y - dy, z - 2);
+                set.invoke(world, pos, dy == 1 ? obsidian : dy == 2 ? diamond : quartz, 3);
+                HARD.add(pos);
+            }
+        }
 
         FakePlayer miner = FakePlayerFactory.get(world, new GameProfile(
             UUID.fromString("0c5a3a1e-6f6a-4c4e-9a2b-5d1f3c7e8a90"), "[AreaThroughput]"));
@@ -119,6 +136,11 @@ public final class AreaThroughputProbe {
         // The probe measures throughput, not durability. Keep the iron hammer from breaking mid-run.
         NBTTagCompound stats = TagUtil.getToolTag(tool);
         stats.getClass().getMethod("func_74768_a", String.class, int.class).invoke(stats, "Durability", 1000000000);
+        // Obsidian needs harvest level 3: the plug test is about hardness, not about an iron head's level.
+        stats.getClass().getMethod("func_74768_a", String.class, int.class).invoke(stats, "HarvestLevel", 4);
+        if (SPEED != null) {
+            stats.getClass().getMethod("func_74776_a", String.class, float.class).invoke(stats, "MiningSpeed", Float.parseFloat(SPEED));
+        }
         return tool;
     }
 
@@ -167,8 +189,26 @@ public final class AreaThroughputProbe {
         if (broken == 0) {
             throw new IllegalStateException("The 100000 x 100000 hammer queue broke nothing in " + ticks + " ticks");
         }
-        System.out.printf("OVERDRIVE_AREA_THROUGHPUT_OK ticks=%d broken=%d perTick=%.1f avgTickMs=%.2f worstTickMs=%.2f%n",
-            ticks, broken, broken / (double) ticks, totalNanos / 1e6 / ticks, worstNanos / 1e6);
+        int plugs = 0;
+        Method get = World.class.getMethod("func_180495_p", BlockPos.class);
+        Method material = IBlockState.class.getMethod("func_185904_a");
+        Object airMaterial = net.minecraft.block.material.Material.class.getField("field_151579_a").get(null);
+        for (BlockPos pos : HARD) {
+            Object found = material.invoke(get.invoke(world, pos));
+            // Water from a nearby lake may flow into the mined hole; only solid blocks are plugs.
+            if (found != airMaterial && !(Boolean) net.minecraft.block.material.Material.class.getMethod("func_76224_d").invoke(found)) {
+                plugs++;
+                System.out.println("OVERDRIVE_AREA_PLUG " + pos + " " + get.invoke(world, pos));
+            }
+        }
+        if (plugs > 0 && !ALLOW_PLUGS) {
+            throw new IllegalStateException("The area queue left " + plugs + " of " + HARD.size()
+                + " obsidian and ore blocks next to the stone it mined");
+        }
+        System.out.printf("OVERDRIVE_AREA_THROUGHPUT_OK ticks=%d broken=%d perTick=%.1f avgTickMs=%.2f worstTickMs=%.2f "
+                + "speed=%s hardLeft=%d/%d%n",
+            ticks, broken, broken / (double) ticks, totalNanos / 1e6 / ticks, worstNanos / 1e6,
+            SPEED == null ? "iron" : SPEED, plugs, HARD.size());
     }
 
     private static Block block(String id) {
