@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        maven {
+            name = 'GTNH Maven (RetroFuturaGradle)'
+            url = 'https://nexus.gtnewhorizons.com/repository/public/'
+        }
+        maven {
+            name = 'Forge Maven'
+            url = 'https://maven.minecraftforge.net/'
+        }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'boombox'

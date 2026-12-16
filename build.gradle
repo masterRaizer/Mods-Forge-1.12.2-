@@ -1,0 +1,78 @@
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '1.4.9'
+}
+
+version = project.mod_version
+group = project.mod_group
+base {
+    archivesName = project.mod_id
+}
+
+java {
+    // JDK 8 is installed on the build host (apt openjdk-8-jdk-headless).
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(8)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('compileJava', JavaCompile).configure {
+    options.compilerArgs += ['-Xlint:deprecation', '-Xlint:unchecked', '-Werror']
+}
+
+minecraft {
+    mcVersion = project.minecraft_version
+    mcpMappingChannel = project.mappings_channel
+    mcpMappingVersion = project.mappings_version
+    username = 'Developer'
+}
+
+repositories {
+    // lzma:lzma:0.0.1 (a Minecraft library) is only on repo.spongepowered.org; offline copy in ~/.m2
+    mavenLocal {
+        content { includeGroup 'lzma' }
+    }
+    maven { url = 'https://repo1.maven.org/maven2/' }
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}
+
+processResources {
+    def props = [
+            'mod_id'     : project.mod_id,
+            'mod_name'   : project.mod_name,
+            'mod_version': project.mod_version,
+            'mc_version' : project.minecraft_version
+    ]
+    inputs.properties(props)
+    filesMatching('mcmod.info') {
+        expand(props)
+    }
+}
+
+jar {
+    // development-only scripted client check (kept only for -Pautotest runs)
+    if (!project.hasProperty('autotest')) exclude 'com/boombox/client/gui/DevAutotest*'
+    manifest {
+        attributes(
+                'Implementation-Title': project.mod_name,
+                'Implementation-Version': project.mod_version
+        )
+    }
+}
+
+// ./gradlew runClient -Pautotest -PautotestServer=127.0.0.1:25599  -> scripted client check against a running server
+if (project.hasProperty('autotest')) {
+    tasks.named('runClient', JavaExec).configure {
+        jvmArgs '-Dboombox.autotest=1'
+        def target = (project.findProperty('autotestServer') ?: '127.0.0.1:25565').toString().split(':')
+        args '--server', target[0], '--port', target[1], '--width', '1600', '--height', '900'
+    }
+}

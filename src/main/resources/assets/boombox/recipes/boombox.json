@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "INI",
+    "PRP"
+  ],
+  "key": {
+    "P": { "type": "forge:ore_dict", "ore": "plankWood" },
+    "I": { "type": "forge:ore_dict", "ore": "ingotIron" },
+    "N": { "item": "minecraft:noteblock" },
+    "R": { "type": "forge:ore_dict", "ore": "dustRedstone" }
+  },
+  "result": { "item": "boombox:boombox" }
+}
