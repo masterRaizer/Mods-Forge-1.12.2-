@@ -910,11 +910,7 @@ public class GuiPlayer extends GuiScreen {
             dragTo();
         }
         int wheel = Mouse.getEventDWheel();
-        if (wheel != 0 && menu == null && dialogTitle == null) {
-            float step = wheel > 0 ? -ROW_H * 3 : ROW_H * 3;
-            if (mx < SIDE_W) sideScroll += step;
-            else scroll = Math.max(0, Math.min(maxScroll(), scroll + step));
-        }
+        if (wheel != 0 && menu == null && dialogTitle == null) devWheel(wheel, mx < SIDE_W);
     }
 
     private void press(int button) {
@@ -1443,6 +1439,25 @@ public class GuiPlayer extends GuiScreen {
 
     void devCtl(String op, NBTTagCompound t) {
         ctl(op, t);
+    }
+
+    /** Mouse wheel: used by the real input handler and by the dev autotest. */
+    void devWheel(int wheel, boolean sidebar) {
+        float step = wheel > 0 ? -ROW_H * 3 : ROW_H * 3;
+        if (sidebar) sideScroll += step;
+        else scroll = Math.max(0, Math.min(maxScroll(), scroll + step));
+    }
+
+    float devScroll() {
+        return scroll;
+    }
+
+    int devMaxScroll() {
+        return maxScroll();
+    }
+
+    int devFirstVisible() {
+        return (int) (scroll / ROW_H);
     }
 
     int devRows() {

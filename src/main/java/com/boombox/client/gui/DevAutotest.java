@@ -272,6 +272,35 @@ public class DevAutotest {
                 wait = 20;
                 break;
             }
+            case 20:
+                mc.displayGuiScreen(null);
+                openGui();
+                wait = 40;
+                break;
+            case 21: {
+                log("home rows " + gui.devRows() + ", max scroll " + gui.devMaxScroll());
+                check(gui.devRows() > 40 && gui.devMaxScroll() > 0, "long list (" + gui.devRows() + " tracks) can scroll");
+                for (int i = 0; i < 4; i++) gui.devWheel(-120, false);
+                wait = 10;
+                break;
+            }
+            case 22:
+                check(gui.devScroll() > 0 && gui.devFirstVisible() >= 10, "mouse wheel scrolls the list down (first visible row " + gui.devFirstVisible() + ")");
+                shot("11-scrolled");
+                for (int i = 0; i < 100; i++) gui.devWheel(-120, false);
+                wait = 10;
+                break;
+            case 23:
+                check(gui.devScroll() == gui.devMaxScroll(), "scroll stops at the last track");
+                shot("12-scrolled-end");
+                for (int i = 0; i < 100; i++) gui.devWheel(120, false);
+                wait = 10;
+                break;
+            case 24:
+                check(gui.devScroll() == 0, "scrolling up returns to the top");
+                mc.displayGuiScreen(null);
+                wait = 10;
+                break;
             default:
                 finish();
         }
