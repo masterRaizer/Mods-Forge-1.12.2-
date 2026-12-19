@@ -23,6 +23,10 @@ public final class MinecraftRuntime {
             && player.func_184614_ca() == tool;
     }
 
+    public static boolean onGround(net.minecraft.entity.Entity entity) {
+        return entity.field_70122_E;
+    }
+
     public static boolean isMainHand(EntityPlayerMP player, ItemStack tool) {
         return player.func_184614_ca() == tool;
     }

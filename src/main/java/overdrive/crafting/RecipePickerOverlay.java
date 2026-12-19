@@ -9,7 +9,9 @@ import net.minecraft.inventory.Container;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.client.event.GuiScreenEvent;
+import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.ModContainer;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.relauncher.Side;
@@ -19,10 +21,13 @@ import slimeknights.mantle.client.gui.GuiMultiModule;
 
 @Mod.EventBusSubscriber(modid = "tinkersoverdrive", value = Side.CLIENT)
 public final class RecipePickerOverlay {
-    private static final int PANEL_WIDTH = 154;
+    // Compact icon grid next to the result slot: at most 6 x 3 cells of 18 px (114 x 60 px).
     private static final int BUTTON_SIZE = 16;
-    private static final int ROW_HEIGHT = 22;
-    private static final int HEADER_HEIGHT = 20;
+    private static final int CELL = 18;
+    private static final int PADDING = 3;
+    private static final int MAX_COLUMNS = 6;
+    private static final int MAX_ROWS = 3;
+    private static final int SCROLLBAR = 4;
     private static final String OLD_BUTTON = "assets.recipehandler.GuiEventHandler$CreativeButton";
 
     private static Model model;
@@ -54,60 +59,97 @@ public final class RecipePickerOverlay {
         try {
             int mouseX = event.getMouseX();
             int mouseY = event.getMouseY();
-            int color = layout.toggle.contains(mouseX, mouseY) ? 0xff627488 : 0xff394757;
+            int color = current.open ? 0xff4f6a85 : layout.toggle.contains(mouseX, mouseY) ? 0xff627488 : 0xff394757;
             framed(layout.toggle, color);
             String count = current.entries.size() > 99 ? "+" : Integer.toString(current.entries.size());
             ClientCraftingRuntime.text(count, layout.toggle.x + (count.length() == 1 ? 5 : 2), layout.toggle.y + 4, 0xffffff);
             if (current.open) {
-                drawList(current, layout, mouseX, mouseY);
+                drawGrid(current, layout, mouseX, mouseY);
             } else if (layout.toggle.contains(mouseX, mouseY)) {
-                String hint = ClientCraftingRuntime.local("tinkersoverdrive.recipe_picker.title");
-                int x = Math.max(2, Math.min(mouseX + 6, ClientCraftingRuntime.width(current.screen) - 122));
-                int y = Math.max(2, mouseY - 15);
-                framed(new Rect(x, y, 120, 14), 0xff202731);
-                ClientCraftingRuntime.text(ClientCraftingRuntime.trim(hint, 112), x + 4, y + 3, 0xf3f6fa);
+                tooltip(current.screen, mouseX, mouseY,
+                    ClientCraftingRuntime.local("tinkersoverdrive.recipe_picker.title"), null);
             }
         } finally {
             ClientCraftingRuntime.endOverlay();
         }
     }
 
-    private static void drawList(Model current, Layout layout, int mouseX, int mouseY) {
-        Rect panel = layout.panel;
-        framed(panel, 0xff202731);
-        String title = ClientCraftingRuntime.local("tinkersoverdrive.recipe_picker.title");
-        ClientCraftingRuntime.text(ClientCraftingRuntime.trim(title, 105), panel.x + 7, panel.y + 6, 0xf4f7fb);
-        if (current.entries.size() > layout.visible) {
-            String page = (current.offset + 1) + "/" + current.entries.size();
-            ClientCraftingRuntime.text(page, panel.x + PANEL_WIDTH - 32, panel.y + 6, 0xa9bbc9);
+    private static void drawGrid(Model current, Layout layout, int mouseX, int mouseY) {
+        framed(layout.panel, 0xff202731);
+        ResourceLocation selected = selectedRecipe(current);
+        RecipeChoices.Entry hovered = null;
+        int first = current.offset * layout.columns;
+        int last = Math.min(current.entries.size(), first + layout.columns * layout.rows);
+        for (int index = first; index < last; index++) {
+            RecipeChoices.Entry entry = current.entries.get(index);
+            Rect cell = layout.cell(index - first);
+            boolean hover = cell.contains(mouseX, mouseY);
+            boolean active = entry.recipe.equals(selected);
+            if (active) {
+                ClientCraftingRuntime.rect(cell.x, cell.y, cell.width, cell.height, 0xffa6d2fb);
+                ClientCraftingRuntime.rect(cell.x + 1, cell.y + 1, cell.width - 2, cell.height - 2, 0xff415569);
+            } else {
+                ClientCraftingRuntime.rect(cell.x, cell.y, cell.width, cell.height, hover ? 0xff53667b : 0xff313c49);
+            }
+            if (hover && active) {
+                ClientCraftingRuntime.rect(cell.x + 1, cell.y + 1, cell.width - 2, cell.height - 2, 0xff53667b);
+            }
+            ClientCraftingRuntime.item(entry.output, cell.x + 1, cell.y + 1);
+            if (hover) {
+                hovered = entry;
+            }
         }
+        if (layout.totalRows > layout.rows) {
+            int trackX = layout.panel.x + layout.panel.width - PADDING - SCROLLBAR + 1;
+            int trackY = layout.panel.y + PADDING;
+            int trackHeight = layout.rows * CELL;
+            int thumb = Math.max(6, trackHeight * layout.rows / layout.totalRows);
+            int thumbY = trackY + (trackHeight - thumb) * current.offset / (layout.totalRows - layout.rows);
+            ClientCraftingRuntime.rect(trackX, trackY, SCROLLBAR - 1, trackHeight, 0xff10151c);
+            ClientCraftingRuntime.rect(trackX, thumbY, SCROLLBAR - 1, thumb, 0xffa9bbc9);
+        }
+        if (hovered != null) {
+            tooltip(current.screen, mouseX, mouseY, ClientCraftingRuntime.name(hovered.output), source(hovered.recipe));
+        }
+    }
 
+    private static ResourceLocation selectedRecipe(Model current) {
         ResourceLocation active = ((RecipeChoiceAccess) current.grid.matrix).overdriveRecipeChoice();
         ItemStack existing = CraftingRuntime.output(current.grid.result);
-        ResourceLocation selectedRecipe = null;
+        ResourceLocation fallback = null;
         for (RecipeChoices.Entry entry : current.entries) {
-            if (entry.recipe.equals(active) && CraftingRuntime.equal(entry.output, existing)) {
-                selectedRecipe = active;
-                break;
-            }
-            if (selectedRecipe == null && CraftingRuntime.equal(entry.output, existing)) {
-                selectedRecipe = entry.recipe;
+            if (CraftingRuntime.equal(entry.output, existing)) {
+                if (entry.recipe.equals(active)) {
+                    return active;
+                }
+                if (fallback == null) {
+                    fallback = entry.recipe;
+                }
             }
         }
-        for (int i = 0; i < layout.visible; i++) {
-            RecipeChoices.Entry entry = current.entries.get(current.offset + i);
-            Rect row = layout.row(i);
-            boolean selected = entry.recipe.equals(selectedRecipe);
-            int color = row.contains(mouseX, mouseY) ? 0xff53667b : selected ? 0xff415569 : 0xff313c49;
-            ClientCraftingRuntime.rect(row.x, row.y, row.width, row.height, color);
-            if (selected) {
-                ClientCraftingRuntime.rect(row.x, row.y, 2, row.height, 0xffa6d2fb);
-            }
-            ClientCraftingRuntime.item(entry.output, row.x + 5, row.y + 2);
-            String item = ClientCraftingRuntime.trim(ClientCraftingRuntime.name(entry.output), row.width - 29);
-            ClientCraftingRuntime.text(item, row.x + 25, row.y + 2, 0xf3f6fa);
-            String id = ClientCraftingRuntime.trim(entry.recipe.toString(), row.width - 29);
-            ClientCraftingRuntime.text(id, row.x + 25, row.y + 11, 0xafc2d4);
+        return fallback;
+    }
+
+    private static String source(ResourceLocation recipe) {
+        String id = recipe.toString();
+        String namespace = id.indexOf(':') > 0 ? id.substring(0, id.indexOf(':')) : "minecraft";
+        ModContainer mod = Loader.instance().getIndexedModList().get(namespace);
+        return mod != null ? mod.getName() : namespace;
+    }
+
+    private static void tooltip(GuiScreen screen, int mouseX, int mouseY, String title, String detail) {
+        int width = ClientCraftingRuntime.textWidth(title);
+        if (detail != null) {
+            width = Math.max(width, ClientCraftingRuntime.textWidth(detail));
+        }
+        width = Math.min(width + 8, 180);
+        int height = detail == null ? 14 : 24;
+        int x = Math.max(2, Math.min(mouseX + 8, ClientCraftingRuntime.width(screen) - width - 2));
+        int y = Math.max(2, mouseY - height - 4);
+        framed(new Rect(x, y, width, height), 0xff202731);
+        ClientCraftingRuntime.text(ClientCraftingRuntime.trim(title, width - 8), x + 4, y + 3, 0xf3f6fa);
+        if (detail != null) {
+            ClientCraftingRuntime.text(ClientCraftingRuntime.trim(detail, width - 8), x + 4, y + 13, 0x8fa4b8);
         }
     }
 
@@ -123,7 +165,7 @@ public final class RecipePickerOverlay {
         int y = ClientCraftingRuntime.mouseY(current.screen, Mouse.getEventY());
         int wheel = Mouse.getEventDWheel();
         if (current.open && wheel != 0 && layout.panel.contains(x, y)) {
-            current.offset = Math.max(0, Math.min(current.entries.size() - layout.visible,
+            current.offset = Math.max(0, Math.min(layout.totalRows - layout.rows,
                 current.offset - Integer.signum(wheel)));
             event.setCanceled(true);
             return;
@@ -161,12 +203,16 @@ public final class RecipePickerOverlay {
             return false;
         }
 
-        int row = (y - layout.panel.y - HEADER_HEIGHT) / ROW_HEIGHT;
-        if (button == 0 && row >= 0 && row < layout.visible && layout.row(row).contains(x, y)) {
-            RecipeChoices.Entry entry = current.entries.get(current.offset + row);
-            current.pending = true;
-            RecipeChoiceNetwork.request(CraftingRuntime.windowId(current.container), entry.recipe);
-            current.open = false;
+        int first = current.offset * layout.columns;
+        int visible = Math.min(current.entries.size() - first, layout.columns * layout.rows);
+        for (int i = 0; i < visible; i++) {
+            if (button == 0 && layout.cell(i).contains(x, y)) {
+                RecipeChoices.Entry entry = current.entries.get(first + i);
+                current.pending = true;
+                RecipeChoiceNetwork.request(CraftingRuntime.windowId(current.container), entry.recipe);
+                current.open = false;
+                break;
+            }
         }
         return true;
     }
@@ -200,13 +246,32 @@ public final class RecipePickerOverlay {
         }
 
         if (model.ingredientsChanged()) {
-            model.entries = RecipeChoices.choices(model.grid.matrix, ClientCraftingRuntime.world());
+            model.entries = distinctOutputs(RecipeChoices.choices(model.grid.matrix, ClientCraftingRuntime.world()));
             model.offset = 0;
             if (model.entries.size() <= 1) {
                 model.open = false;
             }
         }
         return model;
+    }
+
+    // Recipes that use the same ingredients but give the same result are not a real choice: keep one of them,
+    // so the picker only appears when the same grid can craft different items.
+    static List<RecipeChoices.Entry> distinctOutputs(List<RecipeChoices.Entry> entries) {
+        List<RecipeChoices.Entry> distinct = new ArrayList<>(entries.size());
+        for (RecipeChoices.Entry entry : entries) {
+            boolean seen = false;
+            for (RecipeChoices.Entry kept : distinct) {
+                if (CraftingRuntime.equal(kept.output, entry.output)) {
+                    seen = true;
+                    break;
+                }
+            }
+            if (!seen) {
+                distinct.add(entry);
+            }
+        }
+        return distinct;
     }
 
     private static void framed(Rect rect, int fill) {
@@ -251,7 +316,9 @@ public final class RecipePickerOverlay {
         final Rect toggle;
         final Rect result;
         final Rect panel;
-        final int visible;
+        final int columns;
+        final int rows;
+        final int totalRows;
 
         Layout(Model model) {
             int left = model.screen.getGuiLeft();
@@ -268,15 +335,29 @@ public final class RecipePickerOverlay {
             int x = Math.max(2, Math.min(originX + 20, width - BUTTON_SIZE - 2));
             result = new Rect(originX - 1, originY - 1, 18, 18);
             toggle = new Rect(x, originY, BUTTON_SIZE, BUTTON_SIZE);
-            visible = Math.min(model.entries.size(), Math.max(1, Math.min(6, (height - HEADER_HEIGHT - 4) / ROW_HEIGHT)));
-            int panelHeight = HEADER_HEIGHT + visible * ROW_HEIGHT + 3;
-            int panelX = Math.max(2, Math.min(originX - PANEL_WIDTH + 12, width - PANEL_WIDTH - 2));
-            int panelY = Math.max(2, Math.min(originY + 19, height - panelHeight - 2));
-            panel = new Rect(panelX, panelY, PANEL_WIDTH, panelHeight);
+
+            int count = model.entries.size();
+            columns = Math.max(1, Math.min(MAX_COLUMNS, count));
+            totalRows = (count + columns - 1) / columns;
+            rows = Math.max(1, Math.min(MAX_ROWS, Math.min(totalRows, (height - 2 * PADDING - 4) / CELL)));
+            int panelWidth = columns * CELL + 2 * PADDING + (totalRows > rows ? SCROLLBAR : 0);
+            int panelHeight = rows * CELL + 2 * PADDING;
+
+            // Beside the toggle, level with the result slot; below it when the screen edge is too close.
+            int panelX = toggle.x + BUTTON_SIZE + 2;
+            int panelY = originY - PADDING;
+            if (panelX + panelWidth > width - 2) {
+                panelX = toggle.x + BUTTON_SIZE - panelWidth;
+                panelY = originY + BUTTON_SIZE + 2;
+            }
+            panelX = Math.max(2, Math.min(panelX, width - panelWidth - 2));
+            panelY = Math.max(2, Math.min(panelY, height - panelHeight - 2));
+            panel = new Rect(panelX, panelY, panelWidth, panelHeight);
         }
 
-        Rect row(int row) {
-            return new Rect(panel.x + 4, panel.y + HEADER_HEIGHT + row * ROW_HEIGHT, PANEL_WIDTH - 8, ROW_HEIGHT - 1);
+        Rect cell(int index) {
+            return new Rect(panel.x + PADDING + (index % columns) * CELL, panel.y + PADDING + (index / columns) * CELL,
+                CELL, CELL);
         }
     }
 
@@ -298,9 +379,3 @@ public final class RecipePickerOverlay {
         }
     }
 }
-
-
-
-
-
-

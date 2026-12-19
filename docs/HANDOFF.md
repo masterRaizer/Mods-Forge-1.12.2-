@@ -1,4 +1,4 @@
-# HANDOFF — Tinkers Overdrive (состояние на 13.12.2026, версия 0.2.0)
+# HANDOFF — Tinkers Overdrive (состояние на 13.12.2026, версия 0.2.1)
 
 ## Что сделано в 0.2.0
 - Модификаторы и экспандеры до 100 000 уровней; реальные эффекты статов.
@@ -56,19 +56,23 @@
    убедиться, что 0 призраков и 0 откатов сохранились.
 5. Одиночная игра (встроенный сервер) и длительная нагрузка с живыми игроками не проверялись.
 
-## Следующая задача (запрошена пользователем, не начата в коде)
-1. **Доп. блоки области потвёрже**: при копании незерака молотом с экспандерами руды и обсидиан рядом,
-   которые этот инструмент может добыть, тоже должны добываться, иначе остаются «пробки».
-   Причина: фильтр `referenceStrength / strength > 10f` в `AreaMining.Job.mine` и родной такой же в
-   `slimeknights.tconstruct.library.utils.ToolHelper.canBreakExtraBlock` (ldc 10.0f, смещение 82; используется без экспандеров).
-   План: конфиг `areaMineHarderBlocks=true` — убрать фильтр по отношению твёрдости, оставив
-   `canHarvestBlock`, `isToolEffective`, `mayMine`; миксин (`@ModifyConstant` 10.0f или redirect) на родной путь.
-2. **Скорость (редстоун/Haste) ускоряет очередь**: число добыч за тик на игрока =
-   `max(candidatesPerPlayer, min(cap, floor(referenceStrength)))`, где referenceStrength — прогресс ломания за тик
-   (`ForgeHooks.blockStrength`), бюджет времени на игрока растёт до нового `areaMaxBudgetMicros` (напр. 20000).
-   Конфиг читать не в `TinkersOverdrive.java` (не компилируется в облаке) — в серверном классе или через ASM.
-3. Расширить `AreaThroughputProbe`: руды/обсидиан среди незерака + сравнение низкой и высокой Haste.
-   Прогнать на ядре и полной сборке, обновить README/CHANGELOG, версия 0.2.1.
+## Сделано в 0.2.1 (13.12.2026)
+1. Руды/обсидиан: снят фильтр 10× твёрдости в `AreaMining.Job.mine` и в родном `ToolHelper.canBreakExtraBlock`
+   (миксин `HarderExtraBlocks`, `@ModifyConstant 10.0f`). Конфиг `areaMineHarderBlocks=true`.
+2. Блоки 3×3 вокруг клика добываются сразу при ударе (`areaImmediateRadius=1`), остальное — очередью.
+   Причина: при 4 кликах/тик очередь (лимит 4 работы) вытесняла старые удары, и в сечении туннеля оставались блоки.
+3. Скорость: бюджет работы = базовый × (прогресс ломания кликнутого блока за тик), до `areaMaxBudgetMicros=20000`
+   и `areaMaxHarvestsPerPlayerTick=1024`; `areaSpeedScaling`. Прыжок в момент удара не уменьшает бюджет.
+   Новые ключи читает `AreaMining.loadSettings()` (серверный класс) при загрузке мира — не TinkersOverdrive.java.
+4. Пробы: VirtualClientProbe — 6 туннелей (молот 3×3, молот 100000², кирка 100+100 экспандеров; земля/прыжок),
+   обсидиан и кварц в сечении, оболочка из бедрока, счётчик «пробок». AreaThroughputProbe — 21 блок обсидиана/руд
+   в плоскости удара, `-Dtinkersoverdrive.areaProbeSpeed`. Контроли: `virtualClientAllowPlugs`, `areaProbeAllowPlugs`.
+   Результаты ядра — в описании PR и релиза 0.2.1.
+
+## Осталось
+- Полная сборка (195 модов) для 0.2.1: модов и конфигов сервера нет в облачном архиве — их надо взять с ПК
+  пользователя (тест только на копии, напр. в F:\minecraft-mods) и прогнать три проверки.
+- Проверка в настоящем игровом клиенте и одиночная игра — не делались.
 
 ## Выпуск
 GitHub Release ещё не создан (не было прав на создание релиза). Нужен prerelease с JAR и SHA-256.
@@ -87,6 +91,9 @@ GitHub Release ещё не создан (не было прав на созда�
 - `mktest.sh` — пересборка `overdrivecheck.jar`; компиляция тестов:
   `javac -nowarn -proc:none -encoding UTF-8 -source 8 -target 8 -cp "$CP:/tmp/bj:/tmp/tc:/tmp/oldtest" -d /tmp/tc <files>`.
 - `runsrv.sh dir log timeout markers...` (свойства JVM через `$PROPS`, напр. `-Dtinkersoverdrive.areaProbe=true`).
+- `runcore.sh jar log timeout "props" markers...` — прогон на ядре со свежей копией `world-snap`.
+- `mktests.sh jar` — компиляция серверных проб и пересборка `overdrivecheck.jar` (клиентские пробы берутся из старого).
+- `final.sh [версия]` — по умолчанию 0.2.1.
 - `fullarea.sh` — замер пропускной способности на полной сборке.
 
 Подводные камни:

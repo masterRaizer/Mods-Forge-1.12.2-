@@ -1,3 +1,4 @@
 item.tinkersoverdrive.lava_crystal.name=Lava Crystal
+item.tinkersoverdrive.lava_crystal.tooltip=§6Modifier: Autosmelt§r\n§7Put it in the Tinker Forge together with a tool
 
 tinkersoverdrive.recipe_picker.title=Choose a recipe
