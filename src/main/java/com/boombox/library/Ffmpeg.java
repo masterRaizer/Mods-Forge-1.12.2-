@@ -88,33 +88,36 @@ public final class Ffmpeg {
             } catch (RuntimeException e) {
                 return m;
             }
+            // container tags first; then audio stream tags (Ogg/Opus keep them there).
+            // Picture streams are skipped: an embedded cover often has its own title such as "Album cover".
+            if (root.has("format") && root.getAsJsonObject("format").has("tags")) {
+                applyTags(m, root.getAsJsonObject("format").getAsJsonObject("tags"));
+            }
             if (root.has("streams")) {
                 for (JsonElement s : root.getAsJsonArray("streams")) {
                     JsonObject so = s.getAsJsonObject();
                     String type = str(so, "codec_type");
                     if ("audio".equals(type)) m.hasAudio = true;
                     if ("video".equals(type)) m.hasPicture = true;
-                    if (so.has("tags")) applyTags(m, so.getAsJsonObject("tags"));
+                    if ("audio".equals(type) && so.has("tags")) applyTags(m, so.getAsJsonObject("tags"));
                 }
-            }
-            if (root.has("format") && root.getAsJsonObject("format").has("tags")) {
-                applyTags(m, root.getAsJsonObject("format").getAsJsonObject("tags"));
             }
             return m;
         }
         // No ffprobe: read "Metadata:" lines and stream lines from ffmpeg's banner.
         Result r = run(Arrays.asList(ffmpeg, "-hide_banner", "-nostdin", "-i", in.getAbsolutePath()), 60);
-        boolean inStreamSection = false;
+        boolean skipSection = false;
         for (String line : r.out.split("\r?\n")) {
             String t = line.trim();
             if (t.startsWith("Stream #")) {
-                inStreamSection = true;
+                // metadata under a picture stream belongs to the cover, not to the track
+                skipSection = !t.contains("Audio:");
                 if (t.contains("Audio:")) m.hasAudio = true;
                 if (t.contains("Video:")) m.hasPicture = true;
                 continue;
             }
             int c = t.indexOf(':');
-            if (c <= 0 || inStreamSection && !m.title.isEmpty()) continue;
+            if (c <= 0 || skipSection) continue;
             String key = t.substring(0, c).trim().toLowerCase(Locale.ROOT);
             String val = t.substring(c + 1).trim();
             if (key.equals("title") && m.title.isEmpty()) m.title = val;

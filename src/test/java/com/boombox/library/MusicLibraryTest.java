@@ -8,6 +8,7 @@ import org.junit.Test;
 
 import java.io.File;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.util.HashMap;
 import java.util.List;
@@ -36,7 +37,10 @@ public class MusicLibraryTest {
                 "-metadata", "album=Альбом", "-c:a", "libmp3lame", "-b:a", "128k");
         assertEquals(0, TestMedia.run("ffmpeg", "-hide_banner", "-nostdin", "-y", "-v", "error", "-i", tmpMp3.getPath(), "-i",
                 cover.getPath(), "-map", "0:a", "-map", "1:v", "-c", "copy", "-id3v2_version", "3",
-                "-disposition:v", "attached_pic", new File(music, "01 tagged.mp3").getPath()));
+                "-disposition:v", "attached_pic",
+                // real files (Spotify/iPhone exports) give the picture its own title; it must not become the track title
+                "-metadata:s:v", "title=Album cover", "-metadata:s:v", "comment=Cover (front)",
+                new File(music, "01 tagged.mp3").getPath()));
         tmpMp3.delete();
         TestMedia.tone(new File(music, "Artist Name - Untagged Song.flac"), 2, 330, "-c:a", "flac");
         TestMedia.tone(new File(music, "Rock/2 second.wav"), 2, 550);
@@ -122,6 +126,32 @@ public class MusicLibraryTest {
         assertEquals(before, third.tracks().size());
         assertNull(third.track(t.id));
         assertFalse("converted copy removed", new File(base, "boombox/cache/" + t.id + ".ogg").exists());
+    }
+
+    @Test
+    public void oldIndexTitlesAreReReadWithoutReconverting() throws IOException {
+        MusicLibrary first = scan();
+        assertFalse(titles(first).contains("Album cover"));
+        assertTrue(titles(first).contains("Песня один"));
+        File index = new File(base, "boombox/cache/index.json");
+        File ogg = null;
+        for (Track t : first.tracks()) if (t.title.equals("Песня один")) ogg = first.audioFile(t.id);
+        assertNotNull(ogg);
+        long converted = ogg.lastModified();
+        // simulate an index written by 0.1.0: wrong title, no metaVersion
+        String json = new String(Files.readAllBytes(index.toPath()), StandardCharsets.UTF_8)
+                .replace("Песня один", "Album cover").replaceAll(",\\s*\"metaVersion\": \\d+", "");
+        Files.write(index.toPath(), json.getBytes(StandardCharsets.UTF_8));
+        MusicLibrary second = scan();
+        assertTrue(titles(second).contains("Песня один"));
+        assertFalse(titles(second).contains("Album cover"));
+        assertEquals("not converted again", converted, ogg.lastModified());
+    }
+
+    private static java.util.Set<String> titles(MusicLibrary lib) {
+        java.util.Set<String> s = new java.util.HashSet<>();
+        for (Track t : lib.tracks()) s.add(t.title);
+        return s;
     }
 
     @Test

@@ -161,7 +161,12 @@ public final class MusicLibrary {
         boolean bad;
         /** True when the original .ogg is streamed directly (no converted copy). */
         boolean direct;
+        /** Tag reader version that produced title/artist/album; older entries are re-read without reconverting. */
+        int metaVersion;
     }
+
+    /** 2: tags of embedded cover pictures are no longer taken as the track title. */
+    static final int META_VERSION = 2;
 
     private final Gson gson = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
 
@@ -318,6 +323,10 @@ public final class MusicLibrary {
             if (audio.isFile()) {
                 // a cover image may have been added to the folder later
                 if (!old.cover && folderCover(src.getParentFile(), jpg)) old.cover = true;
+                if (old.metaVersion < META_VERSION) {
+                    applyMeta(old, ff == null ? null : ff.probe(src), rel);
+                    old.metaVersion = META_VERSION;
+                }
                 return old;
             }
         }
@@ -328,7 +337,6 @@ public final class MusicLibrary {
         e.folder = slash < 0 ? "" : rel.substring(0, slash);
         String fileName = slash < 0 ? rel : rel.substring(slash + 1);
         String ext = ext(fileName);
-        String baseName = fileName.contains(".") ? fileName.substring(0, fileName.lastIndexOf('.')) : fileName;
 
         boolean vorbis = (ext.equals("ogg") || ext.equals("oga")) && OggInfo.durationMs(src) > 0;
         Ffmpeg.Meta meta = null;
@@ -359,15 +367,22 @@ public final class MusicLibrary {
             e.bad = true;
             return e;
         }
+        applyMeta(e, meta, rel);
+        e.metaVersion = META_VERSION;
+        jpg.delete();
+        e.cover = ff != null && meta != null && meta.hasPicture && ff.cover(src, jpg);
+        if (!e.cover) e.cover = folderCover(src.getParentFile(), jpg);
+        return e;
+    }
+
+    private static void applyMeta(Entry e, Ffmpeg.Meta meta, String rel) {
+        String fileName = rel.substring(rel.lastIndexOf('/') + 1);
+        String baseName = fileName.contains(".") ? fileName.substring(0, fileName.lastIndexOf('.')) : fileName;
         String[] guess = guessFromName(baseName);
         e.title = meta != null && !meta.title.isEmpty() ? meta.title : guess[1];
         e.artist = meta != null && !meta.artist.isEmpty() ? meta.artist : guess[0];
         e.album = meta != null ? meta.album : "";
         e.trackNo = meta != null ? meta.track : "";
-        jpg.delete();
-        e.cover = ff != null && meta != null && meta.hasPicture && ff.cover(src, jpg);
-        if (!e.cover) e.cover = folderCover(src.getParentFile(), jpg);
-        return e;
     }
 
     /** "Artist - Title" file names give an artist when the file has no tags. */
