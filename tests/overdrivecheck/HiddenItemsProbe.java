@@ -17,6 +17,8 @@ import slimeknights.tconstruct.library.modifiers.IModifier;
  * an output of a crafting or smelting recipe, or an item a Tinkers modifier accepts.
  * JEI cannot show such items, which is how the Lava Crystal went missing.
  * One line per item: OVERDRIVE_HIDDEN_ITEM <id> <how it is used>.
+ * Then items whose name key is item.null (the name shows untranslated and search misses it):
+ * OVERDRIVE_UNNAMED_ITEM <id> <key>.
  */
 final class HiddenItemsProbe {
     private HiddenItemsProbe() {}
@@ -51,6 +53,20 @@ final class HiddenItemsProbe {
             System.out.println("OVERDRIVE_HIDDEN_ITEM " + entry.getKey() + " " + String.join("; ", entry.getValue()));
         }
         System.out.println("OVERDRIVE_HIDDEN_ITEMS_DONE " + found.size());
+        int unnamed = 0;
+        for (Item item : ForgeRegistries.ITEMS.getValuesCollection()) {
+            String key;
+            try {
+                key = new ItemStack(item).func_77977_a();
+            } catch (RuntimeException e) {
+                continue;
+            }
+            if (key == null || key.endsWith(".null")) {
+                System.out.println("OVERDRIVE_UNNAMED_ITEM " + item.getRegistryName() + " " + key);
+                unnamed++;
+            }
+        }
+        System.out.println("OVERDRIVE_UNNAMED_ITEMS_DONE " + unnamed);
     }
 
     private static void mark(Map<String, List<String>> found, ItemStack stack, String use) {

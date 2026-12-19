@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
-VER=${1:-0.2.2}
+VER=${1:-0.2.3}
 cd /home/claude/work
 /home/claude/build.sh /tmp/stage.jar src/srg/java/overdrive/MinecraftRuntime.java src/main/java/overdrive/AreaMining.java src/main/java/overdrive/mixin/SharpnessDamage.java src/main/java/overdrive/ExtendedLuck.java src/main/java/overdrive/mixin/LevelsPerCraft.java src/main/java/overdrive/mixin/HarderExtraBlocks.java src/main/java/overdrive/LavaCrystalItem.java src/main/java/overdrive/LavaCrystalTooltip.java >/dev/null
 # swap in the version-patched TinkersOverdrive.class (client-dependent class kept from the previous Windows build)

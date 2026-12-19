@@ -56,6 +56,11 @@ public class Checks {
             throw new IllegalStateException("Lava Crystal is not in the Tinkers creative tab, JEI cannot list it");
         }
         System.out.println("OVERDRIVE_CRYSTAL_TAB_OK Lava Crystal in the Tinkers General tab");
+        String crystalKey = new ItemStack(crystalItem).func_77977_a();
+        if (!"item.tinkersoverdrive.lava_crystal".equals(crystalKey)) {
+            throw new IllegalStateException("Lava Crystal stack name key is " + crystalKey + ", JEI search cannot find it");
+        }
+        System.out.println("OVERDRIVE_CRYSTAL_NAME_OK " + crystalKey);
         HiddenItemsProbe.report();
         ingredients.add(new ItemStack(crystalItem));
         ItemStack result = ToolBuilder.tryModifyTool(ingredients, pick, true);

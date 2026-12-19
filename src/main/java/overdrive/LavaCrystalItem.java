@@ -11,6 +11,7 @@ import slimeknights.tconstruct.library.TinkerRegistry;
 /**
  * Puts the Lava Crystal into the Tinkers' Construct creative tab. JEI lists only items that
  * belong to a creative tab, so without one the crystal and its recipe were invisible in JEI.
+ * Also gives it a translation key, so its name is translated and searchable.
  * Kept out of TinkersOverdrive.java so that it builds without client classes.
  */
 @Mod.EventBusSubscriber(modid = LavaCrystalItem.MOD_ID)
@@ -27,6 +28,9 @@ public final class LavaCrystalItem {
             throw new IllegalStateException("[TinkersOverdrive] Lava Crystal was not registered");
         }
         crystal.func_77637_a(TinkerRegistry.tabGeneral);
+        // setTranslationKey: the stack name is "item." + key + ".name". Without it the game showed
+        // "item.null.name" and JEI search by the real name found nothing.
+        crystal.func_77655_b(MOD_ID + ".lava_crystal");
     }
 
     public static boolean isCrystal(Item item) {

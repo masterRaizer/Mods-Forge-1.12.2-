@@ -1,6 +1,6 @@
 # Tinkers Overdrive
 
-Версия 0.2.2 (предварительный выпуск). Minecraft 1.12.2, Forge 14.23.5.2860, MixinBooter 10.7, TConstruct 2.13.0.183, Mantle 1.3.3.55, TinkersAddons 1.0.7-stackable. Необязательно: Construct's Armory 1.2.5.10, tinkersbackports 0.1.1, Tinkers' Reforged 1.5.6.
+Версия 0.2.3 (предварительный выпуск). Minecraft 1.12.2, Forge 14.23.5.2860, MixinBooter 10.7, TConstruct 2.13.0.183, Mantle 1.3.3.55, TinkersAddons 1.0.7-stackable. Необязательно: Construct's Armory 1.2.5.10, tinkersbackports 0.1.1, Tinkers' Reforged 1.5.6.
 
 JAR ставится одинаковый на сервер и на клиент.
 
@@ -26,7 +26,7 @@ JAR ставится одинаковый на сервер и на клиент
 ## Установка
 
 1. Останови сервер и клиент. Сделай копию папки сервера (как минимум `mods`, `config` и мира).
-2. Положи `tinkersoverdrive-0.2.2.jar` в `mods` сервера и клиента. Старый `tinkersoverdrive-0.2.1.jar`, `tinkersoverdrive-0.2.0.jar` или `tinkersoverdrive-0.1.0-dev.jar`, если он есть, убери. Исправление Ghost Blocks частично клиентское: JAR нужен и на сервере, и в клиенте.
+2. Положи `tinkersoverdrive-0.2.3.jar` в `mods` сервера и клиента. Старый `tinkersoverdrive-0.2.2.jar`, `tinkersoverdrive-0.2.1.jar`, `tinkersoverdrive-0.2.0.jar` или `tinkersoverdrive-0.1.0-dev.jar`, если он есть, убери. Исправление Ghost Blocks частично клиентское: JAR нужен и на сервере, и в клиенте.
 3. Или скриптом для остановленного экземпляра: `tools\Install-Overdrive.ps1 -Instance <папка> -Jar <путь к JAR>`. Откат: `tools\Undo-Overdrive.ps1 -Instance <папка>`. Скрипт установки откажется работать, если в `mods` уже лежит Tinkers Overdrive.
 4. Первый запуск создаст `config/tinkersoverdrive.cfg`.
 
