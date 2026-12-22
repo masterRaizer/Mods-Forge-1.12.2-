@@ -236,6 +236,7 @@ public class DevAutotest {
                 break;
             }
             case 15:
+                AudioEngine.devListenAsGuest = true; // radius checks below are for other players
                 shot("08-placed-block");
                 log("gain near: " + AudioEngine.gain(box));
                 check(AudioEngine.gain(box) > 0.5f, "loud next to it");
@@ -251,10 +252,21 @@ public class DevAutotest {
                 break;
             }
             case 17:
-                check(AudioEngine.playedMs(box) < 0, "silent outside the radius");
+                check(AudioEngine.playedMs(box) < 0, "guest: silent outside the radius");
+                AudioEngine.devListenAsGuest = false;
+                cmd("/tp " + mc.player.getName() + " 0.5 4 400 180 15");
+                wait = 100;
+                step = 30;
+                break;
+            case 30: {
+                check(mc.world.getTileEntity(placed) == null || mc.player.getDistanceSq(placed) > 300 * 300, "owner is 400 blocks away");
+                log("owner far away: played " + AudioEngine.playedMs(box) + " gain " + AudioEngine.gain(box));
+                check(AudioEngine.playedMs(box) > 0 && AudioEngine.gain(box) > 0.5f, "owner hears own boombox far outside the radius");
                 cmd("/tp " + mc.player.getName() + " 0.5 4 1.5 180 15");
                 wait = 60;
+                step = 18;
                 break;
+            }
             case 18: {
                 String before = d == null ? null : d.currentTrack();
                 openGui();

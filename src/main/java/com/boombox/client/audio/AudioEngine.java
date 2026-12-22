@@ -68,6 +68,16 @@ public final class AudioEngine {
         return eye.distanceTo(p);
     }
 
+    /** Dev autotest only: behave as a non-owner listener. */
+    public static boolean devListenAsGuest;
+
+    /** The owner hears their boombox anywhere (any distance or dimension); everyone else only within the radius. */
+    public static boolean hearsEverywhere(BoomboxData d) {
+        if (devListenAsGuest) return false;
+        Minecraft mc = Minecraft.getMinecraft();
+        return mc.player != null && d.owner != null && d.owner.equals(mc.player.getUniqueID());
+    }
+
     public static float attenuation(double dist, int radius) {
         if (dist < 0) return 0;
         if (dist <= 2) return 1;
@@ -107,7 +117,8 @@ public final class AudioEngine {
         for (BoomboxData d : ClientState.boxes.values()) {
             if (!d.playing || d.currentTrack() == null) continue;
             double dd = distance(d);
-            if (dd < 0 || dd > d.radius + 2) continue;
+            if (hearsEverywhere(d)) dd = 0; // the owner hears their own boombox at any distance
+            else if (dd < 0 || dd > d.radius + 2) continue;
             dist.put(d.id, dd);
             audible.add(d);
         }

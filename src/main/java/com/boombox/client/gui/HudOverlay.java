@@ -34,7 +34,9 @@ public final class HudOverlay {
         for (BoomboxData d : ClientState.boxes.values()) {
             if (!d.playing || AudioEngine.playedMs(d.id) < 0) continue;
             double dist = AudioEngine.distance(d);
-            if (dist < 0 || dist > d.radius) continue;
+            boolean far = dist < 0 || dist > d.radius;
+            if (far && !AudioEngine.hearsEverywhere(d)) continue;
+            if (far) dist = 1e6; // own boombox far away: still shown, but a nearby one wins
             if (dist < bestD) {
                 bestD = dist;
                 best = d;
