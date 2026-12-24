@@ -91,6 +91,7 @@ public class GuiPlayer extends GuiScreen {
 
     public GuiPlayer(UUID boxId) {
         this.boxId = boxId;
+        com.boombox.client.OpenKey.lastOpened = boxId;
     }
 
     // ------------------------------------------------------------------ setup

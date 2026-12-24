@@ -22,6 +22,13 @@ public final class OpenKey {
     /** Default "." (Ю on a Russian layout): free in the pack; can be changed in Controls. */
     public static final KeyBinding KEY = new KeyBinding("key.boombox.open", Keyboard.KEY_PERIOD, "key.categories.boombox");
 
+    /** Dev autotest only: pick as a player who owns and may control nothing. */
+    public static boolean devAsStranger;
+
+    /** Boombox of the last opened menu (this session). */
+    @Nullable
+    public static UUID lastOpened;
+
     private OpenKey() {}
 
     public static void register() {
@@ -43,7 +50,7 @@ public final class OpenKey {
     }
 
     /**
-     * Which boombox to open: one in hand, then one in the inventory, then an own boombox
+     * Which boombox to open: one in hand, then one in the inventory, then the one opened last, then an own boombox
      * (playing first, then placed, then any), then one the owner allowed me to control (playing first).
      */
     @Nullable
@@ -57,7 +64,10 @@ public final class OpenKey {
             UUID id = s.getItem() instanceof ItemBoombox ? ItemBoombox.getId(s) : null;
             if (id != null) return id;
         }
-        UUID me = p.getUniqueID();
+        UUID me = devAsStranger ? new UUID(0, 1) : p.getUniqueID();
+        // the boombox whose menu was open last, if it is still mine or I may still control it
+        BoomboxData last = lastOpened == null ? null : ClientState.boxes.get(lastOpened);
+        if (last != null && (me.equals(last.owner) || last.allowed.containsKey(me))) return last.id;
         BoomboxData ownPlaying = null, ownPlaced = null, ownAny = null, allowedPlaying = null, allowedAny = null;
         for (BoomboxData d : ClientState.boxes.values()) {
             if (me.equals(d.owner)) {

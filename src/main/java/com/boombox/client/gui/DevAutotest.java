@@ -104,6 +104,7 @@ public class DevAutotest {
                 cmd("/time set 6000");
                 cmd("/weather clear 100000");
                 cmd("/gamerule doDaylightCycle false");
+                if (mc.world.provider.getDimension() != 0) cmd("/forge setdim " + mc.player.getName() + " 0 0 4 0");
                 cmd("/tp " + mc.player.getName() + " 0.5 4 0.5 180 20");
                 // the area must be loaded before it is cleared (the last run may have left us far away)
                 wait = 60;
@@ -368,8 +369,60 @@ public class DevAutotest {
                 break;
             case 30:
                 check(mc.currentScreen == null, "the same key closes the menu");
+                cmd("/forge setdim " + mc.player.getName() + " -1 0 64 0");
+                wait = 300;
+                break;
+            case 31:
+                log("now in dimension " + mc.world.provider.getDimension());
+                check(mc.world.provider.getDimension() == -1, "moved to the Nether");
+                net.minecraft.client.settings.KeyBinding.onTick(com.boombox.client.OpenKey.KEY.getKeyCode());
+                wait = 30;
+                break;
+            case 32: {
+                boolean opened = mc.currentScreen instanceof GuiPlayer && box.equals(((GuiPlayer) mc.currentScreen).devBoxId());
+                check(opened, "open key opens my Overworld boombox from the Nether");
+                if (!opened) {
+                    finish();
+                    return;
+                }
+                gui = (GuiPlayer) mc.currentScreen;
+                shot("14-key-nether");
+                ctl("pause", null);
+                wait = 30;
+                break;
+            }
+            case 33:
+                check(d != null && !d.playing, "pause works from the Nether");
+                ctl("resume", null);
+                wait = 40;
+                break;
+            case 34:
+                check(d != null && d.playing, "resume works from the Nether");
+                check(AudioEngine.playedMs(box) > 0, "owner hears it in the Nether");
+                ctl("next", null);
+                wait = 40;
+                break;
+            case 35:
+                check(d != null && d.playing && AudioEngine.playedMs(box) > 0, "next track works from the Nether");
+                mc.displayGuiScreen(null);
+                com.boombox.client.OpenKey.devAsStranger = true;
                 wait = 10;
                 break;
+            case 36:
+                net.minecraft.client.settings.KeyBinding.onTick(com.boombox.client.OpenKey.KEY.getKeyCode());
+                wait = 5;
+                break;
+            case 37: {
+                String msg = String.valueOf((Object) net.minecraftforge.fml.common.ObfuscationReflectionHelper.getPrivateValue(
+                        net.minecraft.client.gui.GuiIngame.class, mc.ingameGUI, "field_73838_g"));
+                log("action bar: " + msg);
+                check(mc.currentScreen == null, "no menu opens without a boombox");
+                check(net.minecraft.util.text.TextFormatting.getTextWithoutFormattingCodes(msg).equals(net.minecraft.client.resources.I18n.format("boombox.msg.noBoombox")), "'no boombox' message is shown");
+                shot("15-no-boombox");
+                com.boombox.client.OpenKey.devAsStranger = false;
+                wait = 10;
+                break;
+            }
             default:
                 finish();
         }

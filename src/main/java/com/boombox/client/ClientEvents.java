@@ -83,6 +83,7 @@ public class ClientEvents {
     public void onDisconnect(FMLNetworkEvent.ClientDisconnectionFromServerEvent e) {
         Minecraft.getMinecraft().addScheduledTask(() -> {
             AudioEngine.dropAll(true);
+            OpenKey.lastOpened = null;
             ClientState.clear();
             Downloads.reset();
             Covers.clear();
