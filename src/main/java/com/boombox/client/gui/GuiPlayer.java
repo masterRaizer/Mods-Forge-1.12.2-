@@ -1406,7 +1406,8 @@ public class GuiPlayer extends GuiScreen {
             ctl("next");
         } else if (key == Keyboard.KEY_LEFT && GuiScreen.isCtrlKeyDown()) {
             ctl("prev");
-        } else if (mc.gameSettings.keyBindInventory.isActiveAndMatches(key)) {
+        } else if (mc.gameSettings.keyBindInventory.isActiveAndMatches(key)
+                || com.boombox.client.OpenKey.KEY.isActiveAndMatches(key)) {
             mc.displayGuiScreen(null);
         }
     }
@@ -1439,6 +1440,18 @@ public class GuiPlayer extends GuiScreen {
 
     void devCtl(String op, NBTTagCompound t) {
         ctl(op, t);
+    }
+
+    UUID devBoxId() {
+        return boxId;
+    }
+
+    void devKey(int key) {
+        try {
+            keyTyped((char) 0, key);
+        } catch (IOException e) {
+            throw new IllegalStateException(e);
+        }
     }
 
     /** Mouse wheel: used by the real input handler and by the dev autotest. */

@@ -78,3 +78,6 @@ boombox.gui.removeFromQueue=Remove from queue
 boombox.gui.rename=Rename
 boombox.gui.delete=Delete
 boombox.gui.noAccess=No access: controlled by %s
+key.categories.boombox=Boombox
+key.boombox.open=Open boombox
+boombox.msg.noBoombox=You have no boombox: carry one or place your own

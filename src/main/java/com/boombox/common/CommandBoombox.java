@@ -43,6 +43,16 @@ public class CommandBoombox extends CommandBase {
                     + lib.musicDir().getAbsolutePath() + ", ffmpeg " + (lib.hasFfmpeg() ? "found" : "NOT found")
                     + (lib.scanning() ? ", scanning " + lib.progressDone() + "/" + lib.progressTotal()
                     : ", last scan: " + lib.lastResult())));
+            int placed = 0, loaded = 0, playing = 0;
+            for (com.boombox.state.BoomboxData d : com.boombox.state.BoomboxManager.get(server).all()) {
+                if (d.playing) playing++;
+                if (d.locType != com.boombox.state.BoomboxData.LOC_BLOCK) continue;
+                placed++;
+                net.minecraft.world.WorldServer w = server.getWorld(d.dim);
+                if (w != null && w.isBlockLoaded(d.pos, false)) loaded++;
+            }
+            sender.sendMessage(new TextComponentString("Boombox: boxes playing " + playing + ", placed " + placed
+                    + " (chunk loaded " + loaded + ")"));
         } else {
             throw new WrongUsageException(getUsage(sender));
         }

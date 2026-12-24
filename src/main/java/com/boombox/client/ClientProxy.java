@@ -33,6 +33,7 @@ public class ClientProxy extends CommonProxy {
     public void init(FMLInitializationEvent e) {
         super.init(e);
         ClientRegistry.bindTileEntitySpecialRenderer(TileBoombox.class, new TileBoomboxRenderer());
+        OpenKey.register();
     }
 
     @Override

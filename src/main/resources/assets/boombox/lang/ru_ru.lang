@@ -78,3 +78,6 @@ boombox.gui.removeFromQueue=Убрать из очереди
 boombox.gui.rename=Переименовать
 boombox.gui.delete=Удалить
 boombox.gui.noAccess=Нет доступа: управляет %s
+key.categories.boombox=Магнитола
+key.boombox.open=Открыть магнитолу
+boombox.msg.noBoombox=У вас нет магнитолы: возьмите её в инвентарь или поставьте свою

@@ -97,17 +97,25 @@ public class DevAutotest {
                     wait = 40;
                     return;
                 }
+                // keep spawn chunks away from the test area so the placed boombox can unload on the server too
+                cmd("/setworldspawn 20000 4 20000");
                 cmd("/difficulty peaceful");
                 cmd("/gamemode creative");
                 cmd("/time set 6000");
                 cmd("/weather clear 100000");
                 cmd("/gamerule doDaylightCycle false");
                 cmd("/tp " + mc.player.getName() + " 0.5 4 0.5 180 20");
+                // the area must be loaded before it is cleared (the last run may have left us far away)
+                wait = 60;
+                step = 50;
+                break;
+            case 50:
                 cmd("/clear " + mc.player.getName() + " boombox:boombox");
                 cmd("/fill -2 4 -4 2 5 2 air");
                 cmd("/kill @e[type=item]");
                 cmd("/give " + mc.player.getName() + " boombox:boombox");
                 wait = 60;
+                step = 1;
                 break;
             case 1: {
                 for (int i = 0; i < 9; i++) {
@@ -256,9 +264,9 @@ public class DevAutotest {
                 AudioEngine.devListenAsGuest = false;
                 cmd("/tp " + mc.player.getName() + " 0.5 4 400 180 15");
                 wait = 100;
-                step = 30;
+                step = 99;
                 break;
-            case 30: {
+            case 99: {
                 check(mc.world.getTileEntity(placed) == null || mc.player.getDistanceSq(placed) > 300 * 300, "owner is 400 blocks away");
                 log("owner far away: played " + AudioEngine.playedMs(box) + " gain " + AudioEngine.gain(box));
                 check(AudioEngine.playedMs(box) > 0 && AudioEngine.gain(box) > 0.5f, "owner hears own boombox far outside the radius");
@@ -311,6 +319,55 @@ public class DevAutotest {
             case 24:
                 check(gui.devScroll() == 0, "scrolling up returns to the top");
                 mc.displayGuiScreen(null);
+                // open-menu key from far away: no boombox item left, only the placed one
+                cmd("/clear " + mc.player.getName() + " boombox:boombox");
+                cmd("/tp " + mc.player.getName() + " 2000.5 4 2000.5 180 15");
+                wait = 100;
+                break;
+            case 25: {
+                boolean hasItem = false;
+                for (int i = 0; i < mc.player.inventory.getSizeInventory(); i++)
+                    if (mc.player.inventory.getStackInSlot(i).getItem() instanceof ItemBoombox) hasItem = true;
+                check(!hasItem && mc.player.getDistanceSq(placed) > 1900 * 1900, "no boombox item, 2000+ blocks from the placed one");
+                check(mc.world.getChunkProvider().getLoadedChunk(placed.getX() >> 4, placed.getZ() >> 4) == null,
+                        "the placed boombox chunk is not loaded on the client");
+                cmd("/boombox status"); // server side: the placed boombox chunk is unloaded (see the chat line in the log)
+                net.minecraft.client.settings.KeyBinding.onTick(com.boombox.client.OpenKey.KEY.getKeyCode());
+                wait = 30;
+                break;
+            }
+            case 26: {
+                boolean opened = mc.currentScreen instanceof GuiPlayer && box.equals(((GuiPlayer) mc.currentScreen).devBoxId());
+                check(opened, "open key opens my placed boombox from far away");
+                if (!opened) {
+                    finish();
+                    return;
+                }
+                gui = (GuiPlayer) mc.currentScreen;
+                shot("13-key-far");
+                ctl("pause", null);
+                wait = 30;
+                break;
+            }
+            case 27:
+                check(d != null && !d.playing, "pause works from far away");
+                ctl("resume", null);
+                wait = 40;
+                break;
+            case 28:
+                check(d != null && d.playing, "resume works from far away");
+                check(AudioEngine.playedMs(box) > 0, "owner hears it from far away");
+                ctl("next", null);
+                wait = 40;
+                break;
+            case 29:
+                check(d != null && d.playing && AudioEngine.playedMs(box) > 0, "next track works from far away");
+                // while the menu is open the key arrives as a typed key
+                gui.devKey(com.boombox.client.OpenKey.KEY.getKeyCode());
+                wait = 10;
+                break;
+            case 30:
+                check(mc.currentScreen == null, "the same key closes the menu");
                 wait = 10;
                 break;
             default:

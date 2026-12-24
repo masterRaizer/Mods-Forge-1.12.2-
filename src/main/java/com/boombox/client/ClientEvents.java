@@ -49,6 +49,7 @@ public class ClientEvents {
         if (e.phase != TickEvent.Phase.END) return;
         Minecraft mc = Minecraft.getMinecraft();
         if (mc.world == null) return;
+        OpenKey.tick();
         Downloads.tick();
         tick++;
         if (BoomboxConfig.client.effects && !mc.isGamePaused()) spawnNotes(mc);
